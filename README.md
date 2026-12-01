@@ -1,7 +1,7 @@
 # Kelime Kelime Tefsir
 
 Kur’ân-ı Kerîm’den Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Yâsîn, Mülk, Nebe’ ve namaz surelerinin (Fîl’den Nâs’a) kelime kelime tefsiri.
-Her tefsir ayetlerdeki kelimeleri tek tek ele alır: kelimenin Kur’an’ın indiği devrin Arapçasındaki kök anlamı, Kur’an’ın aynı kelimeyi başka ayetlerde nasıl kullandığı ve ayette neden o kelimenin seçildiği. Her ayetin altında üç meal satırı vardır: sayfanın kendi meali, Elmalılı Muhammed Hamdi Yazır’ın orijinal meali ve Diyanet İşleri Başkanlığı Meali’ne bağlantı.
+Her tefsir ayetlerdeki kelimeleri tek tek ele alır: kelimenin Kur’an’ın indiği devrin Arapçasındaki kök anlamı, Kur’an’ın aynı kelimeyi başka ayetlerde nasıl kullandığı ve ayette neden o kelimenin seçildiği. Her ayetin altında sayfanın kendi meali ve iki bağlantı vardır: Elmalılı Muhammed Hamdi Yazır’ın orijinal meali ve ayeti Arapça ve Türkçe okuyup dinlemek için Diyanet İşleri Başkanlığı’nın resmî Kur’an sitesi.
 
 **Okumak için: https://kelimekelimetefsir.github.io/**
 
