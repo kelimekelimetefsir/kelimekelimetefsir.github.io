@@ -9,6 +9,8 @@ Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/fatiha.html) · [Âyetü
 
 Sayfanın görünüşü (Çiçek bahçesi ya da Sade) ve teması (Açık ya da Koyu) ana sayfadan seçilir. İçerik hepsinde aynıdır.
 
+Telefonda siteyi ana ekrana ekleyebilirsiniz: ana sayfanın en altındaki “Ana ekrana ekleyin” bölümü yolu gösterir; çiçek simgesine dokununca site doğrudan açılır.
+
 ## Bu çalışma hakkında
 
 Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.

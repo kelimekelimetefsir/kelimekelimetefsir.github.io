@@ -6,6 +6,10 @@
 <title>Âmenerresûlü Tefsiri · Kelime Kelime Tefsir</title>
 <meta name="description" content="Bakara suresinin son iki ayeti; geceleyin okuyana yeteceği bildirilir (Buhârî 5009).">
 <link rel="canonical" href="https://kelimekelimetefsir.github.io/amener.html">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#F5F8F0">
+<meta name="application-name" content="Kelime Tefsir">
+<meta name="apple-mobile-web-app-title" content="Kelime Tefsir">
 <link rel="icon" href="simge.svg" type="image/svg+xml">
 <link rel="icon" href="simge-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -23,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
 <script>(function(){var r=document.documentElement,l=null,t=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script>
-<link rel="stylesheet" href="stil.css?v=27ae785cfd">
+<link rel="stylesheet" href="stil.css?v=9631406cd2">
 </head>
 <body>
 <div class="topbar"><div class="topbar-in"><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 45 13.5 19.5M24 45V12M24 45l10.5-25.5" stroke="#5E9E6B" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M23 37.2c-4.3-.4-7.5-2.7-9.1-6.6 4.5-.2 7.7 2.1 9.1 6.6z" fill="#7DBA88"/><path d="M25 37.2c4.3-.4 7.5-2.7 9.1-6.6-4.5-.2-7.7 2.1-9.1 6.6z" fill="#5E9E6B"/><g fill="#9C88D8" stroke="#7A68B8" stroke-width=".6"><circle cx="13.50" cy="15.10" r="3.5"/><circle cx="17.68" cy="18.14" r="3.5"/><circle cx="16.09" cy="23.06" r="3.5"/><circle cx="10.91" cy="23.06" r="3.5"/><circle cx="9.32" cy="18.14" r="3.5"/></g><circle cx="13.5" cy="19.5" r="2.38" fill="#F7D47C"/><g fill="#F2B833" stroke="#C9922A" stroke-width=".6"><circle cx="34.50" cy="15.10" r="3.5"/><circle cx="38.68" cy="18.14" r="3.5"/><circle cx="37.09" cy="23.06" r="3.5"/><circle cx="31.91" cy="23.06" r="3.5"/><circle cx="30.32" cy="18.14" r="3.5"/></g><circle cx="34.5" cy="19.5" r="2.38" fill="#9A5A22"/><g fill="#E7849B" stroke="#C2607A" stroke-width=".6"><circle cx="24.00" cy="6.60" r="4.2"/><circle cx="28.68" cy="9.30" r="4.2"/><circle cx="28.68" cy="14.70" r="4.2"/><circle cx="24.00" cy="17.40" r="4.2"/><circle cx="19.32" cy="14.70" r="4.2"/><circle cx="19.32" cy="9.30" r="4.2"/></g><circle cx="24" cy="12" r="2.86" fill="#F7D47C"/><path d="M24 36.4c-2.7-2.5-5.6-2.3-5.4.2.2 2.1 2.9 1.9 5.4-.2zm0 0c2.7-2.5 5.6-2.3 5.4.2-.2 2.1-2.9 1.9-5.4-.2z" fill="#E9B949" stroke="#C9922A" stroke-width=".6"/><circle cx="24" cy="36.4" r="1.4" fill="#C9922A"/></svg><svg class="mark-s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="7" fill="currentColor"/><path class="bk" d="M5.6 7.3c2.4-1 4.5-.8 6.4.9v9.5c-1.9-1.7-4-1.9-6.4-.9zM18.4 7.3c-2.4-1-4.5-.8-6.4.9v9.5c1.9-1.7 4-1.9 6.4-.9z" fill="none" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Kelime Kelime Tefsir</span></a><div class="tb-r"><button id="temaToggle" class="tema-t" type="button" data-now="acik" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.4 14.7A8.6 8.6 0 0 1 9.3 3.6a8.6 8.6 0 1 0 11.1 11.1z" fill="currentColor"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3" fill="currentColor"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button id="colorToggle" type="button" aria-pressed="true">Harf renkleri: açık</button></div></div></div>
@@ -64,12 +68,14 @@
     var h=root.getAttribute('data-theme'); if(h==='dark') return 'koyu'; if(h==='light') return 'acik';
     return mq && mq.matches ? 'koyu' : 'acik';
   }
+  var bar=document.querySelector('meta[name="theme-color"]');
   function mark(){
     var l=root.getAttribute('data-look')||'bahce', t=eff();
     document.querySelectorAll('.look-b').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-look')===l?'true':'false'); });
     document.querySelectorAll('.tema-b').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-tema')===t?'true':'false'); });
     var q=document.getElementById('temaToggle');
     if(q){ var s=t==='koyu'?'Açık temaya geç':'Koyu temaya geç'; q.setAttribute('data-now', t); q.setAttribute('aria-label', s); q.setAttribute('title', s); }
+    if(bar){ try{ bar.setAttribute('content', getComputedStyle(document.body).backgroundColor); }catch(e){} }
   }
   function keep(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
   function look(l){ root.setAttribute('data-look', l); keep(LK, l); mark(); }

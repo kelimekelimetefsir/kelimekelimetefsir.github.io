@@ -153,8 +153,10 @@ html:not(.js) .prefs{display:none}
 :root[data-look="sade"] .wrap > header{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:22px 24px 20px;box-shadow:var(--shadow)}
 :root[data-look="sade"] .rule{border-left:4px solid var(--gold)}
 :root[data-look="sade"] .verse{border-bottom:1px solid var(--line)}
-:root[data-look="sade"] .vno{border-color:transparent}
-:root[data-look="sade"] a.vno:hover{border-color:var(--accent)}
+:root[data-look="sade"] .vno{background:var(--bg2);border:1px solid var(--line2);color:var(--ink)}
+:root[data-look="sade"] a.vno:hover{background:var(--card);border-color:var(--accent);color:var(--accent)}
+:root[data-look="sade"] .dyl{background:var(--accent-soft);color:var(--accent)}
+:root[data-look="sade"] a.dyl:hover,:root[data-look="sade"] a.dyl:focus-visible{background:var(--accent);color:var(--card)}
 :root[data-look="sade"] figure.q{border-right-color:var(--accent)}
 :root[data-look="sade"] .chip{background:var(--bg2);border-color:transparent}
 :root[data-look="sade"] .tablewrap{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm)}
@@ -258,7 +260,7 @@ details.info[open] > summary::after{transform:rotate(-135deg);margin-bottom:-.2r
 details.info > summary:hover h2{color:var(--accent)}
 .info-body{padding:0 .2rem 1.2rem}
 .home .infos{margin-top:3rem}
-.home .infos > .rule{margin:.3rem 0 1.1rem}
+.home .infos > .rule{margin:0 0 1.1rem}
 nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--accent)}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line)}
 .pager a{display:flex;flex-direction:column;gap:.2rem;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:13px 15px;color:var(--ink);text-decoration:none;box-shadow:var(--shadow)}
@@ -269,6 +271,27 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .backlink{margin-top:1rem;font:600 .92rem var(--f-ui);text-align:center}
 .totop{padding:0;min-height:0;cursor:pointer;position:fixed;right:max(14px, env(safe-area-inset-right, 0px));bottom:max(14px, env(safe-area-inset-bottom, 0px));z-index:8;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--card);color:var(--accent);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;font:700 1.25rem/1 var(--f-ui);opacity:0;pointer-events:none;transition:opacity .25s ease}
 .totop.show{opacity:1;pointer-events:auto}
+/* “Ana ekrana ekleyin” (site home only): one button where the browser allows it, otherwise the short steps */
+.a2hs{display:flex;gap:14px;align-items:flex-start;margin:2.4rem 0 0;padding:16px 18px 17px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow)}
+.a2hs[hidden]{display:none}
+.a2hs-ic{flex:none;display:block;width:56px;height:56px;border-radius:14px}
+.a2hs-tx{flex:1;min-width:0}
+.a2hs h2{margin:0;padding:0;border:0;font-size:1.15rem}
+.a2hs p{margin:.3rem 0 0;font-size:.95rem;line-height:1.55}
+.a2hs-b{margin-top:.75rem;background:var(--accent);color:var(--card);border-color:var(--accent);padding:.6rem 1.15rem}
+.a2hs-b:hover{border-color:var(--ink)}
+.a2hs-b[hidden]{display:none}
+.a2hs-st{margin-top:.75rem}
+.a2hs-st b.os{display:block;font:600 .86rem/1.3 var(--f-ui);color:var(--muted);margin-bottom:.2rem}
+.a2hs-st ol{margin:0;padding-left:1.3rem;font-size:.94rem;line-height:1.55}
+.a2hs-st li{margin:.15rem 0}
+.a2hs-st .k{font-weight:700;color:var(--ink);white-space:nowrap}
+.a2hs-st svg{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;color:var(--accent)}
+.a2hs-note{font-size:.84rem!important;color:var(--muted)}
+.a2hs-ok{display:none;font-weight:600;color:var(--accent)}
+.a2hs[data-os="ios"] .a2hs-st[data-os="android"],.a2hs[data-os="android"] .a2hs-st[data-os="ios"],.a2hs.can .a2hs-st[data-os="android"]{display:none}
+.a2hs.done .a2hs-ok{display:block}
+.a2hs.done .a2hs-b,.a2hs.done .a2hs-st,.a2hs.done .a2hs-note{display:none}
 /* — Sade: the same page as a clean, modern app — */
 :root[data-look="sade"] .brand{font-family:var(--f-ui);font-weight:700;letter-spacing:-.01em}
 :root[data-look="sade"] .brand .mark{display:none}
@@ -293,9 +316,10 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 :root[data-look="sade"] details.info > summary{padding:.9rem 1.05rem}
 :root[data-look="sade"] details.info > summary h2{font-size:1.1rem}
 :root[data-look="sade"] .info-body{padding:0 1.1rem 1.1rem}
-:root[data-look="sade"] .home .infos > .rule{margin:.6rem 0}
+:root[data-look="sade"] .home .infos > .rule{margin:0 0 .6rem}
 :root[data-look="sade"] .pager a{border-radius:var(--r-card)}
 :root[data-look="sade"] .pager span{font-family:var(--f-ui)}
+:root[data-look="sade"] .a2hs h2{font-family:var(--f-ui)}
 @media (max-width:560px){
   .grid{grid-template-columns:1fr} .s-ar{font-size:1.4rem} .brand{font-size:.98rem} .brand .mark{width:28px;height:28px}
   .hero h1{font-size:2.05rem}
