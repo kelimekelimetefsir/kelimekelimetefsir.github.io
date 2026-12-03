@@ -7,7 +7,7 @@ Her tefsir ayetlerdeki kelimeleri tek tek ele alır: kelimenin Kur’an’ın in
 
 Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/fatiha.html) · [Âyetü’l-Kürsî](https://kelimekelimetefsir.github.io/kursi.html) · [Âmenerresûlü](https://kelimekelimetefsir.github.io/amener.html) · [Yâsîn](https://kelimekelimetefsir.github.io/yasin.html) · [Mülk](https://kelimekelimetefsir.github.io/mulk.html) · [Nebe’](https://kelimekelimetefsir.github.io/nebe.html) · [Fîl](https://kelimekelimetefsir.github.io/fil.html) · [Kureyş](https://kelimekelimetefsir.github.io/kureys.html) · [Mâûn](https://kelimekelimetefsir.github.io/maun.html) · [Kevser](https://kelimekelimetefsir.github.io/kevser.html) · [Kâfirûn](https://kelimekelimetefsir.github.io/kafirun.html) · [Nasr](https://kelimekelimetefsir.github.io/nasr.html) · [Tebbet](https://kelimekelimetefsir.github.io/tebbet.html) · [İhlâs](https://kelimekelimetefsir.github.io/ihlas.html) · [Felak](https://kelimekelimetefsir.github.io/felak.html) · [Nâs](https://kelimekelimetefsir.github.io/nas.html)
 
-Sayfanın görünüşü ana sayfadan seçilir: Çiçek bahçesi, Bahçe haritası ya da Sade. İçerik üçünde de aynıdır.
+Sayfanın görünüşü (Çiçek bahçesi ya da Sade) ve teması (Açık ya da Koyu) ana sayfadan seçilir. İçerik hepsinde aynıdır.
 
 ## Bu çalışma hakkında
 
