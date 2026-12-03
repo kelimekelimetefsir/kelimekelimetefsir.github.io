@@ -5,11 +5,13 @@ Her tefsir ayetlerdeki kelimeleri tek tek ele alır: kelimenin Kur’an’ın in
 
 **Okumak için: https://kelimekelimetefsir.github.io/**
 
-Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/#fatiha) · [Âyetü’l-Kürsî](https://kelimekelimetefsir.github.io/#kursi) · [Âmenerresûlü](https://kelimekelimetefsir.github.io/#amener) · [Yâsîn](https://kelimekelimetefsir.github.io/#yasin) · [Mülk](https://kelimekelimetefsir.github.io/#mulk) · [Nebe’](https://kelimekelimetefsir.github.io/#nebe) · [Fîl](https://kelimekelimetefsir.github.io/#fil) · [Kureyş](https://kelimekelimetefsir.github.io/#kureys) · [Mâûn](https://kelimekelimetefsir.github.io/#maun) · [Kevser](https://kelimekelimetefsir.github.io/#kevser) · [Kâfirûn](https://kelimekelimetefsir.github.io/#kafirun) · [Nasr](https://kelimekelimetefsir.github.io/#nasr) · [Tebbet](https://kelimekelimetefsir.github.io/#tebbet) · [İhlâs](https://kelimekelimetefsir.github.io/#ihlas) · [Felak](https://kelimekelimetefsir.github.io/#felak) · [Nâs](https://kelimekelimetefsir.github.io/#nas)
+Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/fatiha.html) · [Âyetü’l-Kürsî](https://kelimekelimetefsir.github.io/kursi.html) · [Âmenerresûlü](https://kelimekelimetefsir.github.io/amener.html) · [Yâsîn](https://kelimekelimetefsir.github.io/yasin.html) · [Mülk](https://kelimekelimetefsir.github.io/mulk.html) · [Nebe’](https://kelimekelimetefsir.github.io/nebe.html) · [Fîl](https://kelimekelimetefsir.github.io/fil.html) · [Kureyş](https://kelimekelimetefsir.github.io/kureys.html) · [Mâûn](https://kelimekelimetefsir.github.io/maun.html) · [Kevser](https://kelimekelimetefsir.github.io/kevser.html) · [Kâfirûn](https://kelimekelimetefsir.github.io/kafirun.html) · [Nasr](https://kelimekelimetefsir.github.io/nasr.html) · [Tebbet](https://kelimekelimetefsir.github.io/tebbet.html) · [İhlâs](https://kelimekelimetefsir.github.io/ihlas.html) · [Felak](https://kelimekelimetefsir.github.io/felak.html) · [Nâs](https://kelimekelimetefsir.github.io/nas.html)
+
+Sayfanın görünüşü ana sayfadan seçilir: Çiçek bahçesi, Bahçe haritası ya da Sade. İçerik üçünde de aynıdır.
 
 ## Bu çalışma hakkında
 
-Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar ve yöntem” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.
+Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.
 
 ## Hata bildirimi
 
