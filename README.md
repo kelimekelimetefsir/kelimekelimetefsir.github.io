@@ -9,7 +9,7 @@ Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/fatiha.html) · [Âyetü
 
 Sayfanın görünüşü (Çiçek bahçesi ya da Sade) ve teması (Açık ya da Koyu) ana sayfadan seçilir. İçerik hepsinde aynıdır.
 
-Telefonda siteyi ana ekrana ekleyebilirsiniz: ana sayfanın en altındaki “Ana ekrana ekleyin” bölümü yolu gösterir; çiçek simgesine dokununca site doğrudan açılır.
+Telefonda siteyi ana ekrana ekleyebilirsiniz: ana sayfanın en altındaki “Ana ekrana ekleyin” bölümü yolu gösterir; gül simgesine dokununca site doğrudan açılır.
 
 ## Bu çalışma hakkında
 
