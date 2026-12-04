@@ -83,6 +83,15 @@ a.dyl:focus-visible{outline:2px solid var(--dy);outline-offset:2px}
 .vmean .dyl{width:27px;height:27px;margin-left:.1rem;vertical-align:-7px}
 .vmean .dyl::before{width:15px;height:15px}
 .nw{white-space:nowrap}
+/* full text of the surah: one large listen button beside the besmele (the whole surah on Diyanet's site) */
+.has-listen{display:grid;grid-template-columns:58px minmax(0,1fr) 58px;column-gap:10px;align-items:center}
+.has-listen > *{grid-column:2}
+.has-listen > .listen{grid-column:1;grid-row:1 / span 3;display:flex;flex-direction:column;align-items:center;gap:5px}
+.versehead.has-listen{grid-template-columns:58px minmax(0,1fr)}
+.versehead.has-listen > .listen{align-self:start;margin-top:.35rem}
+.dyl.dyl-big{width:52px;height:52px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.dyl.dyl-big::before{width:26px;height:26px}
+.listen-t{font:600 .72rem/1 var(--f-ui);color:var(--dy);letter-spacing:.02em}
 .dyl-demo{width:22px;height:22px;vertical-align:-6px}
 .dyl-demo::before{width:13px;height:13px}
 .versehead{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:12px 18px 10px;margin:1rem 0;box-shadow:var(--shadow)}
@@ -157,6 +166,7 @@ html:not(.js) .prefs{display:none}
 :root[data-look="sade"] a.vno:hover{background:var(--card);border-color:var(--accent);color:var(--accent)}
 :root[data-look="sade"] .dyl{background:var(--accent-soft);color:var(--accent)}
 :root[data-look="sade"] a.dyl:hover,:root[data-look="sade"] a.dyl:focus-visible{background:var(--accent);color:var(--card)}
+:root[data-look="sade"] .listen-t{color:var(--accent)}
 :root[data-look="sade"] figure.q{border-right-color:var(--accent)}
 :root[data-look="sade"] .chip{background:var(--bg2);border-color:transparent}
 :root[data-look="sade"] .tablewrap{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm)}
@@ -188,6 +198,10 @@ html:not(.js) .prefs{display:none}
   table.cmp td.cw > .ar, table.cmp .oz-alt > .ar{padding-left:.3rem}
   table.cmp td[data-label]::before{content:attr(data-label);display:block;font:600 .68rem/1.4 var(--f-ui);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:.75rem;margin-bottom:.35rem}
   :root[data-look="sade"] .wrap > header{padding:18px 16px 16px}
+  .has-listen{grid-template-columns:48px minmax(0,1fr) 30px;column-gap:8px}
+  .versehead.has-listen{grid-template-columns:48px minmax(0,1fr)}
+  .dyl.dyl-big{width:46px;height:46px}
+  .dyl.dyl-big::before{width:23px;height:23px}
   :root[data-look="sade"] .tablewrap{padding:0 .85rem}
   :root[data-look="sade"] table.cmp tbody tr:last-child{border-bottom:0}
 }
@@ -215,12 +229,12 @@ html:not(.js) #colorToggle{display:none}
 html:not(.js) .tema-t{display:none}
 /* home */
 .hero{text-align:center;padding:10px 0 4px}
-.hero .bouquet{display:flex;justify-content:center;align-items:flex-end;gap:2px;height:64px;margin:0 auto .6rem}
+.hero .bouquet{display:flex;justify-content:center;align-items:flex-end;gap:22px;height:46px;margin:0 auto .75rem}
 .hero .bouquet > span{display:block}
 .hero .bouquet .b{display:block;width:100%;height:100%}
-.hero .bouquet > span:nth-child(1){width:42px;height:42px;transform:rotate(-14deg)}
-.hero .bouquet > span:nth-child(2){width:60px;height:60px}
-.hero .bouquet > span:nth-child(3){width:42px;height:42px;transform:rotate(14deg)}
+.hero .bouquet > span:nth-child(1){width:30px;height:30px;transform:rotate(-10deg)}
+.hero .bouquet > span:nth-child(2){width:40px;height:40px}
+.hero .bouquet > span:nth-child(3){width:30px;height:30px;transform:rotate(10deg)}
 .hero .bouquet svg{display:block;width:100%;height:100%}
 .hero h1{font-size:2.6rem;letter-spacing:-.015em}
 .hero .lead{max-width:32em;margin:.6rem auto 0;color:var(--muted)}
