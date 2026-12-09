@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="tr" data-look="bahce">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kelime Kelime Tefsir</title>
+<meta name="description" content="Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Yâsîn, Mülk, Nebe’, Vâkıa ve namaz surelerinin (Fîl–Nâs) kelime kelime tefsiri: her kelimenin kökü, anlamı ve ayette neden o kelimenin seçildiği.">
+<link rel="canonical" href="https://kelimekelimetefsir.github.io/">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#F5F8F0">
+<meta name="application-name" content="Kelime Tefsir">
+<meta name="apple-mobile-web-app-title" content="Kelime Tefsir">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="icon" href="simge-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Kelime Kelime Tefsir">
+<meta property="og:title" content="Kelime Kelime Tefsir">
+<meta property="og:description" content="Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Yâsîn, Mülk, Nebe’, Vâkıa ve namaz surelerinin (Fîl–Nâs) kelime kelime tefsiri: her kelimenin kökü, anlamı ve ayette neden o kelimenin seçildiği.">
+<meta property="og:url" content="https://kelimekelimetefsir.github.io/">
+<meta property="og:image" content="https://kelimekelimetefsir.github.io/kapak.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kelime Kelime Tefsir: Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Yâsîn, Mülk, Nebe’, Vâkıa ve Fîl’den Nâs’a namaz sureleri">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var h=location.hash.slice(1);try{h=decodeURIComponent(h)}catch(e){}var m=h.match(/^(fatiha|kursi|amener|yasin|mulk|nebe|vakia|fil|kureys|maun|kevser|kafirun|nasr|tebbet|ihlas|felak|nas)(-.*)?$/);if(m)location.replace(m[1]+'.html'+(m[2]?'#'+h:''));})();</script>
+<script>document.documentElement.classList.add('js');</script>
+<script>(function(){var r=document.documentElement,l=null,t=null,h=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema');h=localStorage.getItem('tefsir-harf-boyu')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');r.setAttribute('data-harf',h==='iri'?'iri':'normal');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script><script>(function (G) {
+var SLUGS = ["fatiha", "kursi", "amener", "yasin", "mulk", "nebe", "vakia", "fil", "kureys", "maun", "kevser", "kafirun", "nasr", "tebbet", "ihlas", "felak", "nas"], COLS = ["#E7849B", "#9C88D8", "#6FB0DA", "#F2B833", "#F0A24E", "#C084C4", "#EE8873", "#D9659B", "#5A8FD8", "#3FA3B5", "#D9545B", "#E8803A", "#A84A6A", "#8E6BC9", "#F29C78", "#D8C13A", "#7E5AA8", "#F0A3BC", "#3E7CC0"], WARM = ["#F2B833", "#F0A24E", "#E8803A", "#D8C13A", "#F29C78"], PURPLE = ["#9C88D8", "#8E6BC9", "#7E5AA8", "#C084C4"];
+function n(x) { return String(Math.round(x * 100) / 100); }
+function N() { return Array.prototype.map.call(arguments, n).join(' '); }
+function rgb(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
+function hex(c) {
+var s = '#';
+for (var i = 0; i < 3; i++) { var v = Math.max(0, Math.min(255, Math.round(c[i]))); s += (v < 16 ? '0' : '') + v.toString(16).toUpperCase(); }
+return s;
+}
+function mix(a, b, t) { var A = rgb(a), B = rgb(b); return hex([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t]); }
+function tint(h, t) { return mix(h, '#FFFFFF', t == null ? .42 : t); }
+function shade(h, t) { return mix(h, '#2A1A14', t == null ? .32 : t); }
+var GOLD = '#F6CF66', GOLD_D = '#D89A2E', BROWN = '#7A4A24', LEAF = '#7DBA88', LEAF_D = '#5E9E6B';
+var DIM = {
+yuvarlak: { 5: [11, 8.6], 7: [12.1, 6.8] },
+oval: { 9: [19, 4.1], 10: [19, 3.7], 11: [19, 3.45] },
+sivri: { 5: [20, 7.2], 7: [20.3, 5.7], 9: [20.4, 4.7], 10: [20.5, 4.2] },
+kalp: { 5: [20, 8.2], 7: [20, 6.3] },
+yelpaze: { 5: [20.5, 9.2], 7: [20.5, 7] },
+ince: { 13: [19.6, 2], 17: [20, 1.66], 21: [20, 1.38] },
+dalga: { 5: [19.5, 8.2], 7: [19.8, 6.4] },
+damla: { 5: [20, 8.4], 7: [20.3, 6.6] }
+};
+var FORMS = ['yuvarlak', 'oval', 'sivri', 'kalp', 'yelpaze', 'ince', 'dalga', 'damla'];
+var SPECIES = ['lale', 'aycicegi', 'pervane', 'ortanca', 'nilufer', 'can', 'hercai', 'lavanta'];
+var SURAH_KINDS = FORMS.concat(SPECIES, ['papatya']);   // 17 kinds: a different one for every surah page
+var CENTRES = ['nokta', 'halka', 'tohum'];
+function petal(form, k) {
+var c = 24, d = DIM[form][k], ln = d[0], w = d[1], y = c - ln;
+switch (form) {
+case 'yuvarlak': return '<circle cx="24" cy="' + n(c - ln) + '" r="' + n(w) + '"/>';
+case 'oval': return '<ellipse cx="24" cy="' + n(c - ln / 2 - 2.2) + '" rx="' + n(w) + '" ry="' + n(ln / 2) + '"/>';
+case 'ince': return '<ellipse cx="24" cy="' + n(c - ln / 2 - 2.6) + '" rx="' + n(w) + '" ry="' + n(ln / 2) + '"/>';
+case 'sivri': return '<path d="M24 24C' + N(c + w, c - ln * .34, c + w * .7, c - ln * .78, c, c - ln) + 'C' + N(c - w * .7, c - ln * .78, c - w, c - ln * .34, c, c) + 'Z"/>';
+case 'kalp': return '<path d="M24 24C' + N(c + w, c - ln * .3, c + w * 1.08, c - ln * .86, c + w * .46, y) + 'Q' + N(c, y + 3.4, c - w * .46, y) +
+'C' + N(c - w * 1.08, c - ln * .86, c - w, c - ln * .3, c, c) + 'Z"/>';
+case 'yelpaze': return '<path d="M' + N(c, c + 1) + 'L' + N(c + w * .32, c - ln * .22) + 'C' + N(c + w, c - ln * .58, c + w * .96, c - ln, c, c - ln) +
+'C' + N(c - w * .96, c - ln, c - w, c - ln * .58, c - w * .32, c - ln * .22) + 'Z"/>';
+case 'dalga': return '<path d="M24 24C' + N(c + w, c - ln * .3, c + w, c - ln * .72, c + w * .82, y + 2.2) + 'Q' + N(c + w * .62, y - .8, c + w * .3, y + 1) +
+'Q' + N(c, y - 1.6, c - w * .3, y + 1) + 'Q' + N(c - w * .62, y - .8, c - w * .82, y + 2.2) + 'C' + N(c - w, c - ln * .72, c - w, c - ln * .3, c, c) + 'Z"/>';
+default: return '<path d="M' + N(c, c - 1.5) + 'C' + N(c + w * 1.12, c - ln * .48, c + w * .92, c - ln - .4, c, c - ln - .4) +   // damla
+'C' + N(c - w * .92, c - ln - .4, c - w * 1.12, c - ln * .48, c, c - 1.5) + 'Z"/>';
+}
+}
+function ring(form, k, fill, stroke, scale, turn) {
+var p = petal(form, k), out = '';
+for (var i = 0; i < k; i++) out += '<g transform="rotate(' + n(turn + 360 * i / k) + ' 24 24)">' + p + '</g>';
+return '<g fill="' + fill + '" stroke="' + stroke + '" stroke-width=".7" stroke-linejoin="round"' +
+(scale !== 1 ? ' transform="translate(24 24) scale(' + scale + ') translate(-24 -24)"' : '') + '>' + out + '</g>';
+}
+function centre(kind, r) {
+if (kind === 'nokta') return '<circle cx="24" cy="24" r="' + n(r) + '" fill="' + GOLD + '" stroke="' + GOLD_D + '" stroke-width=".8"/>';
+if (kind === 'halka') return '<circle cx="24" cy="24" r="' + n(r + .4) + '" fill="' + BROWN + '"/><circle cx="24" cy="24" r="' + n(r * .45) + '" fill="' + GOLD + '"/>';
+var dots = '';
+for (var i = 0; i < 7; i++) { var a = 2 * Math.PI * i / 7; dots += '<circle cx="' + n(24 + 3.1 * Math.cos(a)) + '" cy="' + n(24 + 3.1 * Math.sin(a)) + '" r=".75"/>'; }
+return '<circle cx="24" cy="24" r="' + n(r + .3) + '" fill="' + GOLD + '" stroke="' + GOLD_D + '" stroke-width=".7"/><g fill="' + BROWN + '">' + dots + '</g>';
+}
+function radial(form, k, layers, cen, col, turn) {
+var s = shade(col), g = ring(form, k, col, s, 1, 0);
+if (layers === 2) g += ring(form, k, tint(col), s, .6, 180 / k);
+g += centre(cen, form === 'ince' ? 4.6 : 5.4);
+return turn ? '<g transform="rotate(' + n(turn) + ' 24 24)">' + g + '</g>' : g;
+}
+function special(kind, col) {
+var t = tint(col), s = shade(col), i, k, out;
+if (kind === 'lale') {
+return '<path d="M24 30v15" stroke="' + LEAF_D + '" stroke-width="2.6" stroke-linecap="round" fill="none"/>' +
+'<path d="M24 41.5c-1.3-5.4-5.5-8.4-11.2-8.1 1.5 5.4 5.7 8.3 11.2 8.1z" fill="' + LEAF + '"/>' +
+'<path fill="' + col + '" stroke="' + s + '" stroke-width=".7" d="M24 4.5c-3.6 3.8-5.5 8.2-5.6 12.7-2.5-3.4-6-5.6-9.6-6.4-.5 10 4.3 19.3 15.2 20.2 ' +
+'10.9-.9 15.7-10.2 15.2-20.2-3.6.8-7.1 3-9.6 6.4C29.5 12.7 27.6 8.3 24 4.5z"/>' +
+'<path d="M24 4.5c-3.6 3.8-5.5 8.2-5.6 12.7 1.7 3.4 3.6 7.1 5.6 13.6 2-6.5 3.9-10.2 5.6-13.6C29.5 12.7 27.6 8.3 24 4.5z" fill="' + t + '" opacity=".75"/>';
+}
+if (kind === 'aycicegi') {
+var seeds = '';
+[[2.4, 5], [4.6, 11]].forEach(function (q) {
+for (var j = 0; j < q[1]; j++) { var a = 2 * Math.PI * j / q[1]; seeds += '<circle cx="' + n(24 + q[0] * Math.cos(a)) + '" cy="' + n(24 + q[0] * Math.sin(a)) + '" r=".7"/>'; }
+});
+return ring('sivri', 10, col, s, 1, 0) + ring('sivri', 10, tint(col, .2), s, .82, 18) +
+'<circle cx="24" cy="24" r="8.6" fill="#6B3E1E"/><g fill="#C58A3A">' + seeds + '</g>';
+}
+if (kind === 'pervane') {
+var pet = 'M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z',
+heart = 'M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z', ps = '', hs = '';
+for (i = 0; i < 5; i++) {
+ps += '<g transform="rotate(' + 72 * i + ' 24 24)"><path d="' + pet + '"/></g>';
+hs += '<g transform="rotate(' + 72 * i + ' 24 24)"><path d="' + heart + '"/></g>';
+}
+return '<g fill="' + col + '" stroke="' + s + '" stroke-width=".7" stroke-linejoin="round">' + ps + '</g>' +
+'<g fill="#F7D774" opacity=".95">' + hs + '</g><circle cx="24" cy="24" r="2.3" fill="' + GOLD_D + '"/>';
+}
+if (kind === 'ortanca') {
+var spots = [[16, 15], [24, 12.5], [32, 15], [12.5, 22.5], [20, 21], [28, 21], [35.5, 22.5], [16.5, 29], [24, 28.5], [31.5, 29]],
+tones = [col, tint(col, .3), shade(col, .14)], fl = '';
+for (i = 0; i < spots.length; i++) {
+var x = spots[i][0], y = spots[i][1], turn = (i * 29) % 72, pt = '';
+for (k = 0; k < 5; k++) {
+var r = (turn + 72 * k) * Math.PI / 180;
+pt += '<circle cx="' + n(x + 2.35 * Math.sin(r)) + '" cy="' + n(y - 2.35 * Math.cos(r)) + '" r="1.95"/>';
+}
+fl += '<g fill="' + tones[(i * 2) % 3] + '" stroke="' + s + '" stroke-width=".45">' + pt + '</g>' +
+'<circle cx="' + x + '" cy="' + y + '" r=".95" fill="' + tint(col, .7) + '"/>';
+}
+return '<path d="M23 36.5c-5.4 4.6-11.6 5.3-16 3.4 3.4-4.6 9.3-6.4 16-3.4z" fill="' + LEAF + '"/>' +
+'<path d="M25 33.4c5.2 3.8 11.2 4.3 15.4 2.4-3.2-4.2-8.8-5.6-15.4-2.4z" fill="' + LEAF_D + '"/>' + fl;
+}
+if (kind === 'nilufer') {
+return '<g transform="translate(0 -3)"><path d="M6 38c6 2.6 12 3 18 3s12-.4 18-3" stroke="' + tint(col, .3) + '" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+'<g stroke="' + s + '" stroke-width=".7" stroke-linejoin="round">' +
+'<path fill="' + tint(col, .25) + '" d="M24 38c-9 0-16-4-19-11 6-1 12 1 16 5-2-6-1-12 3-17 4 5 5 11 3 17 4-4 10-6 16-5-3 7-10 11-19 11z"/>' +
+'<path fill="' + col + '" d="M24 37c-5-3-7.5-8.5-7-15 3 2 5.4 5.4 7 9.6 1.6-4.2 4-7.6 7-9.6.5 6.5-2 12-7 15z"/>' +
+'<path fill="' + tint(col, .45) + '" d="M24 36c-2.6-3.6-3.4-8.4-2.4-13.4 1 .9 1.8 2 2.4 3.3.6-1.3 1.4-2.4 2.4-3.3 1 5-0.2 9.8-2.4 13.4z"/></g></g>';
+}
+if (kind === 'can') {
+return '<path d="M24 6v6" stroke="' + LEAF_D + '" stroke-width="2.2" stroke-linecap="round"/>' +
+'<path d="M24 6c5 0 8 3 10 6" stroke="' + LEAF_D + '" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+'<path fill="' + col + '" stroke="' + s + '" stroke-width=".8" stroke-linejoin="round" d="M24 11c-6.2 0-9.6 5-10 12-.3 5-1.6 9-4.4 12.4 3 .9 5.4-.4 7.1-1.4 ' +
+'1 1.6 2.8 2.6 4.6 2.6 1.1 0 2-.3 2.7-.8.7.5 1.6.8 2.7.8 1.8 0 3.6-1 4.6-2.6 1.7 1 4.1 2.3 7.1 1.4-2.8-3.4-4.1-7.4-4.4-12.4-.4-7-3.8-12-10-12z"/>' +
+'<path fill="' + t + '" d="M24 13c-3 1.2-4.6 5-4.8 9.8-.2 4.6-.8 8.2-2.2 11.2 1.7-.6 2.8-1.6 3.8-2.6 1 1.6 2.1 2.4 3.2 2.4z" opacity=".7"/>' +
+'<circle cx="24" cy="36.4" r="1.6" fill="' + GOLD_D + '"/>';
+}
+if (kind === 'hercai') {
+var face = '#F6D45C', faceD = '#C99A22';
+return '<g stroke="' + s + '" stroke-width=".7" stroke-linejoin="round">' +
+'<ellipse cx="17" cy="14.6" rx="8.2" ry="9.2" fill="' + col + '"/><ellipse cx="31" cy="14.6" rx="8.2" ry="9.2" fill="' + col + '"/>' +
+'<ellipse cx="13.2" cy="27" rx="8" ry="7.4" fill="' + tint(col, .3) + '"/><ellipse cx="34.8" cy="27" rx="8" ry="7.4" fill="' + tint(col, .3) + '"/></g>' +
+'<ellipse cx="24" cy="33.4" rx="9.8" ry="8.6" fill="' + face + '" stroke="' + faceD + '" stroke-width=".7"/>' +
+'<g stroke="' + shade(col, .35) + '" stroke-width=".95" stroke-linecap="round" fill="none">' +
+'<path d="M24 30.4v6.2M21.2 30.4l-2.4 4.8M26.8 30.4l2.4 4.8M20.6 27.2l-4.6-.6M27.4 27.2l4.6-.6"/></g>' +
+'<circle cx="24" cy="27.6" r="2.7" fill="#FFF7DA" stroke="' + faceD + '" stroke-width=".7"/><circle cx="24" cy="27.6" r="1.1" fill="' + GOLD_D + '"/>';
+}
+var buds = '', B = [[0, 6], [-2.6, 10], [2.6, 10.5], [-2.8, 15], [2.8, 15.5], [-2.5, 20], [2.5, 20.5], [0, 24.5]];
+for (i = 0; i < B.length; i++) {
+buds += '<ellipse cx="' + n(24 + B[i][0]) + '" cy="' + B[i][1] + '" rx="2.6" ry="3.3" fill="' + (i % 2 ? col : tint(col, .25)) + '" stroke="' + s + '" stroke-width=".6"/>';
+}
+return '<path d="M24 22v23" stroke="' + LEAF_D + '" stroke-width="2.4" stroke-linecap="round"/>' +
+'<path d="M24 38c-4-1.2-7-4-8-8 4.4.6 7.2 3.4 8 8z" fill="' + LEAF + '"/><path d="M24 34c4-1.2 7-4 8-8-4.4.6-7.2 3.4-8 8z" fill="' + LEAF_D + '"/>' + buds;
+}
+function flower(f) {
+return f.form ? radial(f.form, f.k, f.layers, f.centre, f.col, f.turn) : f.dz ? daisy(f) : special(f.kind, f.col);
+}
+function daisy(f) {
+var o = f.dz, c = f.col;
+return '<g transform="scale(.75)">' + papatya({ pal: [c, shade(c), tint(c, .5)], k: o.k, shape: o.shape, layers: o.layers,
+backPal: o.layers === 2 ? [tint(c, .4), shade(c, .15), tint(c, .65)] : null, ctr: o.ctr, dots: o.dots }) + '</g>';
+}
+var PC = {
+white: ['#FFFDF8', '#E3D6C4', '#FFFFFF'], cream: ['#FFF5E4', '#E8D2B2', '#FFFBF3'], blush: ['#F7C6D2', '#E39CB0', '#FDE6EC'],
+rose: ['#F1C0CF', '#D893AA', '#FAE1E9'], peach: ['#FBCFB6', '#EBA486', '#FDE6D9'], coral: ['#F8BDAE', '#E89481', '#FCDBD2'],
+butter: ['#FBE6A0', '#E9C66A', '#FEF4D0'], lavender: ['#DCCFF3', '#B39FE0', '#EFE9FB'], lilac: ['#EACAEF', '#CC9FD9', '#F6E7F8'],
+sky: ['#C8DEF5', '#99BFE6', '#E6F0FB'], periwinkle: ['#CBCEF3', '#A0A5E4', '#E7E8FB'], apricot: ['#FAD6A8', '#EAB271', '#FDEBD3'],
+orchid: ['#E6C3E8', '#C693CB', '#F4E3F5']
+};
+var CEN = {
+gold: ['#F6CF6A', '#DDA33E', '#FFF0B8'], honey: ['#F3C27A', '#D69A4A', '#FCE2B4'], lemon: ['#F7DE7E', '#DDB955', '#FFF4C4'],
+apricot: ['#F2B27E', '#D58A52', '#FAD4B2'], plum: ['#B39AC4', '#8E76A3', '#D8CAE4'], blush: ['#F2A9BD', '#D7839A', '#FAD3DE']
+};
+var LILY = [
+['#F2B5C7', '#F7CAD7', '#FBDFE7', '#D88FA7'], ['#D6C6F0', '#E2D6F5', '#EEE7FA', '#AE9AD8'], ['#F8C4AA', '#FBD5C2', '#FDE6DA', '#E09B7C'],
+['#F5DC92', '#F8E6B0', '#FBF1D2', '#D7B25A'], ['#EEE6DC', '#F6F1EA', '#FFFCF7', '#CDBBA6'], ['#BED5F1', '#D0E1F5', '#E3EDF9', '#8FB2DD'],
+['#E8B7D8', '#F0CBE4', '#F7E0EF', '#C88AB4'], ['#F5B8AD', '#F9CBC3', '#FCDFD9', '#DD8F82']
+];
+var PAD = [['#C9E7D2', '#B3DCC0', '#86C29E'], ['#D2E8C6', '#BADBA9', '#8DBF7E'], ['#C5E4DC', '#ABD6CA', '#7FB9A9']];
+var TULIP_FORM = { classic: [19, 25, 2.14], lily: [17, 27, 1.98], fringed: [18.5, 25.5, 2.1], double: [19.5, 24.5, 2.97] };  // size, centre y, viewBox y
+var GW = 400, GH = 100, GGAP = 3, GARDEN_COUNTS = [5, 7, 9, 11, 13];
+var GARDEN_KINDS = FORMS.concat(SPECIES, ['papatya']);
+var TIER = { big: [70, 92], mid: [42, 62], small: [24, 36] }, GFILL = [.45, .55], GMIN = 5, GMAX = 13;
+var NOT_BIG = ['lavanta', 'can'], NOT_SMALL = ['nilufer', 'ortanca', 'lavanta'];
+var EXT = {
+'lale.b': [.535, .305, .305, .455, .465], 'nilufer.b': [.53, .505, .505, .275, .285], ortanca: [.51, .375, .375, .345, .375],
+ince: [.5, .495, .495, .495, .495], lale: [.485, .345, .345, .435, .485], lavanta: [.485, .185, .185, .465, .485],
+nilufer: [.48, .425, .425, .275, .335], oval: [.475, .465, .465, .465, .465], pervane: [.47, .445, .445, .465, .405],
+damla: [.465, .455, .455, .455, .455], yelpaze: [.46, .455, .455, .455, .455], hercai: [.46, .415, .415, .415, .405],
+sivri: [.46, .455, .455, .455, .455], aycicegi: [.46, .435, .435, .455, .455], kalp: [.455, .445, .445, .445, .445],
+dalga: [.45, .445, .445, .445, .445], papatya: [.445, .445, .445, .435, .435], yuvarlak: [.44, .435, .435, .435, .435],
+can: [.42, .325, .325, .415, .315]
+};
+function lin(id, x1, y1, x2, y2, c1, c2) {
+return '<linearGradient id="' + id + '" gradientUnits="userSpaceOnUse" x1="' + n(x1) + '" y1="' + n(y1) + '" x2="' + n(x2) + '" y2="' + n(y2) + '">' +
+'<stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></linearGradient>';
+}
+function gring(cx, cy, k, p, fill, stroke, sw, turn) {
+var out = '';
+for (var i = 0; i < k; i++) out += '<g transform="rotate(' + n(turn + 360 * i / k) + ' ' + N(cx, cy) + ')">' + p + '</g>';
+return '<g fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + sw + '" stroke-linejoin="round">' + out + '</g>';
+}
+function petalD(L, W) { return 'M0 0C' + N(W * .95, -L * .2, W * .78, -L * .7, 0, -L) + 'C' + N(-W * .78, -L * .7, -W * .95, -L * .2, 0, 0) + 'Z'; }
+function nilufer(o) {
+var cx = 32, cy = 49, rx = 30.5, ry = 6.6, a1 = 56 * Math.PI / 180, a2 = 78 * Math.PI / 180, c = o.pal, pd = o.pad, by = cy - 3.5;
+var out = '<path d="M' + N(cx + rx * Math.cos(a2), cy + ry * Math.sin(a2)) + 'A' + N(rx, ry) + ' 0 1 1 ' + N(cx + rx * Math.cos(a1), cy + ry * Math.sin(a1)) +
+'L' + N(cx + 2, cy + .6) + 'Z" fill="' + pd[0] + '" stroke="' + pd[2] + '" stroke-width=".7" stroke-linejoin="round"/>' +
+'<path d="M' + N(cx - 23, cy + 1.2) + 'C' + N(cx - 14, cy + 4.2, cx + 4, cy + 4.6, cx + 15, cy + 2) + '" stroke="' + pd[1] + '" stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".9"/>';
+function rg(angles, L, W, yb, fill, spread) {
+var s = '';
+angles.forEach(function (a) {
+s += '<path transform="translate(' + N(cx + Math.sin(a * Math.PI / 180) * (spread || 2.6), yb) + ') rotate(' + n(a) + ')" d="' + petalD(L, W) +
+'" fill="' + fill + '" stroke="' + c[3] + '" stroke-width=".6" stroke-linejoin="round"/>';
+});
+return s;
+}
+out += rg([-99, 99], 20, 6.4, by + 1.6, c[0], 3) + rg([-70, -35, 0, 35, 70], 23, 7, by, c[0]);
+var sy = by - 16.5, st = '<g fill="#F6D27A" stroke="#DDA94A" stroke-width=".45">';
+[-5.2, -2.6, 0, 2.6, 5.2].forEach(function (dx) {
+var ex = cx + dx, ey = sy + Math.abs(dx) * .3;
+st += '<ellipse cx="' + n(ex) + '" cy="' + n(ey) + '" rx="1.35" ry="2.5" transform="rotate(' + n(dx * 5) + ' ' + N(ex, ey) + ')"/>';
+});
+return out + st + '</g>' + rg([-50, -17, 17, 50], 21, 7.6, by + .6, c[1]) + rg([-29, 0, 29], 18.5, 8.2, by + 1.4, c[2]);
+}
+function papatya(o) {
+var cx = 32, cy = 32, R = 27, p = o.pal || PC[o.col], L = R * .8, W = R * .27, gap = R * .16, out = '', fill = p[0];
+function pet(Lx, Wx) {
+if (o.shape === 'ellipse') return '<ellipse cx="32" cy="' + n(cy - gap - Lx / 2) + '" rx="' + n(Wx / 2) + '" ry="' + n(Lx / 2) + '"/>';
+if (o.shape === 'thin') return '<ellipse cx="32" cy="' + n(cy - gap - Lx * 1.04 / 2) + '" rx="' + n(Wx * .35) + '" ry="' + n(Lx * .52) + '"/>';
+var w, d;
+if (o.shape === 'spoon') {
+w = Wx * .55;
+d = 'M' + N(cx, cy) + 'C' + N(cx + w * 1.15, cy - Lx * .42, cx + w * .95, cy - Lx, cx, cy - Lx) + 'C' + N(cx - w * .95, cy - Lx, cx - w * 1.15, cy - Lx * .42, cx, cy) + 'Z';
+} else if (o.shape === 'pointed') {
+w = Wx * .62;
+d = 'M' + N(cx, cy) + 'C' + N(cx + w, cy - Lx * .35, cx + w * .62, cy - Lx * .82, cx, cy - Lx) + 'C' + N(cx - w * .62, cy - Lx * .82, cx - w, cy - Lx * .35, cx, cy) + 'Z';
+} else {   // notched
+w = Wx * .58;
+d = 'M' + N(cx, cy) + 'C' + N(cx + w, cy - Lx * .32, cx + w * 1.08, cy - Lx * .86, cx + w * .42, cy - Lx) + 'L' + N(cx, cy - Lx + Lx * .1) +
+'L' + N(cx - w * .42, cy - Lx) + 'C' + N(cx - w * 1.08, cy - Lx * .86, cx - w, cy - Lx * .32, cx, cy) + 'Z';
+}
+return '<g transform="translate(0 ' + n(-gap) + ')"><path d="' + d + '"/></g>';
+}
+if (o.two) { out += '<defs>' + lin('pp', cx, cy - gap, cx, cy - gap - L, p[1], p[2]) + '</defs>'; fill = 'url(#pp)'; }
+if (o.layers === 2) { var b = o.backPal || PC[o.back]; out += gring(cx, cy, o.k, pet(L, W), b[0], b[1], .5, 180 / o.k); }
+out += gring(cx, cy, o.k, pet(L * (o.layers === 2 ? .9 : 1), W), fill, p[1], .55, 0);
+if (o.stripe) out += gring(cx, cy, o.k, '<path d="M' + N(cx, cy - gap - L * .18) + 'L' + N(cx, cy - gap - L * .82) + '"/>', 'none', o.stripe, .7, 0);
+var c = CEN[o.ctr], r = R * .28;
+out += '<defs><radialGradient id="pc" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="' + c[2] + '"/><stop offset="1" stop-color="' + c[0] + '"/></radialGradient></defs>';
+if (o.ring) out += '<circle cx="32" cy="32" r="' + n(r * 1.28) + '" fill="' + o.ring + '"/>';
+out += '<circle cx="32" cy="32" r="' + n(r) + '" fill="url(#pc)" stroke="' + c[1] + '" stroke-width=".6"/>';
+if (o.dots) {
+out += '<g fill="' + c[1] + '" opacity=".55">';
+[[r * .45, 7, .2], [r * .78, 13, 0]].forEach(function (q) {
+for (var i = 0; i < q[1]; i++) { var a = 2 * Math.PI * i / q[1] + q[2]; out += '<circle cx="' + n(cx + q[0] * Math.cos(a)) + '" cy="' + n(cy + q[0] * Math.sin(a)) + '" r="' + n(r * .07) + '"/>'; }
+});
+out += '</g>';
+}
+return out;
+}
+function tp(cx, cy, k, s) {
+var t = s.split(' '), out = '', i, j = 0, prevNum = false;
+for (i = 0; i < t.length; i++) {
+if (/^[A-Z]$/.test(t[i])) { out += t[i]; j = 0; prevNum = false; continue; }
+out += (prevNum ? ' ' : '') + n(j % 2 ? cy + parseFloat(t[i]) * k : cx + parseFloat(t[i]) * k); j++; prevNum = true;
+}
+return out;
+}
+function rim(top, x0, x1, count, hi, lo) {   // the jagged rim of a fringed tulip: its points, left to right
+var pts = [];
+for (var i = 0; i < count; i++) {
+pts.push(n(x0 + (x1 - x0) * i / (count - 1)) + ' ' + n(-(top + (i % 2 ? hi : 0) + (lo && i >= 3 && i <= 9 ? lo : 0))));
+}
+return pts;
+}
+function laleHead(cx, cy, size, o) {
+var p = PC[o.col], k = size / 12, out = '', fo = p[0], back, mid;
+if (o.grad) { out += '<defs>' + lin('lg', cx, cy + 11 * k, cx, cy - 12 * k, p[1], p[2]) + '</defs>'; fo = 'url(#lg)'; }
+var cup = 'M -9 -4 C -9.6 6 -5 11 0 11 C 5 11 9.6 6 9 -4';
+if (o.form === 'classic') {
+back = cup + ' C 7.5 -9 4.5 -11 2.6 -11.5 C 2.8 -6 1.4 -3 0 -2 C -1.4 -3 -2.8 -6 -2.6 -11.5 C -4.5 -11 -7.5 -9 -9 -4 Z';
+mid = 'M 0 11 C -5 8 -5.6 -3 0 -10.5 C 5.6 -3 5 8 0 11 Z';
+} else if (o.form === 'lily') {
+back = 'M -7.5 -2 C -8.5 7 -4.5 11 0 11 C 4.5 11 8.5 7 7.5 -2 C 9 -7 11 -11 12.5 -14 C 8 -12 4 -7 0 -3 C -4 -7 -8 -12 -12.5 -14 C -11 -11 -9 -7 -7.5 -2 Z';
+mid = 'M 0 11 C -4.6 7 -4.2 -5 0 -14.5 C 4.2 -5 4.6 7 0 11 Z';
+} else if (o.form === 'fringed') {
+back = cup + ' L ' + rim(9, -9, 9, 13, 1.7, 1.5).reverse().join(' L ') + ' Z';
+var m = rim(10.5, -4.6, 4.6, 7, 1.6, 0);
+mid = 'M 0 11 C -5 8 -5.4 -3 ' + m[0] + ' L ' + m.slice(1).join(' L ') + ' C 5.4 -3 5 8 0 11 Z';
+} else {   // double
+back = 'M -10 -3 C -10.5 7 -5 11 0 11 C 5 11 10.5 7 10 -3 C 9 -9 5 -9 3.5 -6.5 C 2 -11 -2 -11 -3.5 -6.5 C -5 -9 -9 -9 -10 -3 Z';
+mid = 'M 0 11 C -6.4 9 -7.4 -1 -4 -5 C -2 -3 2 -3 4 -5 C 7.4 -1 6.4 9 0 11 Z';
+}
+out += '<path d="' + tp(cx, cy, k, back) + '" fill="' + fo + '" stroke="' + (o.edge || p[1]) + '" stroke-width="' + (o.edge ? 1.4 : .6) + '" stroke-linejoin="round"/>';
+out += '<path d="' + tp(cx, cy, k, mid) + '" fill="' + p[2] + '" stroke="' + p[1] + '" stroke-width=".55" stroke-linejoin="round" opacity=".92"/>';
+if (o.form === 'double') out += '<path d="' + tp(cx, cy, k, 'M -3.5 -2 C -1.5 -6 1.5 -6 3.5 -2') + '" fill="' + p[0] + '" stroke="' + p[1] + '" stroke-width=".5"/>';
+if (o.stripes) {
+out += '<g stroke="' + o.stripes + '" stroke-width="' + n(.9 * k) + '" fill="none" stroke-linecap="round" opacity=".85">' +
+'<path d="' + tp(cx, cy, k, 'M -5.5 8 C -7.5 2 -7.2 -3 -6.2 -6') + '"/><path d="' + tp(cx, cy, k, 'M 5.5 8 C 7.5 2 7.2 -3 6.2 -6') + '"/>' +
+'<path d="' + tp(cx, cy, k, 'M 0 9 C -1.2 2 -0.8 -4 0 -8') + '"/></g>';
+}
+return out;
+}
+function lale(o) {
+var f = TULIP_FORM[o.form], cy = f[1], x = 32, y = 61.5, h = 22, w = 7;
+return '<path d="M32 ' + n(cy + 12) + 'C31.4 ' + n(cy + 20) + ' 32.6 ' + n((cy + 62) / 2 + 6) + ' 32 61.5" stroke="#8FC9A3" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
+'<path d="M' + N(x, y) + 'C' + N(x - w * 1.4, y - h * .25, x - w * 1.6, y - h * .7, x - w * .9, y - h) + 'C' + N(x - w * .4, y - h * .7, x - .2, y - h * .35, x, y) +
+'Z" fill="#B8DFC4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/>' +
+'<path d="M' + N(x - .4, y - 1) + 'C' + N(x - w * .7, y - h * .35, x - w * .95, y - h * .7, x - w * .85, y - h * .93) + '" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/>' +
+laleHead(32, cy, f[0], o);
+}
+function plan(seed) {
+var a = seed | 0;
+function rnd() {   // mulberry32
+a = a + 0x6D2B79F5 | 0;
+var t = Math.imul(a ^ a >>> 15, 1 | a);
+t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+return ((t ^ t >>> 14) >>> 0) / 4294967296;
+}
+function pick(list) { return list[Math.floor(rnd() * list.length)]; }
+function shuffle(list) {
+list = list.slice();
+for (var i = list.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), x = list[i]; list[i] = list[j]; list[j] = x; }
+return list;
+}
+var kinds = shuffle(SURAH_KINDS), cols = shuffle(COLS), used = {}, out = { flowers: {} };
+function take(pool) {
+for (var i = 0; i < cols.length; i++) if (!used[cols[i]] && (!pool || pool.indexOf(cols[i]) >= 0)) { used[cols[i]] = 1; return cols[i]; }
+return pick(pool || COLS);
+}
+var fl = SLUGS.map(function (s, i) {
+var kind = kinds[i % kinds.length], f = { slug: s };
+if (DIM[kind]) {
+var counts = Object.keys(DIM[kind]).map(Number);
+f.form = kind; f.k = pick(counts); f.layers = pick([1, 2]); f.centre = pick(CENTRES); f.turn = Math.round(rnd() * 360 / f.k * 10) / 10;
+} else if (kind === 'papatya') {
+f.kind = kind;
+f.dz = { k: pick([13, 15, 17, 19, 21]), shape: pick(['ellipse', 'thin', 'spoon', 'pointed', 'notched']), layers: pick([1, 2]),
+ctr: pick(['gold', 'honey', 'lemon', 'apricot']), dots: rnd() < .8 };
+} else f.kind = kind;
+return f;
+});
+fl.forEach(function (f) { if (f.kind === 'aycicegi') f.col = take(WARM); else if (f.kind === 'lavanta') f.col = take(PURPLE); });
+fl.forEach(function (f) { if (!f.col) f.col = take(null); out.flowers[f.slug] = f; });
+var sizes = [], filled = 0, aim = GW * GH * (GFILL[0] + rnd() * (GFILL[1] - GFILL[0])), nBig = pick([1, 1, 2]);
+function grow(tier) { var z = tier[0] + rnd() * (tier[1] - tier[0]); sizes.push(z); filled += z * z; }
+for (var nb = 0; nb < nBig; nb++) grow(TIER.big);
+while ((filled < aim || sizes.length < GMIN) && sizes.length < GMAX) grow(rnd() < .42 ? TIER.mid : TIER.small);
+if (sizes.length % 2 === 0) { if (sizes.length < GMAX) grow(TIER.small); else sizes.pop(); }
+sizes.sort(function (a, b) { return b - a; });
+if (sizes[sizes.length - 1] > TIER.small[1]) sizes[sizes.length - 1] = TIER.small[0] + rnd() * (TIER.small[1] - TIER.small[0]);   // always a small one too
+var kpool = shuffle(GARDEN_KINDS), gcols = shuffle(COLS), gused = {};
+function kindFor(z) {   // the first kind left that suits the size
+for (var i = 0; i < kpool.length; i++) {
+var k = kpool[i];
+if ((z >= TIER.big[0] && NOT_BIG.indexOf(k) >= 0) || (z <= TIER.small[1] && NOT_SMALL.indexOf(k) >= 0)) continue;
+kpool.splice(i, 1); return k;
+}
+return kpool.shift();
+}
+function gtake(pool) {
+for (var i = 0; i < gcols.length; i++) if (!gused[gcols[i]] && (!pool || pool.indexOf(gcols[i]) >= 0)) { gused[gcols[i]] = 1; return gcols[i]; }
+return pick(pool || COLS);
+}
+var items = sizes.map(function (size) {
+var kind = kindFor(size), g = { kind: kind, size: size };
+if (DIM[kind]) {
+g.form = kind; g.k = pick(Object.keys(DIM[kind]).map(Number)); g.layers = pick([1, 2]); g.centre = pick(CENTRES);
+g.turn = Math.round(rnd() * 360 / g.k * 10) / 10;
+} else if (kind === 'papatya') {
+var dc = pick(['white', 'white', 'cream', 'blush', 'rose', 'peach', 'coral', 'butter', 'lavender', 'lilac', 'sky', 'periwinkle', 'apricot', 'orchid']);
+var layers = pick([1, 2, 2]);
+g.papatya = {
+col: dc, k: pick([13, 15, 17, 19, 21]), shape: pick(['ellipse', 'ellipse', 'thin', 'spoon', 'pointed', 'notched']), layers: layers,
+back: layers === 2 ? pick(dc === 'white' ? ['cream', 'blush', 'butter', 'lavender', 'sky', 'peach'] : [dc, 'cream', 'white']) : null,
+ctr: pick(['gold', 'gold', 'honey', 'lemon', 'apricot', 'plum', 'blush']), dots: rnd() < .8,
+stripe: rnd() < .25 ? PC[dc][dc === 'white' ? 1 : 2] : null, two: rnd() < .2, ring: rnd() < .15 ? '#F6D9A0' : null
+};
+} else if (kind === 'lale' && rnd() < .5) {
+var tc = pick(['blush', 'rose', 'peach', 'coral', 'butter', 'lavender', 'lilac', 'sky', 'periwinkle', 'apricot', 'orchid', 'white', 'cream']);
+g.lale = { col: tc, form: pick(['classic', 'lily', 'fringed', 'double']), grad: rnd() < .3, stripes: rnd() < .3 ? pick(['#FFFFFF', PC[tc][1]]) : null, edge: rnd() < .15 ? '#FFFFFF' : null };
+} else if (kind === 'nilufer' && rnd() < .5) {
+g.nilufer = { pal: pick(LILY), pad: pick(PAD) };
+} else g.special = kind;
+return g;
+});
+items.forEach(function (g) { if (g.special === 'aycicegi') g.col = gtake(WARM); else if (g.special === 'lavanta') g.col = gtake(PURPLE); });
+items.forEach(function (g) { if ((g.form || g.special) && !g.col) g.col = gtake(null); });
+items.forEach(function (g) { g.ek = g.lale ? 'lale.b' : g.nilufer ? 'nilufer.b' : g.kind; });
+items.sort(function (a, b) { return b.size - a.size; });
+var placed = [];
+items.forEach(function (g) {
+var e = EXT[g.ek];
+for (var tries = 0; tries < 60; tries++) {
+var S = Math.round(g.size * 10) / 10, best = null, bestD = -1, found = 0;
+for (var t = 0; t < 400 && found < 8; t++) {
+var x0 = Math.ceil(e[1] * S * 10) / 10, x1 = Math.floor((GW - e[2] * S) * 10) / 10, y0 = Math.ceil(e[3] * S * 10) / 10,
+y1 = Math.floor((GH - e[4] * S) * 10) / 10, x = x0 + Math.round(rnd() * (x1 - x0) * 10) / 10, y = y0 + Math.round(rnd() * (y1 - y0) * 10) / 10,
+dmin = Infinity, free = true;
+for (var j = 0; j < placed.length; j++) {
+var q = placed[j], f = EXT[q.ek], gap = Math.sqrt((x - q.x) * (x - q.x) + (y - q.y) * (y - q.y)) - e[0] * S - f[0] * q.size;
+if (gap < GGAP && !(x + e[2] * S + GGAP <= q.x - f[1] * q.size || q.x + f[2] * q.size + GGAP <= x - e[1] * S ||
+y + e[4] * S + GGAP <= q.y - f[3] * q.size || q.y + f[4] * q.size + GGAP <= y - e[3] * S)) { free = false; break; }
+if (gap < dmin) dmin = gap;
+}
+if (!free) continue;
+found++;
+if (dmin > bestD) { bestD = dmin; best = [x, y]; }
+}
+if (best) { g.x = best[0]; g.y = best[1]; g.size = S; placed.push(g); return; }
+g.size *= .92;   // no room left: a little smaller
+}
+});
+out.garden = placed;
+return out;
+}
+function svg(viewBox, body) { return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + viewBox + '">' + body + '</svg>'; }
+function garden(items) {   // the garden as one drawing, GW × GH; the flowers lower down drawn last
+var body = '';
+items.slice().sort(function (a, b) { return (a.y + a.size / 2) - (b.y + b.size / 2); }).forEach(function (g, i) {
+var vb = '0 0 48 48', inner;
+if (g.form) inner = radial(g.form, g.k, g.layers, g.centre, g.col, g.turn);
+else if (g.special) inner = special(g.special, g.col);
+else if (g.papatya) { vb = '0 0 64 64'; inner = papatya(g.papatya); }
+else if (g.lale) { vb = '0 ' + TULIP_FORM[g.lale.form][2] + ' 64 64'; inner = lale(g.lale); }
+else { vb = '-0.05 7.05 64 64'; inner = nilufer(g.nilufer); }
+inner = inner.replace(/id="([\w-]+)"/g, 'id="$1-' + i + '"').replace(/url\(#([\w-]+)\)/g, 'url(#$1-' + i + ')');
+body += '<svg x="' + n(g.x - g.size / 2) + '" y="' + n(g.y - g.size / 2) + '" width="' + n(g.size) + '" height="' + n(g.size) +
+'" viewBox="' + vb + '" overflow="visible">' + inner + '</svg>';
+});
+return svg('0 0 ' + GW + ' ' + GH, body);
+}
+function draw(p) {
+var d = { flowers: {} };
+SLUGS.forEach(function (s) { d.flowers[s] = svg('0 0 48 48', flower(p.flowers[s])); });
+d.garden = garden(p.garden);
+return d;
+}
+G.tefsirCicek = { plan: plan, draw: draw, flower: flower, garden: garden, nilufer: nilufer, papatya: papatya, lale: lale, mix: mix, tint: tint, shade: shade,
+GW: GW, GH: GH, GGAP: GGAP, EXT: EXT, COUNTS: GARDEN_COUNTS, TIER: TIER, NOT_BIG: NOT_BIG, NOT_SMALL: NOT_SMALL };
+if (typeof document === 'undefined') return;
+try {
+var KEY = 'tefsir-cicek', seed = 0;
+try { seed = parseInt(sessionStorage.getItem(KEY), 10) || 0; } catch (e) { }
+if (!seed) {
+seed = Math.floor(Math.random() * 2147483646) + 1;
+try { sessionStorage.setItem(KEY, String(seed)); } catch (e) { }
+}
+var p = plan(seed), d = draw(p);
+function url(s) { return 'url("data:image/svg+xml,' + encodeURIComponent(s) + '")'; }
+var css = 'html.fl [data-fl]>svg,html.fl .meadow>span{visibility:hidden}' +
+'html.fl [data-fl]{background-position:center;background-size:contain;background-repeat:no-repeat}' +
+'html.fl .meadow{background:' + url(d.garden) + ' center/contain no-repeat}';
+SLUGS.forEach(function (s) {
+css += 'html.fl [data-fl="' + s + '"]{background-image:' + url(d.flowers[s]) + '}html.fl [data-fc="' + s + '"]{--fc:' + p.flowers[s].col + '!important}';
+});
+var st = document.createElement('style');
+st.id = 'cicek';
+st.textContent = css;
+(document.head || document.documentElement).appendChild(st);
+document.documentElement.classList.add('fl');
+} catch (e) { }
+})(typeof window !== 'undefined' ? window : this);</script>
+<link rel="stylesheet" href="stil.css?v=48ff8d1215">
+</head>
+<body>
+<div class="topbar"><div class="topbar-in"><a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(-4.16 -7.33) scale(.88)"><path d="M32 32C31.4 42 32.6 51 32 59" stroke="#8FC9A3" stroke-width="2.3" fill="none" stroke-linecap="round"/><path d="M32 58C22.2 52 20.8 41.2 25.7 34C29.2 41.2 31.8 49.6 32 58Z" fill="#B8DFC4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/><path d="M31.6 57C27.1 49.6 25.35 41.2 26.05 35.68" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/><path d="M32.2 50C40.04 45.75 41.16 38.1 37.24 33C34.44 38.1 32.4 44.05 32.2 50Z" fill="#CDE9D4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/><path d="M32.6 49C36.12 44.05 37.52 38.1 36.96 34.19" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/><path d="M21.17 18.75C20.62 29.58 26.58 33.92 32 33.92C37.42 33.92 43.38 29.58 42.83 18.75C41.75 12.25 37.42 12.25 35.79 14.96C34.17 10.08 29.83 10.08 28.21 14.96C26.58 12.25 22.25 12.25 21.17 18.75Z" fill="#F7C6D2" stroke="#E39CB0" stroke-width="0.6" stroke-linejoin="round"/><path d="M32 33.92C25.07 31.75 23.98 20.92 27.67 16.58C29.83 18.75 34.17 18.75 36.33 16.58C40.02 20.92 38.93 31.75 32 33.92Z" fill="#FDE6EC" stroke="#E39CB0" stroke-width=".55" stroke-linejoin="round" opacity=".92"/><path d="M28.21 19.83C30.38 15.5 33.62 15.5 35.79 19.83" fill="#F7C6D2" stroke="#E39CB0" stroke-width=".5"/><g stroke="#FCE3EA" stroke-width="0.97" fill="none" stroke-linecap="round" opacity=".85"><path d="M26.04 30.67C23.88 24.17 24.2 18.75 25.28 15.5"/><path d="M37.96 30.67C40.12 24.17 39.8 18.75 38.72 15.5"/><path d="M32 31.75C30.7 24.17 31.13 17.67 32 13.33"/></g></g></svg><svg class="mark-s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="7" fill="currentColor"/><path class="bk" d="M5.6 7.3c2.4-1 4.5-.8 6.4.9v9.5c-1.9-1.7-4-1.9-6.4-.9zM18.4 7.3c-2.4-1-4.5-.8-6.4.9v9.5c1.9-1.7 4-1.9 6.4-.9z" fill="none" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Kelime Kelime Tefsir</span></a><div class="tb-r"><button id="temaToggle" class="tema-t" type="button" data-now="acik" aria-label="Koyu temaya geç" title="Koyu temaya geç"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.4 14.7A8.6 8.6 0 0 1 9.3 3.6a8.6 8.6 0 1 0 11.1 11.1z" fill="currentColor"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3" fill="currentColor"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></div></div>
+<section class="view on" id="ana" data-title="Kelime Kelime Tefsir"><div class="wrap home">
+<header class="hero"><div class="meadow" aria-hidden="true"><span class="m-nilufer"><svg viewBox="-0.05 7.05 64 64" aria-hidden="true" focusable="false"><path d="M38.34 55.46A30.5 6.6 0 1 1 49.06 54.47L34 49.6Z" fill="#C9E7D2" stroke="#86C29E" stroke-width=".7" stroke-linejoin="round"/><path d="M9 50.2C18 53.2 36 53.6 47 51" stroke="#B3DCC0" stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".9"/><path transform="translate(29.04 47.1) rotate(-99)" d="M0 0C6.08 -4 4.99 -14 0 -20C-4.99 -14 -6.08 -4 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(34.96 47.1) rotate(99)" d="M0 0C6.08 -4 4.99 -14 0 -20C-4.99 -14 -6.08 -4 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(29.56 45.5) rotate(-70)" d="M0 0C6.65 -4.6 5.46 -16.1 0 -23C-5.46 -16.1 -6.65 -4.6 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(30.51 45.5) rotate(-35)" d="M0 0C6.65 -4.6 5.46 -16.1 0 -23C-5.46 -16.1 -6.65 -4.6 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(32 45.5) rotate(0)" d="M0 0C6.65 -4.6 5.46 -16.1 0 -23C-5.46 -16.1 -6.65 -4.6 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(33.49 45.5) rotate(35)" d="M0 0C6.65 -4.6 5.46 -16.1 0 -23C-5.46 -16.1 -6.65 -4.6 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(34.44 45.5) rotate(70)" d="M0 0C6.65 -4.6 5.46 -16.1 0 -23C-5.46 -16.1 -6.65 -4.6 0 0Z" fill="#F2B5C7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><g fill="#F6D27A" stroke="#DDA94A" stroke-width=".45"><ellipse cx="26.8" cy="30.56" rx="1.35" ry="2.5" transform="rotate(-26 26.8 30.56)"/><ellipse cx="29.4" cy="29.78" rx="1.35" ry="2.5" transform="rotate(-13 29.4 29.78)"/><ellipse cx="32" cy="29" rx="1.35" ry="2.5" transform="rotate(0 32 29)"/><ellipse cx="34.6" cy="29.78" rx="1.35" ry="2.5" transform="rotate(13 34.6 29.78)"/><ellipse cx="37.2" cy="30.56" rx="1.35" ry="2.5" transform="rotate(26 37.2 30.56)"/></g><path transform="translate(30.01 46.1) rotate(-50)" d="M0 0C7.22 -4.2 5.93 -14.7 0 -21C-5.93 -14.7 -7.22 -4.2 0 0Z" fill="#F7CAD7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(31.24 46.1) rotate(-17)" d="M0 0C7.22 -4.2 5.93 -14.7 0 -21C-5.93 -14.7 -7.22 -4.2 0 0Z" fill="#F7CAD7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(32.76 46.1) rotate(17)" d="M0 0C7.22 -4.2 5.93 -14.7 0 -21C-5.93 -14.7 -7.22 -4.2 0 0Z" fill="#F7CAD7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(33.99 46.1) rotate(50)" d="M0 0C7.22 -4.2 5.93 -14.7 0 -21C-5.93 -14.7 -7.22 -4.2 0 0Z" fill="#F7CAD7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(30.74 46.9) rotate(-29)" d="M0 0C7.79 -3.7 6.4 -12.95 0 -18.5C-6.4 -12.95 -7.79 -3.7 0 0Z" fill="#FBDFE7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(32 46.9) rotate(0)" d="M0 0C7.79 -3.7 6.4 -12.95 0 -18.5C-6.4 -12.95 -7.79 -3.7 0 0Z" fill="#FBDFE7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/><path transform="translate(33.26 46.9) rotate(29)" d="M0 0C7.79 -3.7 6.4 -12.95 0 -18.5C-6.4 -12.95 -7.79 -3.7 0 0Z" fill="#FBDFE7" stroke="#D88FA7" stroke-width=".6" stroke-linejoin="round"/></svg></span><span class="m-papatya"><svg viewBox="0 -0.11 64 64" aria-hidden="true" focusable="false"><g fill="#FFF5E4" stroke="#E8D2B2" stroke-width="0.5" stroke-linejoin="round"><g transform="rotate(10.59 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(31.76 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(52.94 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(74.12 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(95.29 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(116.47 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(137.65 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(158.82 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(180 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(201.18 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(222.35 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(243.53 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(264.71 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(285.88 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(307.06 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(328.24 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g><g transform="rotate(349.41 32 32)"><ellipse cx="32" cy="16.88" rx="3.65" ry="10.8"/></g></g><g fill="#FFFDF8" stroke="#E3D6C4" stroke-width="0.55" stroke-linejoin="round"><g transform="rotate(0 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(21.18 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(42.35 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(63.53 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(84.71 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(105.88 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(127.06 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(148.24 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(169.41 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(190.59 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(211.76 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(232.94 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(254.12 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(275.29 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(296.47 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(317.65 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g><g transform="rotate(338.82 32 32)"><ellipse cx="32" cy="17.96" rx="3.65" ry="9.72"/></g></g><defs><radialGradient id="bh-pc" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#FFF0B8"/><stop offset="1" stop-color="#F6CF6A"/></radialGradient></defs><circle cx="32" cy="32" r="7.56" fill="url(#bh-pc)" stroke="#DDA33E" stroke-width=".6"/><g fill="#DDA33E" opacity=".55"><circle cx="35.33" cy="32.68" r="0.53"/><circle cx="33.55" cy="35.03" r="0.53"/><circle cx="30.6" cy="35.1" r="0.53"/><circle cx="28.7" cy="32.84" r="0.53"/><circle cx="29.29" cy="29.94" r="0.53"/><circle cx="31.92" cy="28.6" r="0.53"/><circle cx="34.61" cy="29.81" r="0.53"/><circle cx="37.9" cy="32" r="0.53"/><circle cx="37.22" cy="34.74" r="0.53"/><circle cx="35.35" cy="36.85" r="0.53"/><circle cx="32.71" cy="37.85" r="0.53"/><circle cx="29.91" cy="37.51" r="0.53"/><circle cx="27.59" cy="35.91" r="0.53"/><circle cx="26.27" cy="33.41" r="0.53"/><circle cx="26.27" cy="30.59" r="0.53"/><circle cx="27.59" cy="28.09" r="0.53"/><circle cx="29.91" cy="26.49" r="0.53"/><circle cx="32.71" cy="26.15" r="0.53"/><circle cx="35.35" cy="27.15" r="0.53"/><circle cx="37.22" cy="29.26" r="0.53"/></g></svg></span><span class="m-lale"><svg viewBox="0 1.98 64 64" aria-hidden="true" focusable="false"><path d="M32 39C31.4 47 32.6 50.5 32 61.5" stroke="#8FC9A3" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M32 61.5C22.2 56 20.8 46.1 25.7 39.5C29.2 46.1 31.8 53.8 32 61.5Z" fill="#B8DFC4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/><path d="M31.6 60.5C27.1 53.8 25.35 46.1 26.05 41.04" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/><path d="M21.38 24.17C19.96 36.92 25.62 42.58 32 42.58C38.38 42.58 44.04 36.92 42.62 24.17C44.75 17.08 47.58 11.42 49.71 7.17C43.33 10 37.67 17.08 32 22.75C26.33 17.08 20.67 10 14.29 7.17C16.42 11.42 19.25 17.08 21.38 24.17Z" fill="#DCCFF3" stroke="#B39FE0" stroke-width="0.6" stroke-linejoin="round"/><path d="M32 42.58C25.48 36.92 26.05 19.92 32 6.46C37.95 19.92 38.52 36.92 32 42.58Z" fill="#EFE9FB" stroke="#B39FE0" stroke-width=".55" stroke-linejoin="round" opacity=".92"/></svg></span></div><p class="kicker">Kur’ân-ı Kerîm</p><h1>Kelime Kelime Tefsir</h1>
+<p class="lead">Her kelimenin kökü, anlamı ve ayette neden o kelimenin seçildiği.</p></header>
+<div class="ayar"><div class="seg" role="group" aria-label="Görünüm"><span class="seg-k">Görünüm</span><div class="seg-in"><button type="button" class="look-b" data-look="bahce" aria-pressed="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(-4.16 -7.33) scale(.88)"><path d="M32 32C31.4 42 32.6 51 32 59" stroke="#8FC9A3" stroke-width="2.3" fill="none" stroke-linecap="round"/><path d="M32 58C22.2 52 20.8 41.2 25.7 34C29.2 41.2 31.8 49.6 32 58Z" fill="#B8DFC4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/><path d="M31.6 57C27.1 49.6 25.35 41.2 26.05 35.68" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/><path d="M32.2 50C40.04 45.75 41.16 38.1 37.24 33C34.44 38.1 32.4 44.05 32.2 50Z" fill="#CDE9D4" stroke="#86C29E" stroke-width=".6" stroke-linejoin="round"/><path d="M32.6 49C36.12 44.05 37.52 38.1 36.96 34.19" stroke="#86C29E" stroke-width=".5" fill="none" opacity=".7"/><path d="M21.17 18.75C20.62 29.58 26.58 33.92 32 33.92C37.42 33.92 43.38 29.58 42.83 18.75C41.75 12.25 37.42 12.25 35.79 14.96C34.17 10.08 29.83 10.08 28.21 14.96C26.58 12.25 22.25 12.25 21.17 18.75Z" fill="#F7C6D2" stroke="#E39CB0" stroke-width="0.6" stroke-linejoin="round"/><path d="M32 33.92C25.07 31.75 23.98 20.92 27.67 16.58C29.83 18.75 34.17 18.75 36.33 16.58C40.02 20.92 38.93 31.75 32 33.92Z" fill="#FDE6EC" stroke="#E39CB0" stroke-width=".55" stroke-linejoin="round" opacity=".92"/><path d="M28.21 19.83C30.38 15.5 33.62 15.5 35.79 19.83" fill="#F7C6D2" stroke="#E39CB0" stroke-width=".5"/><g stroke="#FCE3EA" stroke-width="0.97" fill="none" stroke-linecap="round" opacity=".85"><path d="M26.04 30.67C23.88 24.17 24.2 18.75 25.28 15.5"/><path d="M37.96 30.67C40.12 24.17 39.8 18.75 38.72 15.5"/><path d="M32 31.75C30.7 24.17 31.13 17.67 32 13.33"/></g></g></svg><span>Çiçek Bahçesi</span></button><button type="button" class="look-b" data-look="sade" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Sade</span></button></div></div><div class="seg" role="group" aria-label="Tema"><span class="seg-k">Tema</span><div class="seg-in"><button type="button" class="tema-b" data-tema="acik" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.3" fill="currentColor"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Açık</span></button><button type="button" class="tema-b" data-tema="koyu" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.4 14.7A8.6 8.6 0 0 1 9.3 3.6a8.6 8.6 0 1 0 11.1 11.1z" fill="currentColor"/></svg><span>Koyu</span></button></div></div><div class="seg" role="group" aria-label="Harf boyu"><span class="seg-k">Harf boyu</span><div class="seg-in"><button type="button" class="harf-b" data-harf="normal" aria-pressed="true"><span>Normal</span></button><button type="button" class="harf-b" data-harf="iri" aria-pressed="false"><span><span class="buyuk">Büyük</span></span></button></div></div><div class="seg" role="group" aria-label="Harf rengi"><span class="seg-k">Harf rengi</span><div class="seg-in"><button type="button" class="renk-b" data-renk="normal" aria-pressed="false"><span>Normal</span></button><button type="button" class="renk-b" data-renk="renkli" aria-pressed="true"><span><span class="rk"><span class="c0">R</span><span class="c1">e</span><span class="c2">n</span><span class="c3">k</span><span class="c4">l</span><span class="c5">i</span></span></span></button></div></div></div>
+<h2 id="ana-sureler" class="plain">Sureler</h2>
+<p class="hint">Tefsirini açmak için bir sure seçin.</p>
+<div class="bes-top"><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span></div>
+<h3 class="glabel">Fâtiha ve Bakara suresinden</h3>
+<div class="grid"><a class="scard" href="fatiha.html" style="--fc:#E7849B" data-fc="fatiha"><span class="s-top"><span class="s-flower" data-fl="fatiha" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#E7849B" stroke="#AB6270" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(72.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(144.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(216.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(288.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g></g><g fill="#F1B8C5" stroke="#AB6270" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.6) translate(-24 -24)"><g transform="rotate(36.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(108.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(180.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(252.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g><g transform="rotate(324.00 24 24)"><circle cx="24" cy="13" r="8.6"/></g></g><circle cx="24" cy="24" r="5.4" fill="#F6CF66" stroke="#D89A2E" stroke-width=".8"/></svg></span><span class="s-head"><span class="s-ref">1. sure</span><span class="s-name">Fâtiha</span></span></span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-mean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-desc">Kur’an’ın açılış suresi; hadiste “tekrarlanan yedi” diye anılır (Buhârî 4474).</span><span class="s-count">7 ayet · 29 kelime</span></a><a class="scard" href="kursi.html" style="--fc:#9C88D8" data-fc="kursi"><span class="s-top"><span class="s-flower" data-fl="kursi" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#9C88D8" stroke="#786599" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(51.43 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(102.86 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(154.29 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(205.71 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(257.14 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(308.57 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g></g><g fill="#C6BAE8" stroke="#786599" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.6) translate(-24 -24)"><g transform="rotate(25.71 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(77.14 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(128.57 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(180.00 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(231.43 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(282.86 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g><g transform="rotate(334.29 24 24)"><path d="M24 24C29.7 17.1 28.0 8.2 24 3.6999999999999993C20.0 8.2 18.3 17.1 24 24Z"/></g></g><circle cx="24" cy="24" r="5.800000000000001" fill="#7A4A24"/><circle cx="24" cy="24" r="2.4" fill="#F6CF66"/></svg></span><span class="s-head"><span class="s-ref">Bakara 255</span><span class="s-name">Âyetü’l-Kürsî</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="اَللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ"><span class="c0">اَللَّهُ </span><span class="c1">لَآ </span><span class="c2">إِلَٰهَ </span><span class="c3">إِلَّا </span><span class="c4">هُوَ </span><span class="c5">ٱلۡحَيُّ </span><span class="c0">ٱلۡقَيُّومُۚ</span></span><span class="s-more"> …</span></span><span class="s-mean">Allah: O’ndan başka hiçbir ilah yoktur. O, diridir; her şeyi ayakta tutandır. …</span><span class="s-desc">Bakara suresinin 255. ayeti; hadiste Kur’an’ın en büyük ayeti diye anılır (Müslim 810).</span><span class="s-count">1 ayet · 50 kelime</span></a><a class="scard" href="amener.html" style="--fc:#6FB0DA" data-fc="amener"><span class="s-top"><span class="s-flower" data-fl="amener" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 30v15" stroke="#5E9E6B" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M24 41.5c-1.3-5.4-5.5-8.4-11.2-8.1 1.5 5.4 5.7 8.3 11.2 8.1z" fill="#7DBA88"/><path fill="#6FB0DA" stroke="#59809B" stroke-width=".7" d="M24 4.5c-3.6 3.8-5.5 8.2-5.6 12.7-2.5-3.4-6-5.6-9.6-6.4-.5 10 4.3 19.3 15.2 20.2 10.9-.9 15.7-10.2 15.2-20.2-3.6.8-7.1 3-9.6 6.4C29.5 12.7 27.6 8.3 24 4.5z"/><path d="M24 4.5c-3.6 3.8-5.5 8.2-5.6 12.7 1.7 3.4 3.6 7.1 5.6 13.6 2-6.5 3.9-10.2 5.6-13.6C29.5 12.7 27.6 8.3 24 4.5z" fill="#ABD1EA" opacity=".75"/></svg></span><span class="s-head"><span class="s-ref">Bakara 285–286</span><span class="s-name">Âmenerresûlü</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ"><span class="c0">ءَامَنَ </span><span class="c1">ٱلرَّسُولُ </span><span class="c2">بِمَآ </span><span class="c3">أُنزِلَ </span><span class="c4">إِلَيۡهِ </span><span class="c5">مِن </span><span class="c0">رَّبِّهِۦ </span><span class="c1">وَٱلۡمُؤۡمِنُونَۚ</span></span><span class="s-more"> …</span></span><span class="s-mean">Resûl, Rabbinden kendisine indirilene iman etti; müminler de. …</span><span class="s-desc">Bakara suresinin son iki ayeti; geceleyin okuyana yeteceği bildirilir (Buhârî 5009).</span><span class="s-count">2 ayet · 76 kelime</span></a></div>
+<h3 class="glabel">Diğer sureler</h3>
+<div class="grid"><a class="scard" href="yasin.html" style="--fc:#F2B833" data-fc="yasin"><span class="s-top"><span class="s-flower" data-fl="yasin" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#F2B833" stroke="#B28529" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(36.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(72.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(108.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(144.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(180.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(216.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(252.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(288.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(324.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g></g><g fill="#F5C65C" stroke="#B28529" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.82) translate(-24 -24)"><g transform="rotate(18.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(54.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(90.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(126.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(162.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(198.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(234.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(270.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(306.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g><g transform="rotate(342.00 24 24)"><path d="M24 24C28.2 17.0 26.9 8.0 24 3.5C21.1 8.0 19.8 17.0 24 24Z"/></g></g><circle cx="24" cy="24" r="8.6" fill="#6B3E1E"/><g fill="#C58A3A"><circle cx="26.40" cy="24.00" r=".7"/><circle cx="24.74" cy="26.28" r=".7"/><circle cx="22.06" cy="25.41" r=".7"/><circle cx="22.06" cy="22.59" r=".7"/><circle cx="24.74" cy="21.72" r=".7"/><circle cx="28.60" cy="24.00" r=".7"/><circle cx="27.87" cy="26.49" r=".7"/><circle cx="25.91" cy="28.18" r=".7"/><circle cx="23.35" cy="28.55" r=".7"/><circle cx="20.99" cy="27.48" r=".7"/><circle cx="19.59" cy="25.30" r=".7"/><circle cx="19.59" cy="22.70" r=".7"/><circle cx="20.99" cy="20.52" r=".7"/><circle cx="23.35" cy="19.45" r=".7"/><circle cx="25.91" cy="19.82" r=".7"/><circle cx="27.87" cy="21.51" r=".7"/></g></svg></span><span class="s-head"><span class="s-ref">36. sure</span><span class="s-name">Yâsîn</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="يسٓ"><span class="c0">يسٓ</span></span></span><span class="s-mean">Yâ-Sîn.</span><span class="s-desc">Kur’an’a yeminle açılır; Peygamberimizin elçiliğini, bir kasabanın kıssasını, kâinattaki delilleri, dirilişi ve “Ol!” emrini anlatır.</span><span class="s-count">83 ayet · 724 kelime</span></a><a class="scard" href="mulk.html" style="--fc:#F0A24E" data-fc="mulk"><span class="s-top"><span class="s-flower" data-fl="mulk" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#F0A24E" stroke="#B1763B" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0 24 24)"><path d="M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z"/></g><g transform="rotate(72 24 24)"><path d="M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z"/></g><g transform="rotate(144 24 24)"><path d="M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z"/></g><g transform="rotate(216 24 24)"><path d="M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z"/></g><g transform="rotate(288 24 24)"><path d="M24 24C30.6 20.2 33.4 10.6 27.6 4.6C23.4.6 17.6 4.4 18.9 10.9C19.9 15.8 22.3 20.3 24 24Z"/></g></g><g fill="#F7D774" opacity=".95"><g transform="rotate(0 24 24)"><path d="M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z"/></g><g transform="rotate(72 24 24)"><path d="M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z"/></g><g transform="rotate(144 24 24)"><path d="M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z"/></g><g transform="rotate(216 24 24)"><path d="M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z"/></g><g transform="rotate(288 24 24)"><path d="M24 24C27.2 21.4 28.3 16.4 25.6 13.2C24 11.4 21.5 12.6 21.6 15.2C21.7 18.3 22.9 21.4 24 24Z"/></g></g><circle cx="24" cy="24" r="2.3" fill="#D89A2E"/></svg></span><span class="s-head"><span class="s-ref">67. sure</span><span class="s-name">Mülk</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="تَبَٰرَكَ ٱلَّذِي بِيَدِهِ ٱلۡمُلۡكُ وَهُوَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرٌ"><span class="c0">تَبَٰرَكَ </span><span class="c1">ٱلَّذِي </span><span class="c2">بِيَدِهِ </span><span class="c3">ٱلۡمُلۡكُ </span><span class="c4">وَهُوَ </span><span class="c5">عَلَىٰ </span><span class="c0">كُلِّ </span><span class="c1">شَيۡءࣲ </span><span class="c2">قَدِيرٌ</span></span></span><span class="s-mean">Mülk (bütün hükümranlık) elinde olan (Allah) yücedir, hayrı ve bereketi pek çoktur. O, her şeye gücü yetendir.</span><span class="s-desc">İlk kelimesiyle “Tebâreke” diye de bilinir; hükümranlığın Allah’ın elinde olduğunu, ölümün ve hayatın bir sınav için yaratıldığını, göklerdeki ve yeryüzündeki delilleri ve ahiret uyarısını anlatır; son bölümünde Peygamberimize altı kez “De ki” diye emredilir.</span><span class="s-count">30 ayet · 333 kelime</span></a><a class="scard" href="nebe.html" style="--fc:#C084C4" data-fc="nebe"><span class="s-top"><span class="s-flower" data-fl="nebe" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M23 36.5c-5.4 4.6-11.6 5.3-16 3.4 3.4-4.6 9.3-6.4 16-3.4z" fill="#7DBA88"/><path d="M25 33.4c5.2 3.8 11.2 4.3 15.4 2.4-3.2-4.2-8.8-5.6-15.4-2.4z" fill="#5E9E6B"/><g fill="#C084C4" stroke="#90628C" stroke-width=".45"><circle cx="16.00" cy="12.65" r="1.95"/><circle cx="18.23" cy="14.27" r="1.95"/><circle cx="17.38" cy="16.90" r="1.95"/><circle cx="14.62" cy="16.90" r="1.95"/><circle cx="13.77" cy="14.27" r="1.95"/></g><circle cx="16" cy="15" r=".95" fill="#ECDAED"/><g fill="#AB75AB" stroke="#90628C" stroke-width=".45"><circle cx="25.14" cy="10.44" r="1.95"/><circle cx="26.31" cy="12.95" r="1.95"/><circle cx="24.29" cy="14.83" r="1.95"/><circle cx="21.87" cy="13.49" r="1.95"/><circle cx="22.40" cy="10.78" r="1.95"/></g><circle cx="24" cy="12.5" r=".95" fill="#ECDAED"/><g fill="#D3A9D6" stroke="#90628C" stroke-width=".45"><circle cx="33.99" cy="13.75" r="1.95"/><circle cx="33.80" cy="16.51" r="1.95"/><circle cx="31.12" cy="17.18" r="1.95"/><circle cx="29.66" cy="14.84" r="1.95"/><circle cx="31.43" cy="12.72" r="1.95"/></g><circle cx="32" cy="15" r=".95" fill="#ECDAED"/><g fill="#C084C4" stroke="#90628C" stroke-width=".45"><circle cx="13.11" cy="20.23" r="1.95"/><circle cx="14.85" cy="22.38" r="1.95"/><circle cx="13.34" cy="24.69" r="1.95"/><circle cx="10.67" cy="23.98" r="1.95"/><circle cx="10.53" cy="21.22" r="1.95"/></g><circle cx="12.5" cy="22.5" r=".95" fill="#ECDAED"/><g fill="#AB75AB" stroke="#90628C" stroke-width=".45"><circle cx="21.63" cy="19.31" r="1.95"/><circle cx="22.11" cy="22.03" r="1.95"/><circle cx="19.67" cy="23.33" r="1.95"/><circle cx="17.69" cy="21.41" r="1.95"/><circle cx="18.90" cy="18.93" r="1.95"/></g><circle cx="20" cy="21" r=".95" fill="#ECDAED"/><g fill="#D3A9D6" stroke="#90628C" stroke-width=".45"><circle cx="28.04" cy="18.65" r="1.95"/><circle cx="30.25" cy="20.31" r="1.95"/><circle cx="29.35" cy="22.93" r="1.95"/><circle cx="26.59" cy="22.88" r="1.95"/><circle cx="25.78" cy="20.23" r="1.95"/></g><circle cx="28" cy="21" r=".95" fill="#ECDAED"/><g fill="#C084C4" stroke="#90628C" stroke-width=".45"><circle cx="36.67" cy="20.46" r="1.95"/><circle cx="37.80" cy="22.99" r="1.95"/><circle cx="35.75" cy="24.84" r="1.95"/><circle cx="33.35" cy="23.46" r="1.95"/><circle cx="33.93" cy="20.75" r="1.95"/></g><circle cx="35.5" cy="22.5" r=".95" fill="#ECDAED"/><g fill="#AB75AB" stroke="#90628C" stroke-width=".45"><circle cx="18.51" cy="27.79" r="1.95"/><circle cx="18.27" cy="30.54" r="1.95"/><circle cx="15.58" cy="31.16" r="1.95"/><circle cx="14.16" cy="28.80" r="1.95"/><circle cx="15.97" cy="26.71" r="1.95"/></g><circle cx="16.5" cy="29" r=".95" fill="#ECDAED"/><g fill="#D3A9D6" stroke="#90628C" stroke-width=".45"><circle cx="24.65" cy="26.24" r="1.95"/><circle cx="26.35" cy="28.42" r="1.95"/><circle cx="24.80" cy="30.71" r="1.95"/><circle cx="22.15" cy="29.95" r="1.95"/><circle cx="22.05" cy="27.19" r="1.95"/></g><circle cx="24" cy="28.5" r=".95" fill="#ECDAED"/><g fill="#C084C4" stroke="#90628C" stroke-width=".45"><circle cx="33.16" cy="27.34" r="1.95"/><circle cx="33.59" cy="30.07" r="1.95"/><circle cx="31.13" cy="31.32" r="1.95"/><circle cx="29.18" cy="29.37" r="1.95"/><circle cx="30.43" cy="26.91" r="1.95"/></g><circle cx="31.5" cy="29" r=".95" fill="#ECDAED"/></svg></span><span class="s-head"><span class="s-ref">78. sure</span><span class="s-name">Nebe’</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="عَمَّ يَتَسَآءَلُونَ"><span class="c0">عَمَّ </span><span class="c1">يَتَسَآءَلُونَ</span></span></span><span class="s-mean">Birbirlerine neyi soruyorlar?</span><span class="s-desc">İlk kelimesiyle “Amme” diye de bilinir; müşriklerin birbirlerine sorup durdukları büyük haberi, yeryüzündeki ve gökteki delilleri, ayırma gününü, azgınların ve takva sahiplerinin akıbetini ve Rûh ile meleklerin saf saf durduğu günü anlatır; kâfirin “Keşke toprak olsaydım!” temennisiyle biter.</span><span class="s-count">40 ayet · 173 kelime</span></a><a class="scard" href="vakia.html" style="--fc:#3E7CC0" data-fc="vakia"><span class="s-top"><span class="s-flower" data-fl="vakia" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#3E7CC0" stroke="#385D89" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(51.43 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(102.86 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(154.29 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(205.71 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(257.14 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(308.57 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g></g><g fill="#8FB3DA" stroke="#385D89" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.6) translate(-24 -24)"><g transform="rotate(25.71 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(77.14 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(128.57 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(180.00 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(231.43 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(282.86 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g><g transform="rotate(334.29 24 24)"><path d="M24 22.5C31.4 14.3 30.1 3.3 24 3.3C17.9 3.3 16.6 14.3 24 22.5Z"/></g></g><circle cx="24" cy="24" r="5.7" fill="#F6CF66" stroke="#D89A2E" stroke-width=".7"/><g fill="#7A4A24"><circle cx="27.10" cy="24.00" r=".75"/><circle cx="25.93" cy="26.42" r=".75"/><circle cx="23.31" cy="27.02" r=".75"/><circle cx="21.21" cy="25.35" r=".75"/><circle cx="21.21" cy="22.65" r=".75"/><circle cx="23.31" cy="20.98" r=".75"/><circle cx="25.93" cy="21.58" r=".75"/></g></svg></span><span class="s-head"><span class="s-ref">56. sure</span><span class="s-name">Vâkıa</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="إِذَا وَقَعَتِ ٱلۡوَاقِعَةُ"><span class="c0">إِذَا </span><span class="c1">وَقَعَتِ </span><span class="c2">ٱلۡوَاقِعَةُ</span></span></span><span class="s-mean">Gerçekleşecek olan (kıyamet) gerçekleştiği zaman…</span><span class="s-desc">Kıyametin gerçekleşmesini, yerin sarsılıp dağların toz zerreleri hâline gelmesini ve insanların üç sınıfa ayrılmasını anlatır: sağ tarafın ehli, sol tarafın ehli ve öne geçenler. Tefsiri bölüm bölüm hazırlanıyor; şimdilik ilk on iki ayet.</span><span class="s-count">96 ayet · 379 kelime</span></a></div>
+<h3 class="glabel">Namaz sureleri</h3>
+<div class="grid"><a class="scard" href="fil.html" style="--fc:#EE8873" data-fc="fil"><span class="s-top"><span class="s-flower" data-fl="fil" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#EE8873" stroke="#AF6555" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(45.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(90.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(135.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(180.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(225.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(270.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(315.00 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g></g><g fill="#F5BAAE" stroke="#AF6555" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.6) translate(-24 -24)"><g transform="rotate(22.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(67.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(112.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(157.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(202.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(247.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(292.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g><g transform="rotate(337.50 24 24)"><path d="M24 24C29.6 18.0 29.6 9.6 28.6 6.2Q27.5 3.2 25.7 5.0Q24 2.4 22.3 5.0Q20.5 3.2 19.4 6.2C18.4 9.6 18.4 18.0 24 24Z"/></g></g><circle cx="24" cy="24" r="5.7" fill="#F6CF66" stroke="#D89A2E" stroke-width=".7"/><g fill="#7A4A24"><circle cx="27.10" cy="24.00" r=".75"/><circle cx="25.93" cy="26.42" r=".75"/><circle cx="23.31" cy="27.02" r=".75"/><circle cx="21.21" cy="25.35" r=".75"/><circle cx="21.21" cy="22.65" r=".75"/><circle cx="23.31" cy="20.98" r=".75"/><circle cx="25.93" cy="21.58" r=".75"/></g></svg></span><span class="s-head"><span class="s-ref">105. sure</span><span class="s-name">Fîl</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ"><span class="c0">أَلَمۡ </span><span class="c1">تَرَ </span><span class="c2">كَيۡفَ </span><span class="c3">فَعَلَ </span><span class="c4">رَبُّكَ </span><span class="c5">بِأَصۡحَٰبِ </span><span class="c0">ٱلۡفِيلِ</span></span></span><span class="s-mean">Rabbinin fil sahiplerine ne yaptığını görmedin mi?</span><span class="s-desc">Kâbe’yi yıkmak için fillerle gelen ordunun başına geleni anlatır.</span><span class="s-count">5 ayet · 23 kelime</span></a><a class="scard" href="kureys.html" style="--fc:#D9659B" data-fc="kureys"><span class="s-top"><span class="s-flower" data-fl="kureys" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#D9659B" stroke="#A14D70" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 24C32.2 18.0 32.9 6.8 27.8 4Q24 7.4 20.2 4C15.1 6.8 15.8 18.0 24 24Z"/></g><g transform="rotate(72.00 24 24)"><path d="M24 24C32.2 18.0 32.9 6.8 27.8 4Q24 7.4 20.2 4C15.1 6.8 15.8 18.0 24 24Z"/></g><g transform="rotate(144.00 24 24)"><path d="M24 24C32.2 18.0 32.9 6.8 27.8 4Q24 7.4 20.2 4C15.1 6.8 15.8 18.0 24 24Z"/></g><g transform="rotate(216.00 24 24)"><path d="M24 24C32.2 18.0 32.9 6.8 27.8 4Q24 7.4 20.2 4C15.1 6.8 15.8 18.0 24 24Z"/></g><g transform="rotate(288.00 24 24)"><path d="M24 24C32.2 18.0 32.9 6.8 27.8 4Q24 7.4 20.2 4C15.1 6.8 15.8 18.0 24 24Z"/></g></g><circle cx="24" cy="24" r="5.7" fill="#F6CF66" stroke="#D89A2E" stroke-width=".7"/><g fill="#7A4A24"><circle cx="27.10" cy="24.00" r=".75"/><circle cx="25.93" cy="26.42" r=".75"/><circle cx="23.31" cy="27.02" r=".75"/><circle cx="21.21" cy="25.35" r=".75"/><circle cx="21.21" cy="22.65" r=".75"/><circle cx="23.31" cy="20.98" r=".75"/><circle cx="25.93" cy="21.58" r=".75"/></g></svg></span><span class="s-head"><span class="s-ref">106. sure</span><span class="s-name">Kureyş</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="لِإِيلَٰفِ قُرَيۡشٍ"><span class="c0">لِإِيلَٰفِ </span><span class="c1">قُرَيۡشٍ</span></span></span><span class="s-mean">Kureyş’in alışkanlığı için…</span><span class="s-desc">Kureyş’e kış ve yaz yolculuklarını, doyurulmalarını ve güvende kılınmalarını hatırlatır.</span><span class="s-count">4 ayet · 17 kelime</span></a><a class="scard" href="maun.html" style="--fc:#5A8FD8" data-fc="maun"><span class="s-top"><span class="s-flower" data-fl="maun" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#5A8FD8" stroke="#4B6A99" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(30.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(60.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(90.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(120.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(150.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(180.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(210.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(240.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(270.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(300.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g><g transform="rotate(330.00 24 24)"><ellipse cx="24" cy="12.3" rx="3.2" ry="9.5"/></g></g><circle cx="24" cy="24" r="5.4" fill="#F6CF66" stroke="#D89A2E" stroke-width=".8"/></svg></span><span class="s-head"><span class="s-ref">107. sure</span><span class="s-name">Mâûn</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ"><span class="c0">أَرَءَيۡتَ </span><span class="c1">ٱلَّذِي </span><span class="c2">يُكَذِّبُ </span><span class="c3">بِٱلدِّينِ</span></span></span><span class="s-mean">Amellerin karşılığını (dîn’i) yalan sayanı gördün mü?</span><span class="s-desc">Amellerin karşılığını yalan sayanı ve namazından yana dalgın olanları davranışlarıyla tanıtır.</span><span class="s-count">7 ayet · 25 kelime</span></a><a class="scard" href="kevser.html" style="--fc:#3FA3B5" data-fc="kevser"><span class="s-top"><span class="s-flower" data-fl="kevser" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g transform="translate(0 -3)"><path d="M6 38c6 2.6 12 3 18 3s12-.4 18-3" stroke="#79BFCB" stroke-width="2" fill="none" stroke-linecap="round"/><g stroke="#387781" stroke-width=".7" stroke-linejoin="round"><path fill="#6FBAC8" d="M24 38c-9 0-16-4-19-11 6-1 12 1 16 5-2-6-1-12 3-17 4 5 5 11 3 17 4-4 10-6 16-5-3 7-10 11-19 11z"/><path fill="#3FA3B5" d="M24 37c-5-3-7.5-8.5-7-15 3 2 5.4 5.4 7 9.6 1.6-4.2 4-7.6 7-9.6.5 6.5-2 12-7 15z"/><path fill="#95CCD6" d="M24 36c-2.6-3.6-3.4-8.4-2.4-13.4 1 .9 1.8 2 2.4 3.3.6-1.3 1.4-2.4 2.4-3.3 1 5-0.2 9.8-2.4 13.4z"/></g></g></svg></span><span class="s-head"><span class="s-ref">108. sure</span><span class="s-name">Kevser</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ"><span class="c0">إِنَّآ </span><span class="c1">أَعۡطَيۡنَٰكَ </span><span class="c2">ٱلۡكَوۡثَرَ</span></span></span><span class="s-mean">Şüphesiz biz sana Kevser’i (pek çok hayrı) verdik.</span><span class="s-desc">Kevser’in verildiğini müjdeler; Rabbi için namaz kılmayı ve kurban kesmeyi emreder.</span><span class="s-count">3 ayet · 10 kelime</span></a><a class="scard" href="kafirun.html" style="--fc:#D9545B" data-fc="kafirun"><span class="s-top"><span class="s-flower" data-fl="kafirun" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#D9545B" stroke="#A14144" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 25L26.9 19.5C33.2 12.1 32.8 3.5 24 3.5C15.2 3.5 14.8 12.1 21.1 19.5Z"/></g><g transform="rotate(72.00 24 24)"><path d="M24 25L26.9 19.5C33.2 12.1 32.8 3.5 24 3.5C15.2 3.5 14.8 12.1 21.1 19.5Z"/></g><g transform="rotate(144.00 24 24)"><path d="M24 25L26.9 19.5C33.2 12.1 32.8 3.5 24 3.5C15.2 3.5 14.8 12.1 21.1 19.5Z"/></g><g transform="rotate(216.00 24 24)"><path d="M24 25L26.9 19.5C33.2 12.1 32.8 3.5 24 3.5C15.2 3.5 14.8 12.1 21.1 19.5Z"/></g><g transform="rotate(288.00 24 24)"><path d="M24 25L26.9 19.5C33.2 12.1 32.8 3.5 24 3.5C15.2 3.5 14.8 12.1 21.1 19.5Z"/></g></g><circle cx="24" cy="24" r="5.800000000000001" fill="#7A4A24"/><circle cx="24" cy="24" r="2.4" fill="#F6CF66"/></svg></span><span class="s-head"><span class="s-ref">109. sure</span><span class="s-name">Kâfirûn</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ"><span class="c0">قُلۡ </span><span class="c1">يَٰٓأَيُّهَا </span><span class="c2">ٱلۡكَٰفِرُونَ</span></span></span><span class="s-mean">De ki: Ey kâfirler!</span><span class="s-desc">Mekke müşriklerinin, sırayla birbirinin ilahına kulluk etme teklifine verilen cevaptır.</span><span class="s-count">6 ayet · 26 kelime</span></a><a class="scard" href="nasr.html" style="--fc:#E8803A" data-fc="nasr"><span class="s-top"><span class="s-flower" data-fl="nasr" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#E8803A" stroke="#AB5F2E" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(22.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(45.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(67.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(90.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(112.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(135.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(157.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(180.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(202.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(225.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(247.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(270.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(292.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(315.00 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(337.50 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g></g><g fill="#F2B58D" stroke="#AB5F2E" stroke-width=".7" stroke-linejoin="round" transform="translate(24 24) scale(0.6) translate(-24 -24)"><g transform="rotate(11.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(33.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(56.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(78.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(101.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(123.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(146.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(168.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(191.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(213.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(236.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(258.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(281.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(303.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(326.25 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g><g transform="rotate(348.75 24 24)"><ellipse cx="24" cy="11.4" rx="1.75" ry="10.0"/></g></g><circle cx="24" cy="24" r="4.6" fill="#F6CF66" stroke="#D89A2E" stroke-width=".8"/></svg></span><span class="s-head"><span class="s-ref">110. sure</span><span class="s-name">Nasr</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ"><span class="c0">إِذَا </span><span class="c1">جَآءَ </span><span class="c2">نَصۡرُ </span><span class="c3">ٱللَّهِ </span><span class="c4">وَٱلۡفَتۡحُ</span></span></span><span class="s-mean">Allah’ın yardımı ve fetih geldiğinde…</span><span class="s-desc">Yardımın ve fethin gelişini anlatır; Rabbini hamd ile tesbih etmeyi ve bağışlanma dilemeyi emreder.</span><span class="s-count">3 ayet · 19 kelime</span></a><a class="scard" href="tebbet.html" style="--fc:#A84A6A" data-fc="tebbet"><span class="s-top"><span class="s-flower" data-fl="tebbet" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#A84A6A" stroke="#803B4E" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(45.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(90.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(135.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(180.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(225.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(270.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g><g transform="rotate(315.00 24 24)"><circle cx="24" cy="11.4" r="6.1"/></g></g><circle cx="24" cy="24" r="5.800000000000001" fill="#7A4A24"/><circle cx="24" cy="24" r="2.4" fill="#F6CF66"/></svg></span><span class="s-head"><span class="s-ref">111. sure</span><span class="s-name">Tebbet</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="تَبَّتۡ يَدَآ أَبِي لَهَبࣲ وَتَبَّ"><span class="c0">تَبَّتۡ </span><span class="c1">يَدَآ </span><span class="c2">أَبِي </span><span class="c3">لَهَبࣲ </span><span class="c4">وَتَبَّ</span></span></span><span class="s-mean">Ebû Leheb’in iki eli kurusun! Kurudu da.</span><span class="s-desc">Peygamberimize “Kuruyasıca” diyen Ebû Leheb’e aynı kökten bir kelimeyle cevap verir.</span><span class="s-count">5 ayet · 23 kelime</span></a><a class="scard" href="ihlas.html" style="--fc:#8E6BC9" data-fc="ihlas"><span class="s-top"><span class="s-flower" data-fl="ihlas" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 6v6" stroke="#5E9E6B" stroke-width="2.2" stroke-linecap="round"/><path d="M24 6c5 0 8 3 10 6" stroke="#5E9E6B" stroke-width="2" fill="none" stroke-linecap="round"/><path fill="#8E6BC9" stroke="#6E518F" stroke-width=".8" stroke-linejoin="round" d="M24 11c-6.2 0-9.6 5-10 12-.3 5-1.6 9-4.4 12.4 3 .9 5.4-.4 7.1-1.4 1 1.6 2.8 2.6 4.6 2.6 1.1 0 2-.3 2.7-.8.7.5 1.6.8 2.7.8 1.8 0 3.6-1 4.6-2.6 1.7 1 4.1 2.3 7.1 1.4-2.8-3.4-4.1-7.4-4.4-12.4-.4-7-3.8-12-10-12z"/><path fill="#BDA9E0" d="M24 13c-3 1.2-4.6 5-4.8 9.8-.2 4.6-.8 8.2-2.2 11.2 1.7-.6 2.8-1.6 3.8-2.6 1 1.6 2.1 2.4 3.2 2.4z" opacity=".7"/><circle cx="24" cy="36.4" r="1.6" fill="#D89A2E"/></svg></span><span class="s-head"><span class="s-ref">112. sure</span><span class="s-name">İhlâs</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="قُلۡ هُوَ ٱللَّهُ أَحَدٌ"><span class="c0">قُلۡ </span><span class="c1">هُوَ </span><span class="c2">ٱللَّهُ </span><span class="c3">أَحَدٌ</span></span></span><span class="s-mean">De ki: O, Allah’tır; bir ve tektir.</span><span class="s-desc">“Kul hüvallâhü ehad” diye bilinir; hadiste Kur’an’ın üçte birine denk tutulur (Buhârî 5013).</span><span class="s-count">4 ayet · 15 kelime</span></a><a class="scard" href="felak.html" style="--fc:#F29C78" data-fc="felak"><span class="s-top"><span class="s-flower" data-fl="felak" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#F29C78" stroke="#B27258" stroke-width=".7" stroke-linejoin="round"><g transform="rotate(0.00 24 24)"><path d="M24 24C31.2 17.2 29.0 8.4 24 4C19.0 8.4 16.8 17.2 24 24Z"/></g><g transform="rotate(72.00 24 24)"><path d="M24 24C31.2 17.2 29.0 8.4 24 4C19.0 8.4 16.8 17.2 24 24Z"/></g><g transform="rotate(144.00 24 24)"><path d="M24 24C31.2 17.2 29.0 8.4 24 4C19.0 8.4 16.8 17.2 24 24Z"/></g><g transform="rotate(216.00 24 24)"><path d="M24 24C31.2 17.2 29.0 8.4 24 4C19.0 8.4 16.8 17.2 24 24Z"/></g><g transform="rotate(288.00 24 24)"><path d="M24 24C31.2 17.2 29.0 8.4 24 4C19.0 8.4 16.8 17.2 24 24Z"/></g></g><circle cx="24" cy="24" r="5.4" fill="#F6CF66" stroke="#D89A2E" stroke-width=".8"/></svg></span><span class="s-head"><span class="s-ref">113. sure</span><span class="s-name">Felak</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ"><span class="c0">قُلۡ </span><span class="c1">أَعُوذُ </span><span class="c2">بِرَبِّ </span><span class="c3">ٱلۡفَلَقِ</span></span></span><span class="s-mean">De ki: Sabahın Rabbine sığınırım…</span><span class="s-desc">Sabahın Rabbine; yaratılmışların, gecenin, düğümlere üfleyenlerin ve hasetçinin şerrinden sığınmayı öğretir.</span><span class="s-count">5 ayet · 23 kelime</span></a><a class="scard" href="nas.html" style="--fc:#7E5AA8" data-fc="nas"><span class="s-top"><span class="s-flower" data-fl="nas" aria-hidden="true"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g stroke="#634679" stroke-width=".7" stroke-linejoin="round"><ellipse cx="17" cy="14.6" rx="8.2" ry="9.2" fill="#7E5AA8"/><ellipse cx="31" cy="14.6" rx="8.2" ry="9.2" fill="#7E5AA8"/><ellipse cx="13.2" cy="27" rx="8" ry="7.4" fill="#A58CC2"/><ellipse cx="34.8" cy="27" rx="8" ry="7.4" fill="#A58CC2"/></g><ellipse cx="24" cy="33.4" rx="9.8" ry="8.6" fill="#F6D45C" stroke="#C99A22" stroke-width=".7"/><g stroke="#614474" stroke-width=".95" stroke-linecap="round" fill="none"><path d="M24 30.4v6.2M21.2 30.4l-2.4 4.8M26.8 30.4l2.4 4.8M20.6 27.2l-4.6-.6M27.4 27.2l4.6-.6"/></g><circle cx="24" cy="27.6" r="2.7" fill="#FFF7DA" stroke="#C99A22" stroke-width=".7"/><circle cx="24" cy="27.6" r="1.1" fill="#D89A2E"/></svg></span><span class="s-head"><span class="s-ref">114. sure</span><span class="s-name">Nâs</span></span></span><span class="s-bes" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"><span class="c0">بِسۡمِ </span><span class="c1">ٱللَّهِ </span><span class="c2">ٱلرَّحۡمَٰنِ </span><span class="c3">ٱلرَّحِيمِ</span></span></span><span class="s-bmean">Rahmân ve Rahîm olan Allah’ın adıyla.</span><span class="s-ar" lang="ar" dir="rtl"><span class="ar" lang="ar" dir="rtl" data-plain="قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ"><span class="c0">قُلۡ </span><span class="c1">أَعُوذُ </span><span class="c2">بِرَبِّ </span><span class="c3">ٱلنَّاسِ</span></span></span><span class="s-mean">De ki: İnsanların Rabbine sığınırım…</span><span class="s-desc">İnsanların Rabbine, Hükümdarına ve İlahına; sinsi vesvesecinin şerrinden sığınmayı öğretir.</span><span class="s-count">6 ayet · 20 kelime</span></a></div>
+<div class="infos">
+<div class="rule"><strong>Altın kural.</strong> Kur’ân-ı Kerîm harfi harfine doğrudur. Hiçbir harfi, hiçbir kelimesi ve hiçbir kelimenin yeri yanlış değildir. Bu çalışma her kelimenin seçilişindeki hikmeti arar; bir hikmeti göremediğimiz yerde eksiklik bizim anlayışımızdadır, metinde değil.</div>
+<details class="info"><summary><h2 id="ana-tefsir">Bu tefsir ne anlatır?</h2></summary><div class="info-body"><p>Bu sitede Fâtiha’nın, Âyetü’l-Kürsî’nin, Âmenerresûlü’nün, Yâsîn, Mülk, Nebe’ ve Vâkıa surelerinin ve namaz sureleri diye bilinen on kısa surenin (Fîl’den Nâs’a) kelime kelime tefsiri bir arada bulunur. Vâkıa suresinin tefsiri bölüm bölüm hazırlanmaktadır.</p>
+<p>Her tefsir ayetlerdeki kelimeleri tek tek ele alır ve her biri için aynı soruyu sorar: Arapçada bu anlama yakın başka kelimeler de varken ayette neden bu kelime seçilmiştir? Cevaplar üç kaynaktan gelir: kelimenin Kur’an’ın indiği devrin Arapçasındaki kök anlamı, Kur’an’ın aynı kelimeyi ve yakın anlamlılarını başka ayetlerde nasıl kullandığı ve cümlenin kuruluşu.</p></div></details>
+<details class="info"><summary><h2 id="ana-ilke">Neden o devrin Arapçası?</h2></summary><div class="info-body"><p>Kur’an, her elçinin kendi kavminin diliyle gönderildiğini söyler:</p><figure class="q"><div class="qa"><span class="ar" lang="ar" dir="rtl" data-plain="وَمَآ أَرۡسَلۡنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوۡمِهِۦ لِيُبَيِّنَ لَهُمۡۖ فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهۡدِي مَن يَشَآءُۚ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ" data-qz="0,9"><span class="qz"><span class="c0">وَمَآ </span><span class="c1">أَرۡسَلۡنَا </span><span class="c2">مِن </span><span class="c3">رَّسُولٍ </span><span class="c4">إِلَّا </span><span class="c5">بِلِسَانِ </span><span class="c0">قَوۡمِهِۦ </span><span class="c1">لِيُبَيِّنَ </span><span class="c2">لَهُمۡۖ</span></span><span class="c3"> فَيُضِلُّ </span><span class="c4">ٱللَّهُ </span><span class="c5">مَن </span><span class="c0">يَشَآءُ </span><span class="c1">وَيَهۡدِي </span><span class="c2">مَن </span><span class="c3">يَشَآءُۚ </span><span class="c4">وَهُوَ </span><span class="c5">ٱلۡعَزِيزُ </span><span class="c0">ٱلۡحَكِيمُ</span></span></div><figcaption><span class="mean">“<span class="qz">Biz her elçiyi, onlara açıklasın diye ancak kendi kavminin diliyle gönderdik</span>. Allah dilediğini saptırır, dilediğini doğru yola iletir. O, mutlak güç sahibidir, hüküm ve hikmet sahibidir.”</span> <cite>İbrâhîm 14:4</cite></figcaption></figure><p>Kendi dilini de “apaçık bir Arapça” diye niteler: <span class="ar" lang="ar" dir="rtl" data-plain="بِلِسَانٍ عَرَبِيࣲّ مُّبِينࣲ"><span class="c0">بِلِسَانٍ </span><span class="c1">عَرَبِيࣲّ </span><span class="c2">مُّبِينࣲ</span></span> <cite>(Şuarâ 26:195)</cite>. Hz. Osman, mushaf yazılırken bir kelimede anlaşmazlık çıkarsa Kureyş lehçesinin esas alınmasını istemiş ve gerekçesini “Kur’an onların diliyle indi” diye açıklamıştır (Buhârî, Fezâilü’l-Kur’ân, 4987).</p>
+<p>Bu yüzden bu tefsirlerde kelimelerin anlamı bugünkü Arapçaya ya da kelimenin Türkçedeki kullanımına göre değil, Kur’an’ın indiği devrin Arapçasına göre arandı. O Arapçayı bize aktaran ilk eserler esas alındı: Halîl b. Ahmed’in ilk Arapça sözlüğü <i>Kitâbü’l-Ayn</i>, Sîbeveyh’in dil bilgisi kitabı <i>el-Kitâb</i>, İbn Fâris’in kökleri inceleyen <i>Mekâyîsü’l-Luga</i>’sı ve Râgıb el-İsfahânî’nin Kur’an kelimeleri sözlüğü <i>el-Müfredât</i>. Tefsirlerden en çok Zemahşerî, İbn Kesîr ve İbn Âşûr’a, bazı yerlerde Taberî ve Kurtubî’ye başvuruldu. Bu eserlerden yapılan her aktarımda âlimin adı verildi; her tefsirin sonundaki kaynaklar bölümü o tefsirde başvurulan eserleri ayrıca listeler.</p>
+<h3>Gerçekten eş anlamlı kelime var mı?</h3>
+<p>Arap dilcilerinin önemli bir kısmı, iki kelimenin hiçbir zaman tamamen aynı anlamı taşımadığını savunmuştur. Ebû Hilâl el-Askerî’nin <i>el-Furûku’l-Lugaviyye</i> (Dildeki Farklar) adlı kitabı bu farkları göstermek için yazılmıştır. Kur’an’da bu farkı görmenin en güvenli yolu, iki kelimenin Kur’an’ın hangi cümlelerinde, hangi durumları anlatmak için kullanıldığına bakmaktır. Tefsirlerdeki karşılaştırmalar bu yöntemle yapıldı: her örnek ayet Kur’an metninden harfi harfine alındı, her sayı Kur’an metninin taranmasıyla bulundu.</p></div></details>
+<details class="info"><summary><h2 id="ana-rehber">Tefsirler nasıl okunur?</h2></summary><div class="info-body"><p>Arapça yazıda her kelime, yanındaki kelimeden ayrılsın diye başka bir renkle yazıldı. Renkler kelimelerin sırasına göre verilir; altı renk sırayla tekrar eder ve bir rengin kendi başına bir anlamı yoktur. Her kelime kartında harfler ayrıca tek tek, Türkçe adlarıyla gösterilir; Fâtiha ve Âyetü’l-Kürsî dışındaki tefsirlerde hemzeli harfler (أ، إ، ؤ، ئ) kutucuklarda ayrıca belirtilir. Arapça sağdan sola okunur; harf kutucukları da sağdan sola dizilmiştir.</p>
+<p>Bir kelimenin bütün harfleri aynı renkle yazılır; bu yüzden renkli yazıda harfler, renksiz yazıdaki şekilleriyle aynen görünür. Renkler yalnızca kelimeleri birbirinden ayırmak içindir. Renkleri kapatmak için “Harf rengi” ayarında “Normal”i seçebilirsiniz; bu tercih bütün tefsirlerde geçerli olur.</p>
+<p>Medine mushafındaki hareke ve işaretler:</p>
+<div class="legend"><div><span class="ar" lang="ar" dir="rtl" data-plain="بَ"><span class="c0">بَ</span></span><span><b>Üstün</b><small>harfe “a, e” sesi verir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="بِ"><span class="c0">بِ</span></span><span><b>Esre</b><small>harfe “i” sesi verir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="بُ"><span class="c0">بُ</span></span><span><b>Ötre</b><small>harfe “u, ü” sesi verir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="بۡ"><span class="c0">بۡ</span></span><span><b>Cezm</b><small>harf harekesiz okunur; bu mushafta küçük bir baş işaretiyle gösterilir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="بّ"><span class="c0">بّ</span></span><span><b>Şedde</b><small>harf iki kez okunur</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="بٌ"><span class="c0">بٌ</span></span><span><b>Tenvin</b><small>kelimenin sonuna “-un, -in, -an” sesi ekler</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="مَٰ"><span class="c0">مَٰ</span></span><span><b>Çeker (küçük elif)</b><small>yazılmamış uzun “â” sesini gösterir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="مَآ"><span class="c0">مَآ</span></span><span><b>Med</b><small>uzatmanın normalden daha uzun okunacağını gösterir</small></span></div><div><span class="ar" lang="ar" dir="rtl" data-plain="ٱ"><span class="c0">ٱ</span></span><span><b>Vasıl elifi</b><small>önüne bir kelime gelince okunmayan elif</small></span></div></div>
+<p>Ayetin ilk kelimesi vasıl elifiyle başlıyorsa bu elif, Türkiye’de basılan mushaflardaki gibi okunacağı harekeyle yazıldı: esreyle (اِ) “i”, ötreyle (اُ) “u”, üstünle (اَ) “e, a” okunur. Örneğin Fâtiha’nın 6. ayeti “ihdinâ” diye başlar. Ayetin içindeki vasıl elifi (ٱ) okunmaz; Medine mushafındaki işaretiyle bırakıldı.</p>
+<p>Fâtiha dışındaki her tefsirin “Okuma notları” bölümü, o surede ya da ayetlerde ayrıca geçen işaretleri ve okunuş inceliklerini gösterir.</p>
+<p>Latin harfli okunuşlarda ‘ işareti ayn harfini, ’ işareti hemzeyi ya da iki kelimenin birleştiği yeri gösterir; â, î, û uzun ünlülerdir. Türkçede karşılığı olmayan Arap seslerini (örneğin kalın okunan ص, ض, ط, ظ ve boğazdan çıkan ح, ع) Latin harfleri tam gösteremez; doğru okunuş için her zaman Arapça yazıya bakılmalıdır.</p>
+<p>“Bir okuma” diye işaretlenen açıklamalar, kelimelerin Kur’an’daki dağılımına dayanan çıkarımlardır. Âlimlerden yapılan her aktarımda âlimin adı verilir.</p>
+<p>Sayfanın görünüşünü ana sayfadaki “Görünüm” düğmeleriyle (Çiçek Bahçesi ya da Sade), renklerini “Tema” düğmeleriyle (Açık ya da Koyu) değiştirebilirsiniz; en üstteki ay ve güneş düğmesi de temayı değiştirir. Seçimleriniz bu cihazda hatırlanır; içerik hepsinde aynıdır.</p></div></details>
+<details class="info"><summary><h2 id="ana-kaynaklar">Kaynaklar ve yöntem</h2></summary><div class="info-body"><ul class="src">
+<li><b>Kur’an metni:</b> Medine’deki Kral Fahd Mushaf Basım Kurumu’nun Hafs rivayetli, Osmânî hatlı mushafının dijital metni. Tefsirlerdeki bütün Arapça ayet metinleri bu metinden program yardımıyla harfi harfine alındı; hiçbiri elle yazılmadı. Ayetin ilk kelimesindeki vasıl elifi, Türkiye’de basılan mushaflardaki gibi okunacağı harekeyle yazıldı; harfler değişmedi. Ayet numaraları bu mushafa göredir.</li>
+<li><b>Sayılar:</b> Kur’an metninin taranması ve <a href="https://corpus.quran.com" target="_blank" rel="noopener">Quranic Arabic Corpus</a> kök ve kelime verisi. Kök sayıları kelime düzeyindedir.</li>
+<li><b>Yazı tipleri:</b> Arapça metinler açık lisanslı Amiri Quran, Türkçe metinler yine açık lisanslı Literata yazı tipiyle gösterilir. İki yazı tipi de sitenin kendi dosyalarında bulunur, dışarıdan yüklenmez; harfler bu yüzden her cihazda aynı ve doğru görünür.</li>
+<li><b>Klasik eserler ve hadisler:</b> Her tefsirin sonundaki “Kaynaklar” bölümü, o tefsirde başvurulan eserleri ve hadisleri listeler. Kureyş lehçesiyle ilgili rivayet: Buhârî, Fezâilü’l-Kur’ân, 4987.</li>
+</ul>
+<p class="note">Kelimelerin kökeni, kıraat farkları, ayetlerin yorumu, bazı rivayetlerin sıhhati, bir surenin nerede indiği ya da bir cümlenin kime ait olduğu gibi konularda âlimler arasında görüş farkı vardır; tefsirlerde bunlar âlimin adıyla ya da “dilcilere göre” diye belirtildi. Ayet metinleri ve sayılar doğrudan Kur’an metninden alınmıştır.</p></div></details>
+<details class="info"><summary><h2 id="ana-hakkinda">Bu çalışma hakkında</h2></summary><div class="info-body"><p>Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır. Ayetin ilk kelimesindeki vasıl elifi, Türkiye’de basılan mushaflardaki gibi okunacağı harekeyle yazılmıştır.</p>
+<p>Bir hata ya da eksik görürseniz lütfen bildirin: <a href="https://github.com/kelimekelimetefsir/kelimekelimetefsir.github.io/issues" target="_blank" rel="noopener">Hata bildir</a> (GitHub hesabı gerekir).</p></div></details>
+</div>
+<section class="a2hs" id="ana-ekran" data-os="other" aria-labelledby="ana-ekran-b"><img class="a2hs-ic" src="apple-touch-icon.png" width="56" height="56" alt=""><div class="a2hs-tx"><h2 id="ana-ekran-b" class="plain">Ana ekrana ekleyin</h2><p>Siteyi telefonunuzun ana ekranına ekleyin; lale simgesine dokununca doğrudan açılır.</p><button type="button" class="a2hs-b" id="a2hsBtn" hidden>Ana ekrana ekle</button><div class="a2hs-st" data-os="ios"><b class="os">iPhone ve iPad (Safari)</b><ol><li><span class="k">Paylaş</span> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v10.5M8.2 7.3 12 3.5l3.8 3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 10H7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> düğmesine dokunun. Görünmüyorsa önce <span class="k">•••</span> düğmesine dokunun.</li><li><span class="k">Ana Ekrana Ekle</span>’yi seçin.</li><li><span class="k">Ekle</span>’ye dokunun.</li></ol></div><div class="a2hs-st" data-os="android"><b class="os">Android (Chrome)</b><ol><li>Sağ üstteki <span class="k">⋮</span> menüsüne dokunun.</li><li><span class="k">Ana ekrana ekle</span> ya da <span class="k">Uygulamayı yükle</span>’yi seçip onaylayın.</li></ol></div><p class="a2hs-note">Bağlantıyı WhatsApp gibi bir uygulamanın içinde açtıysanız önce Safari’de ya da Chrome’da açın.</p><p class="a2hs-ok" role="status">Eklendi. Siteyi ana ekranınızdaki lale simgesinden açabilirsiniz.</p></div></section>
+</div></section>
+<button class="totop" type="button" aria-label="Sayfanın başına dön">↑</button>
+<script>
+function tefsirRenk(on){
+  document.querySelectorAll('.renk-b').forEach(function(b){ b.setAttribute('aria-pressed', (b.getAttribute('data-renk')==='renkli')===on?'true':'false'); });
+}
+function tefsirPlain(el){
+  var p=el.getAttribute('data-plain'), q=el.getAttribute('data-qz');
+  if(!q){ el.textContent=p; return; }
+  var w=p.split(' '), r=q.split(','), a=+r[0], b=+r[1], s=document.createElement('span');
+  el.textContent=''; s.className='qz'; s.textContent=w.slice(a,b).join(' ');
+  if(a>0) el.appendChild(document.createTextNode(w.slice(0,a).join(' ')+' '));
+  el.appendChild(s);
+  if(b<w.length) el.appendChild(document.createTextNode(' '+w.slice(b).join(' ')));
+}
+
+(function(){
+  var KEY='tefsir-harf-renk', on=true, root=document.documentElement;
+  try{ if(localStorage.getItem(KEY)==='off') on=false; }catch(e){}
+  function paint(){
+    document.querySelectorAll('.ar[data-plain]').forEach(function(el){
+      if(el._html===undefined) el._html=el.innerHTML;
+      if(on) el.innerHTML=el._html; else tefsirPlain(el);
+    });
+  }
+  function label(){ tefsirRenk(on); }
+  document.addEventListener('click', function(e){
+    var b=e.target && e.target.closest ? e.target.closest('.renk-b') : null; if(!b) return;
+    var want=b.getAttribute('data-renk')==='renkli'; if(want===on) return;
+    on=want; try{ localStorage.setItem(KEY, on?'on':'off'); }catch(e){} label(); paint();
+  });
+  function navh(){ var n=document.querySelector('nav.vnav'); root.style.setProperty('--navh', (n ? n.offsetHeight+10 : 12)+'px'); }
+  function unfold(){
+    var id=location.hash.slice(1); try{ id=decodeURIComponent(id); }catch(e){}
+    var el=id ? document.getElementById(id) : null; if(!el) return;
+    var d=el.closest('details'); if(d && !d.open){ d.open=true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', unfold);
+  window.addEventListener('resize', navh);
+  label(); if(!on) paint(); navh(); unfold();
+})();
+
+(function(){
+  var root=document.documentElement, LK='tefsir-gorunum', TK='tefsir-tema', HK='tefsir-harf-boyu', mq=null;
+  try{ mq=window.matchMedia('(prefers-color-scheme: dark)'); }catch(e){}
+  function eff(){
+    var t=root.getAttribute('data-tema'); if(t==='acik'||t==='koyu') return t;
+    var h=root.getAttribute('data-theme'); if(h==='dark') return 'koyu'; if(h==='light') return 'acik';
+    return mq && mq.matches ? 'koyu' : 'acik';
+  }
+  var bar=document.querySelector('meta[name="theme-color"]');
+  function mark(){
+    var l=root.getAttribute('data-look')||'bahce', t=eff(), h=root.getAttribute('data-harf')||'normal';
+    document.querySelectorAll('.look-b').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-look')===l?'true':'false'); });
+    document.querySelectorAll('.tema-b').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-tema')===t?'true':'false'); });
+    document.querySelectorAll('.harf-b').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-harf')===h?'true':'false'); });
+    var q=document.getElementById('temaToggle');
+    if(q){ var s=t==='koyu'?'Açık temaya geç':'Koyu temaya geç'; q.setAttribute('data-now', t); q.setAttribute('aria-label', s); q.setAttribute('title', s); }
+    if(bar){ try{ bar.setAttribute('content', getComputedStyle(document.body).backgroundColor); }catch(e){} }
+  }
+  function keep(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+  function look(l){ root.setAttribute('data-look', l); keep(LK, l); mark(); }
+  function tema(t){ root.setAttribute('data-tema', t); keep(TK, t); mark(); }
+  function harf(h){ root.setAttribute('data-harf', h); keep(HK, h); mark(); }
+  document.addEventListener('click', function(e){
+    var el=e.target; if(!el || !el.closest) return;
+    var b=el.closest('.look-b'); if(b){ look(b.getAttribute('data-look')); return; }
+    b=el.closest('.tema-b'); if(b){ tema(b.getAttribute('data-tema')); return; }
+    b=el.closest('.harf-b'); if(b){ harf(b.getAttribute('data-harf')); return; }
+    if(el.closest('#temaToggle')) tema(eff()==='koyu'?'acik':'koyu');
+  });
+  if(mq){ if(mq.addEventListener) mq.addEventListener('change', mark); else if(mq.addListener) mq.addListener(mark); }
+  try{ new MutationObserver(mark).observe(root, {attributes:true, attributeFilter:['data-theme']}); }catch(e){}
+  mark();
+  var up=document.querySelector('.totop');
+  if(up){
+    var shown=false;
+    window.addEventListener('scroll', function(){
+      var s=window.scrollY>900; if(s!==shown){ shown=s; up.classList.toggle('show', s); }
+    }, {passive:true});
+    up.addEventListener('click', function(){ try{ window.scrollTo({top:0, behavior:'smooth'}); }catch(e){ window.scrollTo(0,0); } });
+  }
+})();
+
+(function(){
+  var box=document.getElementById('ana-ekran'); if(!box) return;
+  function mm(q){ try{ return window.matchMedia(q).matches; }catch(e){ return false; } }
+  if(mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)') || mm('(display-mode: minimal-ui)') || navigator.standalone===true){ box.hidden=true; return; }
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1);
+  box.setAttribute('data-os', ios ? 'ios' : (/Android/.test(ua) ? 'android' : 'other'));
+  var btn=document.getElementById('a2hsBtn'), ev=null;
+  function noButton(){ ev=null; btn.hidden=true; box.classList.remove('can'); }
+  window.addEventListener('beforeinstallprompt', function(e){ ev=e; btn.hidden=false; box.classList.add('can'); });
+  btn.addEventListener('click', function(){
+    var e=ev; if(!e){ noButton(); return; }
+    try{
+      e.prompt();
+      if(e.userChoice) e.userChoice.then(function(r){ if(!r || r.outcome!=='accepted') noButton(); }, noButton);
+    }catch(err){ noButton(); }
+  });
+  window.addEventListener('appinstalled', function(){ box.classList.add('done'); });
+})();
+</script>
+</body>
+</html>
