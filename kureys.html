@@ -23,11 +23,11 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kelime Kelime Tefsir: Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr ve Fîl’den Nâs’a namaz sureleri">
+<meta property="og:image:alt" content="Kelime Kelime Tefsir: Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr, İnşirâh ve Fîl’den Nâs’a namaz sureleri">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
 <script>(function(){var r=document.documentElement,l=null,t=null,h=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema');h=localStorage.getItem('tefsir-harf-boyu')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');r.setAttribute('data-harf',h==='iri'?'iri':'normal');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script><script>(function (G) {
-var SLUGS = ["fatiha", "kursi", "amener", "huvallahullezi", "yasin", "mulk", "nebe", "vakia", "fetih", "fil", "kureys", "maun", "kevser", "kafirun", "nasr", "tebbet", "ihlas", "felak", "nas", "asr"], COLS = ["#E7849B", "#9C88D8", "#6FB0DA", "#F2B833", "#F0A24E", "#C084C4", "#EE8873", "#D9659B", "#5A8FD8", "#3FA3B5", "#D9545B", "#E8803A", "#A84A6A", "#8E6BC9", "#F29C78", "#D8C13A", "#7E5AA8", "#F0A3BC", "#3E7CC0", "#C8506E"], WARM = ["#F2B833", "#F0A24E", "#E8803A", "#D8C13A", "#F29C78"], PURPLE = ["#9C88D8", "#8E6BC9", "#7E5AA8", "#C084C4"];
+var SLUGS = ["fatiha", "kursi", "amener", "huvallahullezi", "yasin", "mulk", "nebe", "vakia", "fetih", "fil", "kureys", "maun", "kevser", "kafirun", "nasr", "tebbet", "ihlas", "felak", "nas", "asr", "insirah"], COLS = ["#E7849B", "#9C88D8", "#6FB0DA", "#F2B833", "#F0A24E", "#C084C4", "#EE8873", "#D9659B", "#5A8FD8", "#3FA3B5", "#D9545B", "#E8803A", "#A84A6A", "#8E6BC9", "#F29C78", "#D8C13A", "#7E5AA8", "#F0A3BC", "#3E7CC0", "#C8506E", "#2E9E8F"], WARM = ["#F2B833", "#F0A24E", "#E8803A", "#D8C13A", "#F29C78"], PURPLE = ["#9C88D8", "#8E6BC9", "#7E5AA8", "#C084C4"];
 function n(x) { return String(Math.round(x * 100) / 100); }
 function N() { return Array.prototype.map.call(arguments, n).join(' '); }
 function rgb(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
@@ -51,8 +51,8 @@ dalga: { 5: [19.5, 8.2], 7: [19.8, 6.4] },
 damla: { 5: [20, 8.4], 7: [20.3, 6.6] }
 };
 var FORMS = ['yuvarlak', 'oval', 'sivri', 'kalp', 'yelpaze', 'ince', 'dalga', 'damla'];
-var SPECIES = ['lale', 'aycicegi', 'pervane', 'ortanca', 'nilufer', 'can', 'hercai', 'lavanta', 'karanfil', 'gul', 'nergis'];
-var SURAH_KINDS = FORMS.concat(SPECIES, ['papatya']);   // 20 kinds: a different one for every surah page
+var SPECIES = ['lale', 'aycicegi', 'pervane', 'ortanca', 'nilufer', 'can', 'hercai', 'lavanta', 'karanfil', 'gul', 'nergis', 'gelincik'];
+var SURAH_KINDS = FORMS.concat(SPECIES, ['papatya']);   // 21 kinds: a different one for every surah page
 var CENTRES = ['nokta', 'halka', 'tohum'];
 function petal(form, k) {
 var c = 24, d = DIM[form][k], ln = d[0], w = d[1], y = c - ln;
@@ -117,6 +117,20 @@ lines += '<path d="M' + N(24 + 4.4 * Math.sin(c), 24 - 4.4 * Math.cos(c)) + 'Q' 
 }
 return fr(19.6, 2.4, 22, 0, col) + '<g stroke="' + s + '" stroke-width=".55" fill="none" opacity=".4">' + lines + '</g>' +
 fr(14, 2.1, 17, 7, tint(col, .22)) + fr(8.8, 1.8, 12, 13, tint(col, .46)) + fr(4.4, 1.2, 7, 5, tint(col, .68));
+}
+if (kind === 'gelincik') {   // a poppy seen from above: four broad petals over four lighter ones, a dark heart, a ring of stamens and a ribbed seed head
+var pp = function (fill, turn, sc) {
+var p = '', j;
+for (j = 0; j < 4; j++) p += '<g transform="rotate(' + n(turn + 90 * j) + ' 24 24)"><path d="M24 24C15.6 19.4 11.6 8.6 17.4 4.8Q24 2.4 30.6 4.8C36.4 8.6 32.4 19.4 24 24Z"/></g>';
+return '<g fill="' + fill + '" stroke="' + s + '" stroke-width=".65" stroke-linejoin="round"' + (sc !== 1 ? ' transform="translate(24 24) scale(' + sc + ') translate(-24 -24)"' : '') + '>' + p + '</g>';
+}, st = '', rb = '', a;
+for (i = 0; i < 12; i++) { a = (15 + 30 * i) * Math.PI / 180; st += '<circle cx="' + n(24 + 6.3 * Math.sin(a)) + '" cy="' + n(24 - 6.3 * Math.cos(a)) + '" r=".95"/>'; }
+for (i = 0; i < 8; i++) { a = 45 * i * Math.PI / 180; rb += '<path d="M24 24L' + N(24 + 3.3 * Math.sin(a), 24 - 3.3 * Math.cos(a)) + '"/>'; }
+return pp(col, 45, .86) + pp(tint(col, .3), 0, 1) +
+'<circle cx="24" cy="24" r="7.6" fill="' + shade(col, .55) + '" opacity=".8"/>' +
+'<g fill="' + shade(col, .7) + '">' + st + '</g>' +
+'<circle cx="24" cy="24" r="4" fill="#B9D29B" stroke="' + LEAF_D + '" stroke-width=".8"/>' +
+'<g stroke="' + shade(col, .6) + '" stroke-width=".7" stroke-linecap="round">' + rb + '</g>';
 }
 if (kind === 'nergis') {   // a narcissus seen from above: six pointed petals in two rings and a cup with a coloured rim
 var np = function (fill, turn, sc) {
@@ -251,7 +265,7 @@ nilufer: [.48, .425, .425, .275, .335], oval: [.475, .465, .465, .465, .465], pe
 damla: [.465, .455, .455, .455, .455], yelpaze: [.46, .455, .455, .455, .455], hercai: [.46, .415, .415, .415, .405],
 sivri: [.46, .455, .455, .455, .455], aycicegi: [.46, .435, .435, .455, .455], kalp: [.455, .445, .445, .445, .445],
 dalga: [.45, .445, .445, .445, .445], papatya: [.445, .445, .445, .435, .435], yuvarlak: [.44, .435, .435, .435, .435],
-can: [.42, .325, .325, .415, .315], karanfil: [.43, .43, .43, .43, .43], gul: [.45, .45, .45, .45, .45], nergis: [.44, .44, .44, .44, .44]
+can: [.42, .325, .325, .415, .315], karanfil: [.43, .43, .43, .43, .43], gul: [.45, .45, .45, .45, .45], nergis: [.44, .44, .44, .44, .44], gelincik: [.45, .45, .45, .45, .45]
 };
 function lin(id, x1, y1, x2, y2, c1, c2) {
 return '<linearGradient id="' + id + '" gradientUnits="userSpaceOnUse" x1="' + n(x1) + '" y1="' + n(y1) + '" x2="' + n(x2) + '" y2="' + n(y2) + '">' +
