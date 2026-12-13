@@ -23,11 +23,11 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kelime Kelime Tefsir: Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr, İnşirâh, Tekâsür, Kadir, Hümeze, Tîn, Zilzâl, Kâria, Duhâ, Âdiyât, Şems, Târık, Leyl, A‘lâ ve Fîl’den Nâs’a namaz sureleri">
+<meta property="og:image:alt" content="Kelime Kelime Tefsir: Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr, İnşirâh, Tekâsür, Kadir, Hümeze, Tîn, Zilzâl, Kâria, Duhâ, Âdiyât, Şems, Târık, Leyl, A‘lâ, Alak ve Fîl’den Nâs’a namaz sureleri">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
 <script>(function(){var r=document.documentElement,l=null,t=null,h=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema');h=localStorage.getItem('tefsir-harf-boyu')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');r.setAttribute('data-harf',h==='iri'?'iri':'normal');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script><script>(function (G) {
-var SLUGS = ["fatiha", "kursi", "amener", "huvallahullezi", "yasin", "mulk", "nebe", "vakia", "fetih", "fil", "kureys", "maun", "kevser", "kafirun", "nasr", "tebbet", "ihlas", "felak", "nas", "asr", "insirah", "tekasur", "kadir", "humeze", "tin", "zilzal", "karia", "duha", "adiyat", "sems", "tarik", "leyl", "ala"], COLS = ["#E7849B", "#9C88D8", "#6FB0DA", "#F2B833", "#F0A24E", "#C084C4", "#EE8873", "#D9659B", "#5A8FD8", "#3FA3B5", "#D9545B", "#E8803A", "#A84A6A", "#8E6BC9", "#F29C78", "#D8C13A", "#7E5AA8", "#F0A3BC", "#3E7CC0", "#C8506E", "#2E9E8F", "#B8693F", "#4A55A2", "#9B3D2B", "#6B3B5A", "#2F5D62", "#5C6E2E", "#C2185B", "#B7343F", "#CC5A1E", "#5E4FC2", "#3D4B71", "#5A7D57"], WARM = ["#F2B833", "#F0A24E", "#E8803A", "#D8C13A", "#F29C78"], PURPLE = ["#9C88D8", "#8E6BC9", "#7E5AA8", "#C084C4"];
+var SLUGS = ["fatiha", "kursi", "amener", "huvallahullezi", "yasin", "mulk", "nebe", "vakia", "fetih", "fil", "kureys", "maun", "kevser", "kafirun", "nasr", "tebbet", "ihlas", "felak", "nas", "asr", "insirah", "tekasur", "kadir", "humeze", "tin", "zilzal", "karia", "duha", "adiyat", "sems", "tarik", "leyl", "ala", "alak"], COLS = ["#E7849B", "#9C88D8", "#6FB0DA", "#F2B833", "#F0A24E", "#C084C4", "#EE8873", "#D9659B", "#5A8FD8", "#3FA3B5", "#D9545B", "#E8803A", "#A84A6A", "#8E6BC9", "#F29C78", "#D8C13A", "#7E5AA8", "#F0A3BC", "#3E7CC0", "#C8506E", "#2E9E8F", "#B8693F", "#4A55A2", "#9B3D2B", "#6B3B5A", "#2F5D62", "#5C6E2E", "#C2185B", "#B7343F", "#CC5A1E", "#5E4FC2", "#3D4B71", "#5A7D57", "#9E2A8C"], WARM = ["#F2B833", "#F0A24E", "#E8803A", "#D8C13A", "#F29C78"], PURPLE = ["#9C88D8", "#8E6BC9", "#7E5AA8", "#C084C4"];
 function n(x) { return String(Math.round(x * 100) / 100); }
 function N() { return Array.prototype.map.call(arguments, n).join(' '); }
 function rgb(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
@@ -51,8 +51,8 @@ dalga: { 5: [19.5, 8.2], 7: [19.8, 6.4] },
 damla: { 5: [20, 8.4], 7: [20.3, 6.6] }
 };
 var FORMS = ['yuvarlak', 'oval', 'sivri', 'kalp', 'yelpaze', 'ince', 'dalga', 'damla'];
-var SPECIES = ['lale', 'aycicegi', 'pervane', 'ortanca', 'nilufer', 'can', 'hercai', 'lavanta', 'karanfil', 'gul', 'nergis', 'gelincik', 'mine', 'gecesefasi', 'zambak', 'susen', 'sakayik', 'yasemin', 'manolya', 'kamelya', 'orkide', 'hodan', 'cigdem', 'edelvays'];
-var SURAH_KINDS = FORMS.concat(SPECIES, ['papatya']);   // 33 kinds: a different one for every surah page
+var SPECIES = ['lale', 'aycicegi', 'pervane', 'ortanca', 'nilufer', 'can', 'hercai', 'lavanta', 'karanfil', 'gul', 'nergis', 'gelincik', 'mine', 'gecesefasi', 'zambak', 'susen', 'sakayik', 'yasemin', 'manolya', 'kamelya', 'orkide', 'hodan', 'cigdem', 'edelvays', 'begonvil'];
+var SURAH_KINDS = FORMS.concat(SPECIES, ['papatya']);   // 34 kinds: a different one for every surah page
 var CENTRES = ['nokta', 'halka', 'tohum'];
 function petal(form, k) {
 var c = 24, d = DIM[form][k], ln = d[0], w = d[1], y = c - ln;
@@ -191,6 +191,18 @@ return '<g fill="' + LEAF + '" stroke="' + LEAF_D + '" stroke-width=".55" stroke
 '<circle cx="24" cy="24" r="5.4" fill="' + tint(col, .82) + '" stroke="' + s + '" stroke-width=".5"/>' +
 '<g fill="' + shade(col, .62) + '" stroke="' + shade(col, .75) + '" stroke-width=".35" stroke-linejoin="round">' + ha + '</g>' +
 '<circle cx="24" cy="24" r="1" fill="' + GOLD + '"/>';
+}
+if (kind === 'begonvil') {   // a bougainvillea (begonvil) seen from above: three broad papery bracts with a notched tip and fine veins, a small cream floret on each bract and a green heart
+var bb = '', bv = '', bf = '';
+for (i = 0; i < 3; i++) {
+bb += '<g transform="rotate(' + n(120 * i) + ' 24 24)"><path d="M24 24C30.6 22 34.8 13.2 31.2 7.6C28.8 4.2 25.4 5.4 24 7.4C22.6 5.4 19.2 4.2 16.8 7.6C13.2 13.2 17.4 22 24 24Z"/></g>';
+bv += '<g transform="rotate(' + n(120 * i) + ' 24 24)"><path d="M24 21.6V9.2M24 17.4L28.6 12.6M24 17.4L19.4 12.6M24 13.4L27.4 9.8M24 13.4L20.6 9.8"/></g>';
+bf += '<g transform="rotate(' + n(120 * i) + ' 24 24)"><circle cx="24" cy="16.6" r="1.75"/><circle cx="24" cy="16.6" r=".55" fill="' + GOLD + '" stroke="none"/></g>';
+}
+return '<g fill="' + col + '" stroke="' + s + '" stroke-width=".65" stroke-linejoin="round">' + bb + '</g>' +
+'<g stroke="' + shade(col, .35) + '" stroke-width=".55" stroke-linecap="round" fill="none" opacity=".55">' + bv + '</g>' +
+'<g fill="#FFF8E6" stroke="' + shade(col, .3) + '" stroke-width=".4">' + bf + '</g>' +
+'<circle cx="24" cy="24" r="2.3" fill="' + LEAF + '" stroke="' + LEAF_D + '" stroke-width=".45"/>';
 }
 if (kind === 'edelvays') {   // an edelweiss (aslanpençesi) seen from above: eight felted, lance-shaped bracts of two lengths and a tight cluster of small yellow florets in the middle
 var eo = '', ev = '', ef = '';
@@ -421,7 +433,7 @@ nilufer: [.48, .425, .425, .275, .335], oval: [.475, .465, .465, .465, .465], pe
 damla: [.465, .455, .455, .455, .455], yelpaze: [.46, .455, .455, .455, .455], hercai: [.46, .415, .415, .415, .405],
 sivri: [.46, .455, .455, .455, .455], aycicegi: [.46, .435, .435, .455, .455], kalp: [.455, .445, .445, .445, .445],
 dalga: [.45, .445, .445, .445, .445], papatya: [.445, .445, .445, .435, .435], yuvarlak: [.44, .435, .435, .435, .435],
-can: [.42, .325, .325, .415, .315], karanfil: [.43, .43, .43, .43, .43], gul: [.45, .45, .45, .45, .45], nergis: [.44, .44, .44, .44, .44], gelincik: [.45, .45, .45, .45, .45], mine: [.45, .45, .45, .45, .45], gecesefasi: [.45, .45, .45, .45, .45], zambak: [.46, .46, .46, .46, .46], susen: [.46, .46, .46, .46, .46], sakayik: [.46, .46, .46, .46, .46], yasemin: [.46, .46, .46, .46, .46], manolya: [.46, .46, .46, .46, .46], kamelya: [.46, .46, .46, .46, .46], orkide: [.46, .46, .46, .46, .46], hodan: [.46, .46, .46, .46, .46], cigdem: [.46, .46, .46, .46, .46], edelvays: [.46, .46, .46, .46, .46]
+can: [.42, .325, .325, .415, .315], karanfil: [.43, .43, .43, .43, .43], gul: [.45, .45, .45, .45, .45], nergis: [.44, .44, .44, .44, .44], gelincik: [.45, .45, .45, .45, .45], mine: [.45, .45, .45, .45, .45], gecesefasi: [.45, .45, .45, .45, .45], zambak: [.46, .46, .46, .46, .46], susen: [.46, .46, .46, .46, .46], sakayik: [.46, .46, .46, .46, .46], yasemin: [.46, .46, .46, .46, .46], manolya: [.46, .46, .46, .46, .46], kamelya: [.46, .46, .46, .46, .46], orkide: [.46, .46, .46, .46, .46], hodan: [.46, .46, .46, .46, .46], cigdem: [.46, .46, .46, .46, .46], edelvays: [.46, .46, .46, .46, .46], begonvil: [.46, .46, .46, .46, .46]
 };
 function lin(id, x1, y1, x2, y2, c1, c2) {
 return '<linearGradient id="' + id + '" gradientUnits="userSpaceOnUse" x1="' + n(x1) + '" y1="' + n(y1) + '" x2="' + n(x2) + '" y2="' + n(y2) + '">' +
