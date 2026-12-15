@@ -392,3 +392,8 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .vdy a,.mealdy a{color:var(--dy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 .vdy a:hover,.vdy a:focus-visible,.mealdy a:hover,.mealdy a:focus-visible{text-decoration-thickness:2px}
 .versehead .vdy{text-align:left}
+
+/* ana sayfa Diyanet cümlesi v3 */
+.homedy{margin:.6rem auto 0;max-width:40rem;font-size:.92rem;line-height:1.5;color:var(--muted,inherit)}
+.homedy a{color:var(--dy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+.homedy a:hover,.homedy a:focus-visible{text-decoration-thickness:2px}
