@@ -952,17 +952,17 @@ html:not(.js) .ks{display:none}
 .ks-o.is-on>a{cursor:pointer}
 .ks-o.is-on>a:hover,.ks-o.is-act>a{background:var(--leaf-soft)}
 .ks-o.is-act>a{box-shadow:inset 0 0 0 1px var(--line2)}
-.ks-o.is-sub>a{padding-left:1.55rem}
-.ks-o.is-sub .ks-fl{width:30px;height:30px}
+.ks-list.is-agac .ks-o.is-sub>a{padding-left:1.55rem}
+.ks-list.is-agac .ks-o.is-sub .ks-fl{width:30px;height:30px}
 .ks-fl{flex:none;display:block;width:36px;height:36px}
 .ks-fl svg{display:block;width:100%;height:100%}
 .ks-tohum{display:grid;place-items:center;color:var(--leaf);opacity:.55}
 .ks-tohum svg{width:30px;height:30px}
 .ks-tohum .t-s{display:none}
-.ks-tx{display:flex;flex-direction:column;min-width:0;gap:.08rem}
+.ks-tx{flex:1 1 auto;display:flex;flex-direction:column;min-width:0;gap:.08rem}
 .ks-ad{font:600 1.02rem/1.25 var(--f-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ks-alt{font:500 .74rem/1.3 var(--f-ui);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ks-ar{margin-left:auto;flex:none;font:1.3rem/1.1 var(--f-ar);color:var(--muted);direction:rtl;padding-top:.15rem}
+.ks-ar{flex:none;font:1.3rem/1.1 var(--f-ar);color:var(--muted);direction:rtl;padding-top:.15rem}
 .ks-st{flex:none;display:inline-flex;align-items:center;gap:.25rem;border-radius:999px;font:600 .7rem/1 var(--f-ui);padding:.38rem .55rem;min-width:4.9rem;justify-content:center}
 .is-on .ks-st{background:var(--dy-soft);color:var(--dy)}
 .is-yarim .ks-st{background:var(--gold-soft);color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold-line)}
@@ -981,7 +981,8 @@ html:not(.js) .ks{display:none}
  .ks-ar{font-size:1.15rem}
  .ks-st{min-width:0}
  .ks-o>a,.ks-o>.ks-row{gap:.6rem;padding:.45rem .45rem}
- .ks-sum{margin:.7rem .6rem 0}
+ .ks-sum{margin:.7rem .6rem 0;flex-wrap:wrap;gap:.45rem}
+ .ks-bar{flex:1 1 100%}
 }
 @media (max-width:380px){.ks-ar{display:none}}
 @media (prefers-reduced-motion:reduce){.ks-panel{animation:none}.ks-all svg,.ks-field{transition:none}}
@@ -998,7 +999,7 @@ html:not(.js) .ks{display:none}
 :root[data-look="sade"] .ks-o>a,:root[data-look="sade"] .ks-o>.ks-row{border-radius:8px}
 :root[data-look="sade"] .ks-o.is-on>a:hover,:root[data-look="sade"] .ks-o.is-act>a{background:var(--panel)}
 :root[data-look="sade"] .ks-fl{width:28px;height:28px}
-:root[data-look="sade"] .ks-o.is-sub .ks-fl{width:24px;height:24px}
+:root[data-look="sade"] .ks-list.is-agac .ks-o.is-sub .ks-fl{width:24px;height:24px}
 :root[data-look="sade"] .ks-tohum{opacity:1;color:var(--line2)}
 :root[data-look="sade"] .ks-tohum .t-b{display:none}
 :root[data-look="sade"] .ks-tohum .t-s{display:block;width:14px;height:14px}
@@ -1171,6 +1172,7 @@ function render(){
   xb.hidden=!raw;
   if(isAr) q=arYal(raw); else { q=yal(raw.replace(/\s*(s[uû]resi|s[uû]re)\s*$/i,'').replace(/^\s*(s[uû]resi|s[uû]re)\s+/i,'')).s; }
   var dig=/^\d+$/.test(q), out=[];
+  list.classList.toggle('is-agac',!q&&F==='tum');
   rows.forEach(function(r){
     var okF=F==='tum'||(F==='hazir'&&r.on)||(F==='yok'&&!r.on);
     if(!okF){ return; }
