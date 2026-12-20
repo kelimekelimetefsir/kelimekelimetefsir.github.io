@@ -949,7 +949,7 @@ html:not(.js) .ks{display:none}
 .ks-o.is-on>a:hover,.ks-o.is-act>a{background:var(--leaf-soft)}
 .ks-o.is-act>a{box-shadow:inset 0 0 0 1px var(--line2)}
 .ks-list.is-agac .ks-o.is-sub>a{padding-left:1.55rem}
-.ks-list.is-agac .ks-o.is-sub .ks-fl{width:30px;height:30px}
+.ks-o.is-sub .ks-fl{transform:scale(.74)}
 .ks-fl{flex:none;display:block;width:36px;height:36px}
 .ks-fl svg{display:block;width:100%;height:100%}
 .ks-tohum{display:grid;place-items:center;color:var(--leaf);opacity:.55}
@@ -959,7 +959,7 @@ html:not(.js) .ks{display:none}
 .ks-ad{font:600 1.02rem/1.25 var(--f-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ks-alt{font:500 .74rem/1.3 var(--f-ui);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ks-ar{flex:none;font:1.3rem/1.1 var(--f-ar);color:var(--muted);direction:rtl;padding-top:.15rem}
-.ks-st{flex:none;display:inline-flex;align-items:center;gap:.25rem;border-radius:999px;font:600 .7rem/1 var(--f-ui);padding:.38rem .55rem;min-width:4.9rem;justify-content:center}
+.ks-st{flex:none;display:inline-flex;align-items:center;gap:.25rem;border-radius:999px;font:600 .7rem/1 var(--f-ui);padding:.38rem 0;width:5.4rem;justify-content:center;white-space:nowrap}
 .is-on .ks-st{background:var(--dy-soft);color:var(--dy)}
 .is-off .ks-st{color:var(--muted);box-shadow:inset 0 0 0 1px var(--line2);font-weight:500}
 .ks-st svg{width:11px;height:11px}
@@ -974,7 +974,7 @@ html:not(.js) .ks{display:none}
  .ks-all span{display:none}
  .ks-all{padding:.62rem .62rem}
  .ks-ar{font-size:1.15rem}
- .ks-st{min-width:0}
+ .ks-st{width:4.9rem;font-size:.66rem}
  .ks-o>a,.ks-o>.ks-row{gap:.6rem;padding:.45rem .45rem}
 }
 @media (max-width:380px){.ks-ar{display:none}}
@@ -993,7 +993,7 @@ html:not(.js) .ks{display:none}
 :root[data-look="sade"] .ks-sn{display:none}
 :root[data-look="sade"] .ks-no{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;font:600 .8rem/1 var(--f-ui);font-variant-numeric:tabular-nums;letter-spacing:-.01em;background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 18%,transparent)}
 :root[data-look="sade"] .is-off .ks-no{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line2);font-weight:500}
-:root[data-look="sade"] .ks-list.is-agac .ks-o.is-sub .ks-no{width:28px;height:28px;margin-left:3px;font-size:.7rem;border-radius:7px;background:transparent;box-shadow:inset 0 0 0 1.5px var(--accent)}
+:root[data-look="sade"] .ks-o.is-sub .ks-no{width:26px;height:26px;margin:0 4px;font-size:.7rem;border-radius:7px;background:transparent;box-shadow:inset 0 0 0 1.5px var(--accent)}
 :root[data-look="sade"] .ks-o.is-on>a:hover .ks-no,:root[data-look="sade"] .ks-o.is-act .ks-no{background:var(--accent);color:var(--card)}
 :root[data-look="sade"] .ks-ad{font-family:var(--f-ui);font-size:.95rem}
 :root[data-look="sade"] .is-on .ks-st{background:var(--accent-soft);color:var(--accent)}
@@ -1062,7 +1062,6 @@ function kel(t){ return t.split(/[\s\-’‘'`´]+/).map(function(w){return yal(
 function arYal(t){ return t.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,''); }
 var SEED='<svg viewBox="0 0 48 48" aria-hidden="true" class="t-b"><path d="M24 41V26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M23.6 30.5c-6.4.3-10.1-3.6-10.4-9.4 6 .1 10 3.4 10.4 9.4z" fill="currentColor" opacity=".55"/><path d="M24.4 27.2c.2-6.4 4.1-10.2 9.9-10.4.1 6.1-3.5 10.1-9.9 10.4z" fill="currentColor"/><ellipse cx="24" cy="42" rx="7.5" ry="1.7" fill="currentColor" opacity=".22"/></svg>';
 var TIK='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 6.3 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-var OK='<svg viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;flex:none;color:var(--muted);opacity:.6"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 /* Hazır sureler: ana sayfadaki kartlardan okunur; yeni kart eklenince liste kendiliğinden güncellenir. */
 var items=[],byNo={},i;
@@ -1116,7 +1115,7 @@ rows.forEach(function(r,ix){
   var inner=fl+nob+'<span class="ks-tx"><span class="ks-ad"></span><span class="ks-alt">'+alt+'</span></span>'+(r.t==='s'?'<span class="ks-ar" lang="ar" dir="rtl">'+esc(r.it.ar)+'</span>':'')+'<span class="ks-st">'+st+'</span>';
   if(r.on){
     var cc=r.t==='s'?r.it.card:r.c;
-    w=el('a',null,inner+OK); w.href=cc.href; w.tabIndex=-1; li.setAttribute('data-fc',cc.slug); if(cc.fc && cc.fc.charAt(0)==='#') li.style.setProperty('--fc',cc.fc);
+    w=el('a',null,inner); w.href=cc.href; w.tabIndex=-1; li.setAttribute('data-fc',cc.slug); if(cc.fc && cc.fc.charAt(0)==='#') li.style.setProperty('--fc',cc.fc);
   } else w=el('span','ks-row',inner);
   li.appendChild(w);
   var lab0=alt.replace(/<[^>]+>/g,''); var lab=r.on?(ad+', '+lab0+', tefsiri hazır'):(ad+', '+lab0+', tefsiri henüz yok');
