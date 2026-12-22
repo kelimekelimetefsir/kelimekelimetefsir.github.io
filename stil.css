@@ -418,16 +418,10 @@ details.kk[open] > summary .kk-d{background:var(--petal-soft);color:var(--petal)
 details.kk[open] > summary .kk-d::after{transform:translateY(.1rem) rotate(-135deg)}
 .kk-kapat,details.kk[open] > summary .kk-ac{display:none}
 details.kk[open] > summary .kk-kapat{display:inline}
-button.kk-son{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;min-height:48px;margin:1.2rem 0 0;background:var(--card);color:var(--petal);border:1.5px solid var(--petal)}
-button.kk-son:hover{background:var(--petal-soft);border-color:var(--petal)}
-button.kk-son::after{content:"";width:.42rem;height:.42rem;border-right:2px solid;border-bottom:2px solid;transform:translateY(.1rem) rotate(-135deg)}
-html:not(.js) button.kk-son{display:none}
 .wrap > header .prefs.kelime{justify-content:flex-start;margin:.8rem 0 0}
 @media (max-width:560px){
   details.kk > summary{padding:10px 10px 10px 14px}
   .kk-d{min-width:5.2rem;padding:.55rem .7rem}
-  .prefs.kelime .seg-in{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
-  .prefs.kelime .seg-in button{white-space:normal;line-height:1.2}
 }
-@media print{ details.kk:not([open]),.kk-d,button.kk-son,.prefs{display:none!important} }
+@media print{ details.kk:not([open]),.kk-d,.prefs{display:none!important} }
 /* kk bitti */
