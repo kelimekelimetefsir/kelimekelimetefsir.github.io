@@ -398,3 +398,6 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .homedy a{color:var(--dy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
 .homedy a:hover,.homedy a:focus-visible{text-decoration-thickness:2px}
 .atefsir{background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:var(--r-card);padding:16px 22px 18px;margin:1rem 0 1.5rem;box-shadow:var(--shadow)}.atefsir h3{margin:0 0 .55rem}.atefsir p{margin:0 0 .8rem}.atefsir p:last-child{margin-bottom:0}@media(max-width:600px){.atefsir{padding:14px 15px 15px}}
+
+/* ayetin tefsiri içinde “Benim anladığım meal” */
+.benim{margin:1.1rem 0 0;padding:14px 18px 15px;background:var(--card);border:1px solid var(--gold-line);border-left:4px solid var(--gold);border-radius:var(--r-card)}.atefsir .benim h3{margin:0 0 .35rem;font-size:1rem}.atefsir .benim .vben{margin:0 0 .75rem;color:var(--gold);font-weight:600;font-size:1.06em}@media(max-width:600px){.benim{padding:12px 13px 13px}}
