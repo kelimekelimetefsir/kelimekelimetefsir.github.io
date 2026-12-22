@@ -404,6 +404,37 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .atefsir .benim .bkay{font-size:.88em;color:var(--muted);margin:0}
 /* birkaç ayete yayılan cümle: tek meal, ayet aralığıyla */
 .vgrup{border-bottom:1px solid var(--line);padding-bottom:.35rem}.vgrup .verse{border-bottom:0;padding:.55rem 0 .2rem}.vgrup > .vmean{margin:.35rem 0 .7rem;padding:.55rem .9rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0}.vrng{display:block;font:600 .78em/1.5 var(--f-ui);color:var(--muted)}.vmean .vk{font-weight:700}.versehead .vmean:has(.vk){font-weight:400}
+/* ky: okurun kaldığı yeri işaretlemesi */
+.ky{display:flex;flex-direction:column;align-items:center;gap:.15rem;max-width:660px;margin:1.3rem auto 0}
+.ky[hidden],.ky-bil[hidden],.ky-bil [hidden]{display:none}
+.ky-git{display:flex;align-items:center;justify-content:space-between;gap:.5rem .9rem;width:100%;min-height:56px;padding:9px 10px 9px 18px;background:var(--gold-soft);border:1.5px solid var(--gold-line);border-radius:var(--r-card);color:var(--ink);text-decoration:none;font:500 1rem/1.35 var(--f-ui)}
+.ky-git:hover{border-color:var(--gold)}
+.ky-dv{flex:none;padding:.65rem 1.05rem;border-radius:999px;background:var(--gold);color:var(--card);font:600 .92rem/1 var(--f-ui)}
+.ky-sil{min-height:40px;padding:.3rem .9rem;background:none;border:0;color:var(--muted);font:500 .88rem/1.2 var(--f-ui);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.ky-sil:hover{color:var(--ink)}
+.ky-b{position:relative;display:inline-flex;align-items:center;gap:.38rem;flex:none;margin-left:auto;height:32px;min-height:0;padding:0 .75rem 0 .6rem;background:var(--card);color:var(--muted);border:1px solid var(--line2);border-radius:999px;font:600 .82rem/1 var(--f-ui);white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.ky-b::after{content:"";position:absolute;inset:-7px -6px}
+.ky-b::before{content:"";flex:none;width:13px;height:15px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 15'%3E%3Cpath d='M2 1.2h9v12.2l-4.5-3.3L2 13.4z' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 15'%3E%3Cpath d='M2 1.2h9v12.2l-4.5-3.3L2 13.4z' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.ky-b:hover{color:var(--ink);border-color:var(--gold)}
+.ky-b[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--card)}
+.ky-b[aria-pressed="true"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 15'%3E%3Cpath d='M1.4 .6h10.2v13.8l-5.1-3.7-5.1 3.7z'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 15'%3E%3Cpath d='M1.4 .6h10.2v13.8l-5.1-3.7-5.1 3.7z'/%3E%3C/svg%3E")}
+section.blk.ky-on > .versehead{border-color:var(--gold)}
+/* Fâtiha'da ayet başlığı tek satırdır, düğme sağına (telefonda altına) oturur; yer baştan ayrılır ki sayfa kaymasın */
+section.blk-analiz{position:relative}
+html.js section.blk-analiz > h2[id*="-ayet-"]{padding-right:176px}
+section.blk-analiz > h2 + .ky-b{position:absolute;top:16px;right:20px}
+.ky-bil{position:fixed;z-index:9;left:max(14px, env(safe-area-inset-left, 0px));right:74px;bottom:max(14px, env(safe-area-inset-bottom, 0px));display:flex;align-items:center;justify-content:space-between;gap:.8rem;max-width:460px;min-height:52px;margin:0 auto;padding:8px 8px 8px 16px;background:var(--ink);color:var(--bg);border-radius:14px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);font:500 .92rem/1.35 var(--f-ui)}
+.ky-bil button{flex:none;min-height:40px;padding:.4rem .7rem;background:none;border:0;border-radius:10px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.ky-bil button:focus-visible{outline-color:currentColor}
+@media (max-width:560px){
+  section.blk-analiz > .sentence-head{column-gap:8px}
+  .ky-git{padding-left:14px}
+  html.js section.blk-analiz > h2[id*="-ayet-"]{padding-right:15px;padding-bottom:54px}
+  section.blk-analiz > h2 + .ky-b{position:relative;top:auto;right:auto;margin:-62px 0 30px;display:flex;width:max-content}
+}
+@media (max-width:359px){ .ky-b{padding:0 .55rem 0 .45rem;font-size:.76rem;gap:.3rem} }
+@media print{ .ky,.ky-b,.ky-bil{display:none!important} }
+/* ky bitti */
 /* kk: her ayetin altındaki kelime kelime bölümü, açılır kapanır */
 details.kk{margin:1.4rem 0 0}
 details.kk > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.35rem .8rem;min-height:58px;padding:11px 12px 11px 18px;background:var(--card);border:1.5px solid var(--petal);border-radius:var(--r-card);box-shadow:var(--shadow);scroll-margin-top:var(--navh, 12px);-webkit-tap-highlight-color:transparent;transition:background-color .15s}
