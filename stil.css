@@ -404,3 +404,30 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .atefsir .benim .bkay{font-size:.88em;color:var(--muted);margin:0}
 /* birkaç ayete yayılan cümle: tek meal, ayet aralığıyla */
 .vgrup{border-bottom:1px solid var(--line);padding-bottom:.35rem}.vgrup .verse{border-bottom:0;padding:.55rem 0 .2rem}.vgrup > .vmean{margin:.35rem 0 .7rem;padding:.55rem .9rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0}.vrng{display:block;font:600 .78em/1.5 var(--f-ui);color:var(--muted)}.vmean .vk{font-weight:700}.versehead .vmean:has(.vk){font-weight:400}
+/* kk: her ayetin altındaki kelime kelime bölümü, açılır kapanır */
+details.kk{margin:1.4rem 0 0}
+details.kk > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.35rem .8rem;min-height:58px;padding:11px 12px 11px 18px;background:var(--card);border:1.5px solid var(--petal);border-radius:var(--r-card);box-shadow:var(--shadow);scroll-margin-top:var(--navh, 12px);-webkit-tap-highlight-color:transparent;transition:background-color .15s}
+details.kk > summary::-webkit-details-marker{display:none}
+details.kk > summary:hover{background:var(--petal-soft)}
+.kk-t{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .5rem}
+section.blk details.kk > summary h3{margin:0;padding:0;border:0;line-height:1.3}
+.kk-n{font:500 .92rem/1.3 var(--f-ui);color:var(--muted);white-space:nowrap}
+.kk-d{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-width:5.6rem;padding:.55rem .85rem;border-radius:999px;background:var(--petal);color:var(--card);font:600 .9rem/1 var(--f-ui)}
+.kk-d::after{content:"";width:.42rem;height:.42rem;border-right:2px solid;border-bottom:2px solid;transform:translateY(-.12rem) rotate(45deg)}
+details.kk[open] > summary .kk-d{background:var(--petal-soft);color:var(--petal)}
+details.kk[open] > summary .kk-d::after{transform:translateY(.1rem) rotate(-135deg)}
+.kk-kapat,details.kk[open] > summary .kk-ac{display:none}
+details.kk[open] > summary .kk-kapat{display:inline}
+button.kk-son{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;min-height:48px;margin:1.2rem 0 0;background:var(--card);color:var(--petal);border:1.5px solid var(--petal)}
+button.kk-son:hover{background:var(--petal-soft);border-color:var(--petal)}
+button.kk-son::after{content:"";width:.42rem;height:.42rem;border-right:2px solid;border-bottom:2px solid;transform:translateY(.1rem) rotate(-135deg)}
+html:not(.js) button.kk-son{display:none}
+.wrap > header .prefs.kelime{justify-content:flex-start;margin:.8rem 0 0}
+@media (max-width:560px){
+  details.kk > summary{padding:10px 10px 10px 14px}
+  .kk-d{min-width:5.2rem;padding:.55rem .7rem}
+  .prefs.kelime .seg-in{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}
+  .prefs.kelime .seg-in button{white-space:normal;line-height:1.2}
+}
+@media print{ details.kk:not([open]),.kk-d,button.kk-son,.prefs{display:none!important} }
+/* kk bitti */
