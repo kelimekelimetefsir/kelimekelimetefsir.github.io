@@ -432,7 +432,8 @@ section.blk-analiz > h2 + .ky-b{position:absolute;top:16px;right:20px}
   html.js section.blk-analiz > h2[id*="-ayet-"]{padding-right:15px;padding-bottom:54px}
   section.blk-analiz > h2 + .ky-b{position:relative;top:auto;right:auto;margin:-62px 0 30px;display:flex;width:max-content}
 }
-@media (max-width:359px){ .ky-b{padding:0 .55rem 0 .45rem;font-size:.76rem;gap:.3rem} }
+@media (max-width:410px){ .ky-b{padding:0 .6rem 0 .5rem;font-size:.76rem;gap:.3rem} section.blk-analiz > .sentence-head{column-gap:6px} }
+@media (max-width:349px){ .ky-b{padding:0 .4rem 0 .35rem;font-size:.7rem;gap:.2rem} section.blk-analiz > .sentence-head{column-gap:3px} }
 @media print{ .ky,.ky-b,.ky-bil{display:none!important} }
 /* ky bitti */
 /* kk: her ayetin altındaki kelime kelime bölümü, açılır kapanır */
