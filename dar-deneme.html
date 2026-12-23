@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Geçici deneme</title><style>body{margin:8px;font:14px sans-serif;background:#999}iframe{border:0;background:#fff;margin-right:10px;vertical-align:top}pre{background:#fff;padding:8px}</style></head><body><div id="k"></div><pre id="s">bekliyor</pre><script>
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Geçici deneme</title><style>body{margin:8px;font:14px sans-serif;background:#999}iframe{border:0;background:#fff;margin-right:10px;vertical-align:top}pre{background:#fff;padding:8px}</style></head><body><div id="k" aria-hidden="true"></div><pre id="s">bekliyor</pre><script>
 var q=new URLSearchParams(location.search), k=document.getElementById('k'), s=document.getElementById('s');
-function kur(d,h,t,l){var r=d.documentElement;r.setAttribute('data-harf',h);if(t)r.setAttribute('data-tema',t);if(l)r.setAttribute('data-look',l);d.querySelectorAll('.harf-b').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-harf')===h?'true':'false')})}
+function kur(d,h,t,l){var r=d.documentElement;r.style.scrollbarWidth='none';r.setAttribute('data-harf',h);if(t)r.setAttribute('data-tema',t);if(l)r.setAttribute('data-look',l);d.querySelectorAll('.harf-b').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-harf')===h?'true':'false')})}
 if(q.get('olc')){
  var P=q.get('olc').split(','),W=[320,360,390,480,481,560,600,768,1280],H=['kucuk','normal','iri'],f=document.createElement('iframe'),i=0,o=[],n=0;f.style.height='800px';k.appendChild(f);
  f.onload=function(){var d=f.contentDocument;d.fonts.ready.then(function(){
