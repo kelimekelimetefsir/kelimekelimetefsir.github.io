@@ -20,7 +20,7 @@ if(q.get('olc')){var P=["abese.html", "adiyat.html", "ala.html", "alak.html", "a
 }else (q.get('w')||'360').split(',').forEach(function(w,x){var f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(q.get('h')||460)+'px';
  f.onload=function(){var d=f.contentDocument,W=f.contentWindow,r=d.documentElement;d.head.insertAdjacentHTML('beforeend','<style>html{scrollbar-width:none}</style>');
   r.setAttribute('data-harf',al('harf',x,'normal'));r.setAttribute('data-tema',al('tema',x,'acik'));r.setAttribute('data-look',al('look',x,'bahce'));
-  d.fonts.ready.then(function(){var n=d.getElementById('ksIn'),y=al('yaz',x,'-');if(y!=='-'){n.value=y;n.dispatchEvent(new W.Event('focus'));n.dispatchEvent(new W.Event('input'))}
+  d.fonts.ready.then(function(){var n=d.getElementById('ksIn'),y=al('yaz',x,'-');if(q.get('orn'))n.placeholder=q.get('orn');if(y!=='-'){n.value=y;n.dispatchEvent(new W.Event('focus'));n.dispatchEvent(new W.Event('input'))}
    if(q.get('bas'))W.scrollTo(0,+q.get('kay')||0);else W.scrollTo(0,d.getElementById('sureAra').getBoundingClientRect().top+W.scrollY-(+q.get('ust')||70));s.textContent='hazır '+r.scrollWidth})};
  f.src='index.html?x='+q.get('v');k.appendChild(f)});
 </script></body></html>
