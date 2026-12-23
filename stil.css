@@ -53,6 +53,7 @@ cite{font-style:normal;color:var(--muted);font-size:.86em;white-space:nowrap}
 .ar.vline{font-size:calc(2.1rem * var(--arz));line-height:2.4;display:block;text-align:right}
 .vwrap{font-size:calc(2.1rem * var(--arz));line-height:2.4;text-align:right}
 .vwrap .ar{font-size:1em;line-height:inherit}
+.ar[data-uz]{line-height:2.4}
 .ayah{font-family:var(--f-ar);color:var(--gold);white-space:nowrap}
 .ar.root{letter-spacing:.15em;white-space:nowrap}
 .c0{color:var(--l0)}.c1{color:var(--l1)}.c2{color:var(--l2)}.c3{color:var(--l3)}.c4{color:var(--l4)}.c5{color:var(--l5)}
