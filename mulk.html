@@ -1110,8 +1110,8 @@ function tefsirPlain(el){
   window.addEventListener('pageshow', function(e){ if(e.persisted) boya(); });
   boya();
 
-  // işaretli ayete başka sayfadan gelindiyse, sayfa tam yüklenince ayeti sabit çubuğun altına yeniden getir
-  var m=w.oku(), hedef=m && m.p===w.sayfa && location.hash==='#'+m.i ? document.getElementById(m.i) : null, el=false;
+  // ayete başka sayfadan gelindiyse (işaretten ya da ana sayfadaki aramadan), sayfa tam yüklenince ayeti sabit çubuğun altına yeniden getir
+  var no=location.hash.slice(1), hedef=/^[a-z]+-(c-\d+|ayet(-\d+)?)$/.test(no) ? document.getElementById(no) : null, el=false;
   if(hedef){
     var tur=''; try{ tur=performance.getEntriesByType('navigation')[0].type; }catch(e){}
     ['wheel','touchstart','keydown','mousedown'].forEach(function(e){ window.addEventListener(e, function(){ el=true; }, {passive:true, once:true}); });

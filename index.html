@@ -952,14 +952,19 @@ w.goster();
 <!--sure-ara:bas-->
 <style id="sure-ara-stil">
 html:not(.js) .ks{display:none}
-.ks{position:relative;z-index:5;max-width:660px;margin:1.15rem auto .3rem;font-family:var(--f-ui)}
+.ks{position:relative;z-index:5;max-width:680px;margin:1.35rem auto .5rem;font-family:var(--f-ui)}
 .ks-box{position:relative}
-.ks-lab{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.ks-field{display:flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:.32rem .38rem .32rem 1.05rem;box-shadow:var(--shadow);transition:border-color .18s ease,box-shadow .18s ease}
-.ks-field:focus-within{border-color:var(--petal);box-shadow:0 0 0 4px var(--petal-soft),var(--shadow)}
-.ks-ic{flex:none;width:20px;height:20px;color:var(--petal)}
-.ks-in{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:500 1.0625rem/1.4 var(--f-body);padding:.55rem 0;outline:0;-webkit-appearance:none;appearance:none}
-.ks-in::placeholder{color:var(--muted);opacity:.8;font-weight:400}
+.ks-lab{display:flex;align-items:center;justify-content:center;gap:.7rem;margin:0 0 .7rem;color:var(--ink);font:600 1.22rem/1.35 var(--f-body);text-align:center;cursor:pointer}
+.ks-lab svg{flex:none;width:58px;height:16px;color:var(--petal)}
+.ks-lab svg:last-child{transform:scaleX(-1)}
+.ks-say{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ks-field{position:relative;display:flex;align-items:center;gap:.5rem;border:2px solid transparent;border-radius:999px;padding:.42rem .45rem;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(100deg,var(--petal),var(--gold-line) 48%,var(--leaf)) border-box;box-shadow:0 0 0 5px color-mix(in srgb,var(--petal) 8%,transparent),0 18px 36px -20px color-mix(in srgb,var(--petal) 60%,transparent);transition:box-shadow .2s ease}
+.ks-field:hover{box-shadow:0 0 0 6px color-mix(in srgb,var(--petal) 11%,transparent),0 20px 38px -20px color-mix(in srgb,var(--petal) 70%,transparent)}
+.ks-field:focus-within{box-shadow:0 0 0 6px color-mix(in srgb,var(--petal) 20%,transparent),0 20px 38px -20px color-mix(in srgb,var(--petal) 70%,transparent)}
+.ks-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--petal);color:var(--card);cursor:text}
+.ks-ic svg{width:21px;height:21px}
+.ks-in{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:500 1.14rem/1.4 var(--f-body);padding:.55rem 0 .55rem .15rem;outline:0;-webkit-appearance:none;appearance:none}
+.ks-in::placeholder{color:var(--muted);opacity:.72;font-weight:400;font-style:italic}
 .ks-x{flex:none;display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer}
 .ks-x:hover{background:var(--bg2);color:var(--ink)}
 .ks-x[hidden]{display:none}
@@ -969,7 +974,7 @@ html:not(.js) .ks{display:none}
 .ks-all svg{transition:transform .2s ease}
 .ks-all[aria-expanded="true"] svg{transform:rotate(180deg)}
 .ks-all:focus-visible,.ks-x:focus-visible,.ks-filt button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.ks-panel{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:40;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 22px 44px -20px rgba(31,54,38,.38),var(--shadow);overflow:hidden;animation:ks-ac .16s ease-out}
+.ks-panel{position:absolute;left:0;right:0;top:calc(100% + 12px);z-index:40;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 22px 44px -20px rgba(31,54,38,.38),var(--shadow);overflow:hidden;animation:ks-ac .16s ease-out}
 .ks-panel[hidden]{display:none}
 @keyframes ks-ac{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 .ks-filt{display:flex;gap:.35rem;padding:.6rem .6rem .55rem;border-bottom:1px solid var(--line);background:var(--card2)}
@@ -977,6 +982,14 @@ html:not(.js) .ks{display:none}
 .ks-filt button b{font-weight:700;color:var(--ink);opacity:.75}
 .ks-filt button[aria-pressed="true"]{background:var(--petal-soft);border-color:var(--petal);color:var(--petal)}
 .ks-filt button[aria-pressed="true"] b{color:inherit;opacity:1}
+.ks.is-ayet .ks-filt{display:none}
+.ks-ip,.ks-not{margin:0;padding:.62rem 1rem;border-bottom:1px solid var(--line);font:500 .84rem/1.5 var(--f-ui)}
+.ks-ip{color:var(--muted)}
+.ks-ip b{color:var(--petal);font-weight:600;white-space:nowrap}
+.ks-not{background:var(--gold-soft);color:var(--ink)}
+.ks-ip[hidden],.ks-not[hidden]{display:none}
+.ks-not.vur{animation:ks-vur .5s ease-out}
+@keyframes ks-vur{0%{box-shadow:inset 0 0 0 2px var(--gold)}100%{box-shadow:inset 0 0 0 2px transparent}}
 .ks-list{list-style:none;margin:0;padding:.35rem;max-height:min(58vh,500px);overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .ks-o{margin:0;padding:0}
 .ks-o[hidden]{display:none}
@@ -1002,11 +1015,20 @@ html:not(.js) .ks{display:none}
 .is-off .ks-ad{color:var(--muted);font-weight:500}
 .is-off .ks-ar{opacity:.65}
 .ks mark{background:var(--qz);color:inherit;border-radius:3px;padding:0 .04em;box-shadow:0 1px 0 var(--gold)}
+.ks-v .ks-ad{white-space:normal}
+.ks-v .ks-ad b{color:var(--petal);font-weight:700;white-space:nowrap}
+.is-on.ks-v .ks-st{background:var(--petal-soft);color:var(--petal)}
 .ks-none{margin:0;padding:1.1rem 1rem 1.25rem;text-align:center;color:var(--muted);font:500 .9rem/1.5 var(--f-ui)}
 .ks-none[hidden]{display:none}
 .ks-tum{display:inline-block;margin-top:.55rem;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink);font:600 .8rem/1 var(--f-ui);padding:.5rem .85rem;cursor:pointer}
 @media (max-width:520px){
- .ks{margin-top:.9rem}
+ .ks{margin-top:1.1rem}
+ .ks-lab{font-size:1.1rem;gap:.5rem}
+ .ks-lab svg{width:44px}
+ .ks-field{gap:.4rem;padding:.34rem}
+ .ks-ic{width:42px;height:42px}
+ .ks-v .ks-st{width:2.1rem;padding:.5rem 0}
+ .ks-v .ks-st span{display:none}
  .ks-all span{display:none}
  .ks-all{padding:.62rem .62rem}
  .ks-ar{font-size:1.15rem}
@@ -1014,10 +1036,12 @@ html:not(.js) .ks{display:none}
  .ks-o>a,.ks-o>.ks-row{gap:.6rem;padding:.45rem .45rem}
 }
 @media (max-width:380px){.ks-ar{display:none}}
-@media (prefers-reduced-motion:reduce){.ks-panel{animation:none}.ks-all svg,.ks-field{transition:none}}
-:root[data-look="sade"] .ks-field{border-radius:12px;box-shadow:none;padding-left:.9rem}
-:root[data-look="sade"] .ks-field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-:root[data-look="sade"] .ks-ic{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.ks-panel{animation:none}.ks-all svg,.ks-field{transition:none}.ks-not.vur{animation:none}}
+:root[data-look="sade"] .ks-lab{font-family:var(--f-ui);font-size:1.08rem}
+:root[data-look="sade"] .ks-lab svg{display:none}
+:root[data-look="sade"] .ks-field{border-radius:14px;background:var(--card);border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 9%,transparent),var(--shadow)}
+:root[data-look="sade"] .ks-field:focus-within{box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 20%,transparent),var(--shadow)}
+:root[data-look="sade"] .ks-ic{border-radius:10px}
 :root[data-look="sade"] .ks-all{border-radius:9px;background:var(--panel)}
 :root[data-look="sade"] .ks-panel{box-shadow:0 16px 36px -18px rgba(16,24,40,.28),var(--shadow)}
 :root[data-look="sade"] .ks-filt{background:var(--card)}
@@ -1037,18 +1061,20 @@ html:not(.js) .ks{display:none}
 </style>
 <div class="ks" id="sureAra">
 <div class="ks-box">
-<label class="ks-lab" for="ksIn">Sure ara</label>
+<label class="ks-lab" for="ksIn"><svg viewBox="0 0 58 16" fill="none" aria-hidden="true"><path d="M1 8h36" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".45"/><path d="M20 7.6c1.3-3.6 4.6-4.8 8.2-4.3-.8 3.4-3.9 5-8.2 4.3zM25 8.4c1.3 3.6 4.6 4.8 8.2 4.3-.8-3.4-3.9-5-8.2-4.3z" fill="var(--leaf)"/><g fill="currentColor"><circle cx="47" cy="3.9" r="2.7"/><circle cx="50.9" cy="6.7" r="2.7"/><circle cx="49.4" cy="11.3" r="2.7"/><circle cx="44.6" cy="11.3" r="2.7"/><circle cx="43.1" cy="6.7" r="2.7"/></g><circle cx="47" cy="8" r="2.2" fill="var(--gold-line)"/></svg><span>Sure ya da ayet arayın</span><svg viewBox="0 0 58 16" fill="none" aria-hidden="true"><path d="M1 8h36" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".45"/><path d="M20 7.6c1.3-3.6 4.6-4.8 8.2-4.3-.8 3.4-3.9 5-8.2 4.3zM25 8.4c1.3 3.6 4.6 4.8 8.2 4.3-.8-3.4-3.9-5-8.2-4.3z" fill="var(--leaf)"/><g fill="currentColor"><circle cx="47" cy="3.9" r="2.7"/><circle cx="50.9" cy="6.7" r="2.7"/><circle cx="49.4" cy="11.3" r="2.7"/><circle cx="44.6" cy="11.3" r="2.7"/><circle cx="43.1" cy="6.7" r="2.7"/></g><circle cx="47" cy="8" r="2.2" fill="var(--gold-line)"/></svg></label>
 <div class="ks-field">
-<svg class="ks-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg>
-<input id="ksIn" class="ks-in" type="text" inputmode="search" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ksList" aria-autocomplete="list" placeholder="Sure arayın: adı ya da numarası">
+<label class="ks-ic" for="ksIn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></label>
+<input id="ksIn" class="ks-in" type="text" inputmode="search" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-label="Sure ya da ayet arayın" aria-expanded="false" aria-controls="ksList" aria-autocomplete="list" placeholder="Örneğin Nisâ 17">
 <button type="button" class="ks-x" aria-label="Aramayı temizle" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <button type="button" class="ks-all" aria-expanded="false" aria-controls="ksPanel" aria-label="Bütün sureleri göster"><span>Bütün sureler</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
 </div>
 <div class="ks-panel" id="ksPanel" hidden>
 <div class="ks-filt" role="group" aria-label="Listeyi süz"><button type="button" data-f="tum" aria-pressed="true">Tümü <b></b></button><button type="button" data-f="hazir" aria-pressed="false">Hazır <b></b></button><button type="button" data-f="yok" aria-pressed="false">Henüz yok <b></b></button></div>
-<ul class="ks-list" id="ksList" role="listbox" aria-label="Sureler"></ul>
+<p class="ks-ip"></p><p class="ks-not" hidden></p>
+<ul class="ks-list" id="ksList" role="listbox" aria-label="Sureler ve ayetler"></ul>
 <p class="ks-none" hidden></p>
 </div>
+<div class="ks-say" role="status"></div>
 </div>
 </div>
 <script id="sure-ara-js">
@@ -1081,6 +1107,9 @@ var S=[
 ["Kureyş","قريش",4,""],["Mâûn","الماعون",7,""],["Kevser","الكوثر",3,""],["Kâfirûn","الكافرون",6,""],["Nasr","النصر",3,""],
 ["Tebbet","المسد",5,"mesed leheb"],["İhlâs","الإخلاص",4,"tevhid"],["Felak","الفلق",5,""],["Nâs","الناس",6,""]
 ];
+/* Ayetlerin sayfadaki yerleri: ekle.py sayfaları okuyup yazar, elle değiştirilmez.
+   sure no (ya da sayfa adı): [ilk, son, adres]; adres "-" ile biterse sonuna ayet numarası eklenir. */
+var YER=/*yer:bas*/{"1":[[1,7,"fatiha.html#fatiha-ayet-"]],"2":[[255,255,"kursi.html#kursi-ayet"],[285,285,"amener.html#amener-ayet"],[286,286,"amener.html#amener-c-6"]],"59":[[22,22,"huvallahullezi.html#huvallahullezi-ayet"],[23,23,"huvallahullezi.html#huvallahullezi-c-4"],[24,24,"huvallahullezi.html#huvallahullezi-c-6"]],"105":[[1,5,"fil.html#fil-c-"]],"106":[[1,4,"kureys.html#kureys-c-"]],"107":[[1,7,"maun.html#maun-c-"]],"108":[[1,3,"kevser.html#kevser-c-"]],"109":[[1,6,"kafirun.html#kafirun-c-"]],"110":[[1,3,"nasr.html#nasr-c-"]],"111":[[1,5,"tebbet.html#tebbet-c-"]],"112":[[1,4,"ihlas.html#ihlas-c-"]],"113":[[1,5,"felak.html#felak-c-"]],"114":[[1,6,"nas.html#nas-c-"]],"36":[[1,83,"yasin.html#yasin-c-"]],"67":[[1,30,"mulk.html#mulk-c-"]],"78":[[1,40,"nebe.html#nebe-c-"]],"56":[[1,96,"vakia.html#vakia-c-"]],"48":[[1,29,"fetih.html#fetih-c-"]],"103":[[1,3,"asr.html#asr-c-"]],"94":[[1,8,"insirah.html#insirah-c-"]],"102":[[1,8,"tekasur.html#tekasur-c-"]],"97":[[1,5,"kadir.html#kadir-c-"]],"104":[[1,9,"humeze.html#humeze-c-"]],"95":[[1,8,"tin.html#tin-c-"]],"99":[[1,8,"zilzal.html#zilzal-c-"]],"101":[[1,11,"karia.html#karia-c-"]],"93":[[1,11,"duha.html#duha-c-"]],"100":[[1,11,"adiyat.html#adiyat-c-"]],"91":[[1,15,"sems.html#sems-c-"]],"86":[[1,17,"tarik.html#tarik-c-"]],"92":[[1,21,"leyl.html#leyl-c-"]],"87":[[1,19,"ala.html#ala-c-"]],"96":[[1,19,"alak.html#alak-c-"]],"82":[[1,19,"infitar.html#infitar-c-"]],"90":[[1,20,"beled.html#beled-c-"]],"88":[[1,26,"gasiye.html#gasiye-c-"]],"98":[[1,8,"beyyine.html#beyyine-c-"]],"81":[[1,29,"tekvir.html#tekvir-c-"]],"84":[[1,25,"insikak.html#insikak-c-"]],"85":[[1,22,"buruc.html#buruc-c-"]],"80":[[1,42,"abese.html#abese-c-"]],"89":[[1,30,"fecr.html#fecr-c-"]],"75":[[1,40,"kiyame.html#kiyame-c-"]],"83":[[1,36,"mutaffifin.html#mutaffifin-c-"]],"51":[[1,60,"zariyat.html#zariyat-c-"]],"18":[[1,110,"kehf.html#kehf-c-"]],"4":[[1,176,"nisa.html#nisa-c-"]]}/*yer:son*/;
 /* Ayet grupları için ek arama adları (kartın sure-sayfa adıyla) */
 var EK={kursi:"ayetelkursi kürsi",amener:"amenerrasulu bakaranınsonu",huvallahullezi:"huvallahullezi haşrınsonu"};
 var MAP={'â':'a','á':'a','à':'a','ä':'a','î':'i','ï':'i','í':'i','ı':'i','û':'u','ü':'u','ú':'u','ö':'o','ô':'o','ó':'o','ş':'s','ç':'c','ğ':'g','é':'e','ê':'e','ë':'e'};
@@ -1116,8 +1145,8 @@ Array.prototype.forEach.call(document.querySelectorAll('#ana a.scard[href]'),fun
   var m=ref.match(/^(\d+)\.\s*sure/);
   if(m && byNo[+m[1]]){ byNo[+m[1]].card=c; byNo[+m[1]].ad=name||byNo[+m[1]].ad; return; }
   var p=ref.replace(/\s*[\d–\-:, ]+$/,''), no=adNo[yal(p).s];
-  c.ayet=(cnt.match(/^(\d+)\s*ayet/)||[])[1]||'';
-  c.no=no||999; c.isSub=true; subs.push(c);
+  c.ayet=(cnt.match(/^(\d+)/)||[])[1]||'';
+  c.no=no||999; c.isSub=true; c.birim=(cnt.match(/^\d+\s*([^\s·]+)/)||[])[1]||'ayet'; subs.push(c);
   if(no) byNo[no].sub.push(c);
 });
 /* Liste satırları: her sure, varsa onun ayet grupları */
@@ -1130,8 +1159,76 @@ items.forEach(function(it){
 subs.forEach(function(c){ if(c.no===999) rows.push({t:'g',c:c,on:true,no:999,K:keys(c.name,c.slug,c.ref),ar:''}); });
 
 var hazir=items.filter(function(it){return it.card;}).length;
+/* ---- ayet arama ---- */
+var GIT='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h7.5M6.5 2.8 9.7 6l-3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function yerBul(k,v){ var y=YER[k]||[]; for(var j=0;j<y.length;j++) if(v>=y[j][0]&&v<=y[j][1]) return y[j][2]+(/-$/.test(y[j][2])?v:''); return ''; }
+function ayetler(k){ var o=[]; (YER[k]||[]).forEach(function(y){ for(var v=y[0];v<=y[1];v++) if(o.indexOf(v)<0) o.push(v); }); return o.sort(function(a,b){return a-b;}); }
+var ATLA=/^(sure|suresi|surenin|suresinin|suresinden|suresinde|suresine|ayet|ayeti|ayetin|ayetini|ayetine|ayete|ayetten|ayetinden|ayetler|ayetleri|no|numara|numarali|isim|ismi)$/;
+/* "Nisâ 17", "nisa17", "NİSA suresi 17. ayet", "4:17", "4/17" → {ad, n:[sayılar], once:sayı addan önce mi, iki:"4:17" gibi mi} */
+function coz(raw){
+  var t=raw.replace(/[\u0660-\u0669]/g,function(c){return c.charCodeAt(0)-0x660;}).replace(/[\u06F0-\u06F9]/g,function(c){return c.charCodeAt(0)-0x6F0;});
+  var iki=/\d\s*[:\/.,]\s*\d/.test(t), ar=/[\u0600-\u06FF]/.test(t), n, y;
+  if(ar){ y=t.match(/\d+/g)||[]; return {ad:arYal(t.replace(/[\d:\/.,\-–]+/g,' ').replace(/سورة|آية|اية/g,' ')),n:y.map(Number),once:/^\s*\d/.test(t),iki:iki,ar:true}; }
+  t=t.replace(/[’‘'`´](n?[ıiuüİ]n|n?[dt][ea]n?|y[ea])(?=[\s\d]|$)/gi,' ').replace(/[’‘'`´ʿʾ]/g,'');
+  y=''; for(var j=0;j<t.length;j++) y+=yal(t.charAt(j)).s||' ';
+  y=y.replace(/(\d)\s?[iu]?nc[iu](?![a-z])/g,'$1 ');
+  y=y.match(/\d+|[a-z]+/g)||[]; n=y.filter(function(x){return /\d/.test(x);}).map(Number);
+  var h=y.filter(function(x){return !/\d/.test(x);}), k=h.filter(function(x){return !ATLA.test(x);});
+  return {ad:(k.length||n.length?k:h).join(''),n:n,once:/^\d/.test(y[0]||''),iki:iki,ar:false};
+}
+function sayfaKart(h){ var f=h.replace(/#.*$/,''), c=null; items.forEach(function(it){ if(it.card&&it.card.href===f) c=it.card; }); subs.forEach(function(g){ if(g.href===f) c=g; }); return c; }
+function ayetSatir(k,ad,ar,v,birim){
+  var h=yerBul(k,v), c=sayfaKart(h)||{slug:'',fl:'',fc:''}, li=el('li','ks-o is-on ks-v'), a, alt;
+  alt=(k==+k?k+':'+v+' · ':'')+(c.isSub&&k==+k?c.name:birim==='ayet'?'Ayet, meal ve tefsir':'Meal ve tefsir');
+  li.id='ks-a-'+k+'-'+v; li.setAttribute('role','option'); li.setAttribute('aria-selected','false');
+  li.setAttribute('aria-label',ad+', '+v+'. '+birim+', aç');
+  a=el('a',null,'<span class="ks-fl" data-fl="'+esc(c.slug)+'" aria-hidden="true">'+c.fl+'</span><span class="ks-no" aria-hidden="true">'+v+'</span><span class="ks-tx"><span class="ks-ad">'+esc(ad)+', <b>'+v+'. '+birim+'</b></span><span class="ks-alt">'+esc(alt)+'</span></span>'+(ar?'<span class="ks-ar" lang="ar" dir="rtl">'+esc(ar)+'</span>':'')+'<span class="ks-st"><span>'+(birim==='ayet'?'Ayete git':'Aç')+'</span>'+GIT+'</span>');
+  a.href=h; a.tabIndex=-1; li.setAttribute('data-fc',c.slug); if(c.fc&&c.fc.charAt(0)==='#') li.style.setProperty('--fc',c.fc);
+  li.appendChild(a); return {li:li,on:true,gecici:true};
+}
+function anahtar(r){ return r.t==='s'?String(r.it.no):r.c.no<999?String(r.c.no):r.c.href.replace(/#.*$/,''); }
+/* Sayı yazıldıysa ayet satırlarını bulur: {satir:[], not:'', oto:Enter ilk satıra gitsin mi}; sayı yoksa null */
+function ayetAra(z){
+  var tek=function(no,v){ var it=byNo[no], ad=it.ad+' suresi', k=String(no), v0=ayetler(k), s=String(v), o=[], uy;
+    uy=v0.filter(function(x){ var t=String(x); return x!==v && t.indexOf(s)===0 && (v0.length<20||t.length===s.length+1); });
+    if(yerBul(k,v)){ o=[v].concat(uy); return {satir:o.map(function(x){return ayetSatir(k,ad,it.ar,x,'ayet');}),not:'',oto:true}; }
+    if(v<1||v>it.ayet) return {satir:it.card?[satir(it)]:v0.map(function(x){return ayetSatir(k,ad,it.ar,x,'ayet');}),not:ad.replace(/i$/,'inde ')+it.ayet+' ayet var. 1 ile '+it.ayet+' arasında bir numara yazabilirsiniz.',oto:false};
+    o=uy.length?uy:v0;
+    return {satir:o.map(function(x){return ayetSatir(k,ad,it.ar,x,'ayet');}),not:ad.replace(/i$/,'inin ')+v+'. ayeti henüz sitede yok.'+(o.length?' Bu sureden şu ayetleri okuyabilirsiniz:':''),oto:false};
+  };
+  var satir=function(it){ return rows.filter(function(r){return r.t==='s'&&r.it===it;})[0]; };
+  if(!z.n.length) return null;
+  if(!z.ad){
+    if(z.n.length<2) return null;
+    if(!byNo[z.n[0]]) return {satir:[],not:'Kur’ân-ı Kerîm’de 114 sure var. Önce sure, sonra ayet numarasını yazabilirsiniz: 4:17 gibi.',oto:false};
+    return tek(z.n[0],z.n[1]);
+  }
+  var c=[], tam;
+  rows.forEach(function(r){ var s=z.ar?(r.ar?(r.ar===z.ad||r.ar==='ال'+z.ad?-1:r.ar.indexOf(z.ad)===0||r.ar.indexOf('ال'+z.ad)===0?0:-9):-9):score(r,z.ad,false); if(s>=0||s===-1&&(z.ar||r.K.y.s===z.ad)) c.push({r:r,s:s}); });
+  if(!c.length) return {satir:[],not:'',oto:false,bos:true};
+  c.sort(function(a,b){ return (a.s-b.s)||((b.r.on?1:0)-(a.r.on?1:0))||(a.r.no-b.r.no); });
+  tam=c.filter(function(x){return x.s===-1||x.s===.5;});
+  var say=function(no){ // "nisa 4:17", "36. yasin 5", "36 yasin"
+    var n=z.n; if(n.length>1 && n[0]===no && (z.iki||z.once)) return n[1];
+    if(n.length===1 && z.once && n[0]===no) return null; return n[0]; };
+  var bak=function(r,cok){
+    if(r.t==='g'){ var k=anahtar(r), v=say(r.c.no), i, g=(YER[k]||[]).filter(function(y){return y[2].replace(/#.*$/,'')===r.c.href;});
+      if(r.c.no===999){ for(i=0;i<g.length;i++) if(v>=g[i][0]&&v<=g[i][1]) return {satir:[ayetSatir(k,r.c.name,'',v,r.c.birim)],not:'',oto:true};
+        return cok?null:{satir:[r],not:g.length?r.c.name+' sayfasında '+g[g.length-1][1]+' '+r.c.birim+' var.':'',oto:false}; }
+      for(i=0;i<g.length;i++) if(v>=g[i][0]&&v<=g[i][1]) return tek(r.c.no,v);
+      return cok?null:{satir:[r],not:'',oto:true}; }
+    var w=say(r.it.no); if(w===null) return {satir:[r],not:'',oto:r.on};
+    if(cok) return yerBul(String(r.it.no),w)?{satir:[ayetSatir(String(r.it.no),r.it.ad+' suresi',r.it.ar,w,'ayet')],not:'',oto:true}:null;
+    return tek(r.it.no,w);
+  };
+  if(tam.length) return bak(tam[0].r,false);
+  if(c.length===1) return bak(c[0].r,false);
+  var o=[], gor={}; c.forEach(function(x){ var b=o.length<8?bak(x.r,true):null; if(b) b.satir.forEach(function(q){ if(!gor[q.li.id]){ gor[q.li.id]=1; o.push(q); } }); });
+  return o.length?{satir:o,not:'',oto:true}:bak(c[0].r,false);
+}
+
 var list=document.getElementById('ksList'), inp=document.getElementById('ksIn'), panel=document.getElementById('ksPanel');
-var xb=box.querySelector('.ks-x'), allb=box.querySelector('.ks-all'), none=box.querySelector('.ks-none');
+var xb=box.querySelector('.ks-x'), allb=box.querySelector('.ks-all'), none=box.querySelector('.ks-none'), ip=box.querySelector('.ks-ip'), uyar=box.querySelector('.ks-not'), say=box.querySelector('.ks-say');
 var fb=box.querySelectorAll('.ks-filt button');
 function el(tag,cls,html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
 function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
@@ -1144,7 +1241,7 @@ rows.forEach(function(r,ix){
     if(r.on){ var c=r.it.card; fl='<span class="ks-fl" data-fl="'+esc(c.slug)+'" aria-hidden="true">'+c.fl+'</span>'; st=TIK+'Hazır'; }
     else { fl='<span class="ks-fl ks-tohum" aria-hidden="true">'+SEED+'</span>'; st='Henüz yok'; li.setAttribute('aria-disabled','true'); }
   } else {
-    var g=r.c; ad=g.name; alt=esc(g.ref+(g.ayet?' · '+g.ayet+' ayet':''));
+    var g=r.c; ad=g.name; alt=esc(g.ref+(g.ayet?' · '+g.ayet+' '+g.birim:''));
     fl='<span class="ks-fl" data-fl="'+esc(g.slug)+'" aria-hidden="true">'+g.fl+'</span>'; st=TIK+'Hazır';
   }
   var nob='<span class="ks-no" aria-hidden="true">'+(r.t==='s'?r.it.no:(r.c.no<999?r.c.no:''))+'</span>';
@@ -1168,6 +1265,7 @@ function setCounts(){
 function score(r,q,dig){
   if(dig){ if(r.t==='g') return -1; var s=String(r.no); return s===q?0:(s.indexOf(q)===0?1:-1); }
   var K=r.K, y=K.y.s, j, best=-1, t;
+  if(y===q) return -1;
   if(y.indexOf(q)===0) return 0;
   for(j=0;j<K.e.length;j++){ if(K.e[j]===q) return .5; }
   for(j=0;j<K.k.length;j++){ if(K.k[j].indexOf(q)===0){ return 1; } }
@@ -1188,32 +1286,42 @@ function mark(r,q){
       return; } }
   e.textContent=r.ad;
 }
+var enter='';
 function render(){
-  var raw=inp.value, q='', isAr=/[\u0600-\u06FF]/.test(raw);
-  xb.hidden=!raw;
-  if(isAr) q=arYal(raw); else { q=yal(raw.replace(/\s*(s[uû]resi|s[uû]re)\s*$/i,'').replace(/^\s*(s[uû]resi|s[uû]re)\s+/i,'')).s; }
-  var dig=/^\d+$/.test(q), out=[];
+  var raw=inp.value, z=coz(raw), q=z.ad||(z.n.length?String(z.n[0]):''), dig=!z.ad&&!!z.n.length, out=[], A=ayetAra(z), not='', oto=true, w='';
+  xb.hidden=!raw; box.classList.toggle('is-ayet',!!A);
   list.classList.toggle('is-agac',!q&&F==='tum');
-  rows.forEach(function(r){
-    var okF=F==='tum'||(F==='hazir'&&r.on)||(F==='yok'&&!r.on);
-    if(!okF){ return; }
-    if(!q){ if(F==='tum'||r.t==='s'||F==='hazir') out.push({r:r,s:0}); return; }
-    var s=isAr?(r.ar&&r.ar.indexOf(q)>=0?(r.ar.indexOf(q)===0||r.ar.indexOf('ال'+q)===0?0:2):-1):score(r,q,dig);
-    if(s>=0) out.push({r:r,s:s});
+  if(A&&!A.bos){ out=A.satir.map(function(r){return {r:r,s:0};}); not=A.not; oto=A.oto; }
+  else if(!A) rows.forEach(function(r){
+    var okF=F==='tum'||(F==='hazir'&&r.on)||(F==='yok'&&!r.on), s;
+    if(!okF) return;
+    if(!q){ out.push({r:r,s:0}); return; }
+    s=z.ar&&!dig?(r.ar&&r.ar.indexOf(q)>=0?(r.ar.indexOf(q)===0||r.ar.indexOf('ال'+q)===0?0:2):-9):score(r,q,dig);
+    if(s>=0||s===-1&&!dig&&!z.ar&&r.K.y.s===q) out.push({r:r,s:s});
   });
-  if(q) out.sort(function(a,b){ return (a.s-b.s)||((b.r.on?1:0)-(a.r.on?1:0))||(a.r.no-b.r.no); });
+  if(q&&!A) out.sort(function(a,b){ return (a.s-b.s)||((b.r.on?1:0)-(a.r.on?1:0))||(a.r.no-b.r.no); });
+  Array.prototype.forEach.call(list.querySelectorAll('.ks-v'),function(x){ list.removeChild(x); });
   rows.forEach(function(r){ r.li.hidden=true; r.li.classList.remove('is-act'); r.li.setAttribute('aria-selected','false'); });
   var fr=document.createDocumentFragment(); vis=[];
-  out.forEach(function(o){ o.r.li.hidden=false; mark(o.r,isAr?'':q); fr.appendChild(o.r.li); vis.push(o.r); });
+  out.forEach(function(o){ o.r.li.hidden=false; if(!o.r.gecici) mark(o.r,z.ar||dig||A?'':q); fr.appendChild(o.r.li); vis.push(o.r); });
   rows.forEach(function(r){ if(r.li.hidden) fr.appendChild(r.li); });
   list.appendChild(fr);
-  none.hidden=vis.length>0;
-  if(!vis.length){
-    none.textContent=raw?('“'+raw.trim()+'” ile eşleşen bir sure '+(F==='tum'?'bulunamadı. Surenin adını ya da numarasını yazabilirsiniz.':'bu listede yok.')):'Bu listede sure yok.';
-    if(F!=='tum'){ var bt=el('button','ks-tum','Bütün surelerde ara'); bt.type='button'; bt.addEventListener('click',function(){ fb[0].click(); inp.focus(); }); none.appendChild(document.createTextNode(' ')); none.appendChild(bt); }
+  // tam adı ya da numarası yazılan sure sitede yoksa Enter başka yere götürmesin
+  enter='';
+  if(q&&!A&&vis.length&&!vis[0].on){ oto=false; var tm=out[0].s; tm=tm===-1||tm===.5||dig&&tm===0||z.ar&&vis[0].ar===(vis[0].ar.indexOf('ال')===0?'ال':'')+q.replace(/^ال/,''); enter='Listeden bir sure seçebilir ya da sure adını tam yazabilirsiniz.'; if(vis[0].t==='s'&&(tm||vis.length===1)&&F!=='yok') not=vis[0].it.ad+' suresinin tefsiri henüz sitede yok.'+(vis[0].it.sub.length?' Bu sureden hazır olan ayetler aşağıda.':''); }
+  uyar.textContent=not; uyar.hidden=!not;
+  none.hidden=vis.length>0||!!not;
+  if(!none.hidden){
+    var tum=F==='tum'||!!A;
+    none.textContent=raw?('“'+raw.trim()+'” ile eşleşen bir sure '+(tum?'bulunamadı. Sure adını, isterseniz ayet numarasıyla birlikte yazabilirsiniz: Nisâ 17 gibi.':'bu listede yok.')):'Bu listede sure yok.';
+    if(!tum){ var bt=el('button','ks-tum','Bütün surelerde ara'); bt.type='button'; bt.addEventListener('click',function(){ fb[0].click(); inp.focus(); }); none.appendChild(document.createTextNode(' ')); none.appendChild(bt); }
   }
+  if(!q) w='Doğrudan bir ayete gitmek için sure adını ve numarayı birlikte yazın: <b>Nisâ 17</b>';
+  else if(!A&&vis.length&&vis[0].on&&vis[0].t==='s'){ var t0=vis[0].it; w='Bir ayete gitmek için numarasını da yazın: <b>'+esc(t0.ad)+' '+(t0.ayet>=17?17:t0.ayet>4?5:2)+'</b>'; }
+  ip.innerHTML=w; ip.hidden=!w;
   act=-1; inp.removeAttribute('aria-activedescendant');
-  if(q){ for(var j=0;j<vis.length;j++){ if(vis[j].on){ setAct(j,false); break; } } }
+  if(q&&oto&&vis.length&&vis[0].on) setAct(0,false);
+  say.textContent=not||(none.hidden?'':none.firstChild.textContent);
   list.scrollTop=0;
 }
 function setAct(j,scroll){
@@ -1226,6 +1334,12 @@ function move(d){
   if(!vis.length) return; var j=act;
   for(var n=0;n<vis.length;n++){ j=j+d; if(j<0) j=vis.length-1; if(j>=vis.length) j=0; if(vis[j].on){ setAct(j,true); return; } }
 }
+/* Telefonda klavye açıkken sonuçlar görünsün: gerekirse sayfayı kutuya kadar kaydırır */
+function sigdir(){
+  var v=window.visualViewport; if(!open||!v) return;
+  var p=panel.getBoundingClientRect(), f=box.querySelector('.ks-field').getBoundingClientRect(), eksik=p.top+Math.min(p.height,240)-(v.offsetTop+v.height), pay=f.top-v.offsetTop-14;
+  if(eksik>0&&pay>0) window.scrollBy(0,Math.min(eksik,pay));
+}
 var open=false;
 function show(o){
   if(o===open) return; open=o; panel.hidden=!o;
@@ -1234,12 +1348,12 @@ function show(o){
   if(o) render();
 }
 function go(r){ var a=r&&r.on?r.li.querySelector('a'):null; if(a) location.href=a.href; }
-inp.addEventListener('focus',function(){ show(true); });
-inp.addEventListener('input',function(){ if(!open) show(true); else render(); });
+inp.addEventListener('focus',function(){ show(true); setTimeout(sigdir,380); });
+inp.addEventListener('input',function(){ if(!open) show(true); else render(); sigdir(); });
 inp.addEventListener('keydown',function(e){
   if(e.key==='ArrowDown'){ e.preventDefault(); if(!open) show(true); move(1); }
   else if(e.key==='ArrowUp'){ e.preventDefault(); if(!open) show(true); move(-1); }
-  else if(e.key==='Enter'){ e.preventDefault(); if(act>=0) go(vis[act]); else { for(var j=0;j<vis.length;j++){ if(vis[j].on){ go(vis[j]); break; } } } }
+  else if(e.key==='Enter'){ e.preventDefault(); if(e.isComposing) return; if(!open) show(true); if(act>=0) go(vis[act]); else if(!uyar.hidden||enter){ if(uyar.hidden){ uyar.textContent=enter; uyar.hidden=false; } uyar.classList.remove('vur'); void uyar.offsetWidth; uyar.classList.add('vur'); say.textContent=''; setTimeout(function(){ say.textContent=uyar.textContent; },40); } }
   else if(e.key==='Escape'){ if(open){ e.preventDefault(); show(false); } else if(inp.value){ e.preventDefault(); inp.value=''; render(); } }
 });
 xb.addEventListener('click',function(){ inp.value=''; inp.focus(); show(true); render(); });
@@ -1455,8 +1569,8 @@ function tefsirPlain(el){
   window.addEventListener('pageshow', function(e){ if(e.persisted) boya(); });
   boya();
 
-  // işaretli ayete başka sayfadan gelindiyse, sayfa tam yüklenince ayeti sabit çubuğun altına yeniden getir
-  var m=w.oku(), hedef=m && m.p===w.sayfa && location.hash==='#'+m.i ? document.getElementById(m.i) : null, el=false;
+  // ayete başka sayfadan gelindiyse (işaretten ya da ana sayfadaki aramadan), sayfa tam yüklenince ayeti sabit çubuğun altına yeniden getir
+  var no=location.hash.slice(1), hedef=/^[a-z]+-(c-\d+|ayet(-\d+)?)$/.test(no) ? document.getElementById(no) : null, el=false;
   if(hedef){
     var tur=''; try{ tur=performance.getEntriesByType('navigation')[0].type; }catch(e){}
     ['wheel','touchstart','keydown','mousedown'].forEach(function(e){ window.addEventListener(e, function(){ el=true; }, {passive:true, once:true}); });
