@@ -928,7 +928,7 @@ st.textContent = css;
 document.documentElement.classList.add('fl');
 } catch (e) { }
 })(typeof window !== 'undefined' ? window : this);</script>
-<link rel="stylesheet" href="stil.css?v=a9a68edbf2">
+<link rel="stylesheet" href="stil.css?v=8535fffbee">
 <style>.altin p{margin:.5rem 0}.altin .altin-k{font:600 .78rem/1.2 var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 .55rem}.altin .altin-b{font-size:1.1em;font-weight:600;line-height:1.45;margin:.25rem 0 .35rem}.altin hr{border:0;border-top:1px solid var(--gold-line);margin:.95rem 0}</style>
 </head>
 <body>
@@ -1063,7 +1063,7 @@ html:not(.js) .ks{display:none}
 <label class="ks-lab" for="ksIn"><svg viewBox="0 0 58 16" fill="none" aria-hidden="true"><path d="M1 8h36" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".45"/><path d="M20 7.6c1.3-3.6 4.6-4.8 8.2-4.3-.8 3.4-3.9 5-8.2 4.3zM25 8.4c1.3 3.6 4.6 4.8 8.2 4.3-.8-3.4-3.9-5-8.2-4.3z" fill="var(--leaf)"/><g fill="currentColor"><circle cx="47" cy="3.9" r="2.7"/><circle cx="50.9" cy="6.7" r="2.7"/><circle cx="49.4" cy="11.3" r="2.7"/><circle cx="44.6" cy="11.3" r="2.7"/><circle cx="43.1" cy="6.7" r="2.7"/></g><circle cx="47" cy="8" r="2.2" fill="var(--gold-line)"/></svg><span>Sure ya da ayet arayın</span><svg viewBox="0 0 58 16" fill="none" aria-hidden="true"><path d="M1 8h36" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".45"/><path d="M20 7.6c1.3-3.6 4.6-4.8 8.2-4.3-.8 3.4-3.9 5-8.2 4.3zM25 8.4c1.3 3.6 4.6 4.8 8.2 4.3-.8-3.4-3.9-5-8.2-4.3z" fill="var(--leaf)"/><g fill="currentColor"><circle cx="47" cy="3.9" r="2.7"/><circle cx="50.9" cy="6.7" r="2.7"/><circle cx="49.4" cy="11.3" r="2.7"/><circle cx="44.6" cy="11.3" r="2.7"/><circle cx="43.1" cy="6.7" r="2.7"/></g><circle cx="47" cy="8" r="2.2" fill="var(--gold-line)"/></svg></label>
 <div class="ks-field">
 <label class="ks-ic" for="ksIn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></label>
-<input id="ksIn" class="ks-in" type="text" inputmode="search" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-label="Sure ya da ayet arayın" aria-expanded="false" aria-controls="ksList" aria-autocomplete="list" placeholder="Örneğin Nisâ 17">
+<input id="ksIn" class="ks-in" type="text" inputmode="search" enterkeyhint="go" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-label="Sure ya da ayet arayın" aria-expanded="false" aria-controls="ksList" aria-autocomplete="list" placeholder="">
 <button type="button" class="ks-x" aria-label="Aramayı temizle" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <button type="button" class="ks-all" aria-expanded="false" aria-controls="ksPanel" aria-label="Bütün sureleri göster"><span>Bütün sureler</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
 </div>
@@ -1078,8 +1078,6 @@ html:not(.js) .ks{display:none}
 </div>
 <script id="sure-ara-js">
 (function(){
-function init(){
-var box=document.getElementById('sureAra'); if(!box) return;
 /* 114 sure: [ad, Arapça ad, ayet sayısı, ek arama adları] */
 var S=[
 ["Fâtiha","الفاتحة",7,"elham elhamd"],["Bakara","البقرة",286,""],["Âl-i İmrân","آل عمران",200,"alimran"],["Nisâ","النساء",176,""],["Mâide","المائدة",120,""],
@@ -1109,6 +1107,17 @@ var S=[
 /* Ayetlerin sayfadaki yerleri: ekle.py sayfaları okuyup yazar, elle değiştirilmez.
    sure no (ya da sayfa adı): [ilk, son, adres]; adres "-" ile biterse sonuna ayet numarası eklenir. */
 var YER=/*yer:bas*/{"1":[[1,7,"fatiha.html#fatiha-ayet-"]],"2":[[255,255,"kursi.html#kursi-ayet-255"],[285,285,"amener.html#amener-ayet-285"],[286,286,"amener.html#amener-c-6"]],"59":[[22,22,"huvallahullezi.html#huvallahullezi-ayet-22"],[23,23,"huvallahullezi.html#huvallahullezi-c-4"],[24,24,"huvallahullezi.html#huvallahullezi-c-6"]],"105":[[1,5,"fil.html#fil-c-"]],"106":[[1,4,"kureys.html#kureys-c-"]],"107":[[1,7,"maun.html#maun-c-"]],"108":[[1,3,"kevser.html#kevser-c-"]],"109":[[1,6,"kafirun.html#kafirun-c-"]],"110":[[1,3,"nasr.html#nasr-c-"]],"111":[[1,5,"tebbet.html#tebbet-c-"]],"112":[[1,4,"ihlas.html#ihlas-c-"]],"113":[[1,5,"felak.html#felak-c-"]],"114":[[1,6,"nas.html#nas-c-"]],"36":[[1,83,"yasin.html#yasin-c-"]],"67":[[1,30,"mulk.html#mulk-c-"]],"78":[[1,40,"nebe.html#nebe-c-"]],"56":[[1,96,"vakia.html#vakia-c-"]],"48":[[1,29,"fetih.html#fetih-c-"]],"103":[[1,3,"asr.html#asr-c-"]],"94":[[1,8,"insirah.html#insirah-c-"]],"102":[[1,8,"tekasur.html#tekasur-c-"]],"97":[[1,5,"kadir.html#kadir-c-"]],"104":[[1,9,"humeze.html#humeze-c-"]],"95":[[1,8,"tin.html#tin-c-"]],"99":[[1,8,"zilzal.html#zilzal-c-"]],"101":[[1,11,"karia.html#karia-c-"]],"93":[[1,11,"duha.html#duha-c-"]],"100":[[1,11,"adiyat.html#adiyat-c-"]],"91":[[1,15,"sems.html#sems-c-"]],"86":[[1,17,"tarik.html#tarik-c-"]],"92":[[1,21,"leyl.html#leyl-c-"]],"87":[[1,19,"ala.html#ala-c-"]],"96":[[1,19,"alak.html#alak-c-"]],"82":[[1,19,"infitar.html#infitar-c-"]],"90":[[1,20,"beled.html#beled-c-"]],"88":[[1,26,"gasiye.html#gasiye-c-"]],"98":[[1,8,"beyyine.html#beyyine-c-"]],"81":[[1,29,"tekvir.html#tekvir-c-"]],"84":[[1,25,"insikak.html#insikak-c-"]],"85":[[1,22,"buruc.html#buruc-c-"]],"80":[[1,42,"abese.html#abese-c-"]],"89":[[1,30,"fecr.html#fecr-c-"]],"75":[[1,40,"kiyame.html#kiyame-c-"]],"83":[[1,36,"mutaffifin.html#mutaffifin-c-"]],"51":[[1,60,"zariyat.html#zariyat-c-"]],"18":[[1,110,"kehf.html#kehf-c-"]],"4":[[1,176,"nisa.html#nisa-c-"]]}/*yer:son*/;
+/* Kutudaki soluk örnek: her açılışta sitedeki surelerden biri ve onun bir ayeti (önce sure, sonra ayet seçilir; uzun sureler öne geçmesin) */
+var ORN='Nisâ 17';
+function ornek(){
+  var k=Object.keys(YER).filter(function(n){return S[n-1];}), n=k[Math.floor(Math.random()*k.length)], v=[], e=document.getElementById('ksIn');
+  if(!n||!e) return;
+  YER[n].forEach(function(y){ for(var j=y[0];j<=y[1];j++) if(v.indexOf(j)<0) v.push(j); });
+  ORN=S[n-1][0]+' '+v[Math.floor(Math.random()*v.length)]; e.placeholder='Örneğin '+ORN;
+}
+ornek();
+function init(){
+var box=document.getElementById('sureAra'); if(!box) return;
 /* Ayet grupları için ek arama adları (kartın sure-sayfa adıyla) */
 var EK={kursi:"ayetelkursi kürsi",amener:"amenerrasulu bakaranınsonu",huvallahullezi:"huvallahullezi haşrınsonu"};
 var MAP={'â':'a','á':'a','à':'a','ä':'a','î':'i','ï':'i','í':'i','ı':'i','û':'u','ü':'u','ú':'u','ö':'o','ô':'o','ó':'o','ş':'s','ç':'c','ğ':'g','é':'e','ê':'e','ë':'e'};
@@ -1312,10 +1321,10 @@ function render(){
   none.hidden=vis.length>0||!!not; list.style.display=vis.length?'':'none';
   if(!none.hidden){
     var tum=F==='tum'||!!A;
-    none.textContent=raw?('“'+raw.trim()+'” ile eşleşen bir sure '+(tum?'bulunamadı. Sure adını, isterseniz ayet numarasıyla birlikte yazabilirsiniz: Nisâ 17 gibi.':'bu listede yok.')):'Bu listede sure yok.';
+    none.textContent=raw?('“'+raw.trim()+'” ile eşleşen bir sure '+(tum?'bulunamadı. Sure adını, isterseniz ayet numarasıyla birlikte yazabilirsiniz: '+ORN+' gibi.':'bu listede yok.')):'Bu listede sure yok.';
     if(!tum){ var bt=el('button','ks-tum','Bütün surelerde ara'); bt.type='button'; bt.addEventListener('click',function(){ fb[0].click(); inp.focus(); }); none.appendChild(document.createTextNode(' ')); none.appendChild(bt); }
   }
-  if(!q) w='Doğrudan bir ayete gitmek için sure adını ve numarayı birlikte yazın: <b>Nisâ 17</b>';
+  if(!q) w='Doğrudan bir ayete gitmek için sure adını ve numarayı birlikte yazın: <b>'+ORN+'</b>';
   else if(!A&&vis.length&&vis[0].on&&vis[0].t==='s'){ var t0=vis[0].it; w='Bir ayete gitmek için numarasını da yazın: <b>'+esc(t0.ad)+' '+(t0.ayet>=17?17:t0.ayet>4?5:2)+'</b>'; }
   ip.innerHTML=w; ip.hidden=!w;
   act=-1; inp.removeAttribute('aria-activedescendant');
@@ -1365,7 +1374,7 @@ document.addEventListener('pointerdown',function(e){ if(open && !box.contains(e.
 document.addEventListener('keydown',function(e){
   if(e.key==='/' && !e.metaKey && !e.ctrlKey && !e.altKey){ var t=e.target, n=t&&t.tagName; if(n==='INPUT'||n==='TEXTAREA'||(t&&t.isContentEditable)) return; e.preventDefault(); inp.focus(); }
 });
-window.addEventListener('pageshow',function(){ show(false); });
+window.addEventListener('pageshow',function(e){ show(false); if(e.persisted) ornek(); });
 setCounts();
 }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();

@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Geçici deneme</title><style>body{margin:8px;font:13px sans-serif;background:#999}iframe{border:0;background:#fff;margin:0 10px 8px 0;vertical-align:top}pre{background:#fff;padding:8px;white-space:pre-wrap}</style></head><body><div id="k"></div><pre id="s">bekliyor</pre><script>
+var q=new URLSearchParams(location.search), k=document.getElementById('k'), s=document.getElementById('s'), al=function(n,x,v){var a=(q.get(n)||v).split('|');return a[x%a.length]};
+if(q.get('olc')){var P=["abese.html", "adiyat.html", "ala.html", "alak.html", "amener.html", "asr.html", "beled.html", "beyyine.html", "buruc.html", "duha.html", "fatiha.html", "fecr.html", "felak.html", "fetih.html", "fil.html", "gasiye.html", "humeze.html", "huvallahullezi.html", "ihlas.html", "index.html", "infitar.html", "insikak.html", "insirah.html", "kadir.html", "kafirun.html", "karia.html", "kehf.html", "kevser.html", "kiyame.html", "kureys.html", "kursi.html", "leyl.html", "maun.html", "mulk.html", "mutaffifin.html", "nas.html", "nasr.html", "nebe.html", "nisa.html", "sems.html", "tarik.html", "tebbet.html", "tekasur.html", "tekvir.html", "tin.html", "vakia.html", "yasin.html", "zariyat.html", "zilzal.html"],W=q.get('olc').split(','),n=0,kt=[],f=document.createElement('iframe'),en=99,enk='';f.style.height='600px';k.appendChild(f);
+ var git=function(){if(n>=P.length*W.length){s.textContent='BİTTİ '+n+' ölçü, en küçük Arapça '+en.toFixed(1)+' px '+enk+'\n'+(kt.join('\n')||'taşan yok');return}
+  f.style.width=W[n%W.length]+'px';f.src=P[Math.floor(n/W.length)]+'?o='+q.get('v')};
+ f.onload=function(){var d=f.contentDocument,w=f.contentWindow,r=d.documentElement;r.setAttribute('data-harf',q.get('harf')||'cokkucuk');[].forEach.call(d.querySelectorAll('details'),function(x){x.open=true});
+  d.fonts.ready.then(function(){setTimeout(function(){if(r.scrollWidth>r.clientWidth+1)kt.push(w.location.pathname+' '+W[n%W.length]+' '+r.scrollWidth);
+   [].forEach.call(d.querySelectorAll('.ar,.s-ar,.root'),function(x){if(!x.getClientRects().length)return;var z=parseFloat(w.getComputedStyle(x).fontSize);if(z<en){en=z;enk=w.location.pathname+' '+x.className+' < '+x.parentNode.className}});
+   n++;s.textContent=n+' '+kt.length;git()},30)})};git();
+}else if(q.get('sf')){q.get('sf').split('|').forEach(function(u,x){var f=document.createElement('iframe');f.style.width=(q.get('w')||'360').split(',')[x]+'px';f.style.height=(q.get('h')||800)+'px';f.onload=function(){var d=f.contentDocument;d.documentElement.setAttribute('data-harf',al('harf',x,'cokkucuk'));d.fonts.ready.then(function(){var h=u.split('#')[1],e=h&&d.getElementById(h);if(e)e.scrollIntoView();if(q.get('ek'))f.contentWindow.scrollBy(0,+q.get('ek').split(',')[x]);s.textContent='hazır'})};f.src=u.replace('#','?o='+q.get('v')+'#');k.appendChild(f)});
+}else if(q.get('git')){
+ // gerçek yol: ana sayfada yaz, Enter'a bas, açılan yeri ölç
+ var T=q.get('git').split('|'),i=0,o=[],f=document.createElement('iframe'),ev=0;f.style.width=(q.get('w')||360)+'px';f.style.height='560px';k.appendChild(f);
+ try{localStorage.setItem('tefsir-kapali-sinama','1');localStorage.removeItem('tefsir-kapali-sinama')}catch(e){}
+ f.onload=function(){var d=f.contentDocument,w=f.contentWindow;
+  if(!ev){ev=1;var n=d.getElementById('ksIn');n.value=T[i];n.dispatchEvent(new w.Event('focus'));n.dispatchEvent(new w.Event('input'));n.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter'}));return}
+  ev=0;setTimeout(function(){var h=w.location.hash.slice(1),e=d.getElementById(h),a=d.querySelector('nav.vnav'),t=e.getBoundingClientRect().top,b=a.getBoundingClientRect().bottom,v=e.closest('section').querySelector('.ar.vline,.vwrap,.vtext .ar').getBoundingClientRect().top;
+   o.push(T[i]+' → '+w.location.pathname.slice(1)+'#'+h+' | başlık çubuğun '+Math.round(t-b)+' px altında, ayet '+Math.round(v)+'/560 | '+e.textContent.slice(0,60));i++;s.textContent=(i<T.length?'':'BİTTİ\n')+o.join('\n');if(i<T.length)f.src='index.html?x='+q.get('v')+i},+q.get('bek')||900)};
+ f.src='index.html?x='+q.get('v');
+}else (q.get('w')||'360').split(',').forEach(function(w,x){var f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(q.get('h')||460)+'px';
+ f.onload=function(){var d=f.contentDocument,W=f.contentWindow,r=d.documentElement;d.head.insertAdjacentHTML('beforeend','<style>html{scrollbar-width:none}</style>');
+  r.setAttribute('data-harf',al('harf',x,'normal'));r.setAttribute('data-tema',al('tema',x,'acik'));r.setAttribute('data-look',al('look',x,'bahce'));
+  d.fonts.ready.then(function(){var n=d.getElementById('ksIn'),y=al('yaz',x,'-');if(y!=='-'){n.value=y;n.dispatchEvent(new W.Event('focus'));n.dispatchEvent(new W.Event('input'))}
+   if(q.get('bas'))W.scrollTo(0,+q.get('kay')||0);else W.scrollTo(0,d.getElementById('sureAra').getBoundingClientRect().top+W.scrollY-(+q.get('ust')||70));s.textContent='hazır '+r.scrollWidth})};
+ f.src='index.html?x='+q.get('v');k.appendChild(f)});
+</script></body></html>
