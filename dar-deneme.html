@@ -11,9 +11,9 @@ if(q.get('olc')){
    d.querySelectorAll('.legend > div').forEach(function(g){n++;var a=g.querySelector('.ar');if(!a)return;var c=[].slice.call(a.querySelectorAll('span')),r=g.getBoundingClientRect(),e=a.getBoundingClientRect(),m=g.lastElementChild.getBoundingClientRect();
     if(c.some(function(x){return x.getClientRects().length>1||Math.abs(x.getBoundingClientRect().top-c[0].getBoundingClientRect().top)>2}))o.push(y+a.textContent+' alt alta');
     if(e.right>r.right-4||g.scrollWidth>g.clientWidth+1)o.push(y+a.textContent+' kutudan taşıyor');if(m.width<70)o.push(y+a.textContent+' yazı dar '+m.width.toFixed(0));});
-  })});i++;s.textContent=i+'/'+P.length+' '+(i<P.length?P[i]:'BİTTİ')+' bakılan '+n+' sorun '+o.length+'\n'+o.slice(0,60).join('\n');T={};if(i<P.length)f.src=P[i]+'.html';})};
- f.src=P[0]+'.html';
+  })});i++;s.textContent=i+'/'+P.length+' '+(i<P.length?P[i]:'BİTTİ')+' bakılan '+n+' sorun '+o.length+'\n'+o.slice(0,60).join('\n');T={};if(i<P.length)f.src=P[i]+'.html?x='+q.get('v');})};
+ f.src=P[0]+'.html?x='+q.get('v');
 }else{
- (q.get('w')||'320,360,390').split(',').forEach(function(w,x){var f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(q.get('h')||760)+'px';f.onload=function(){f.contentDocument.head.insertAdjacentHTML('beforeend','<style>html{scrollbar-width:none}</style>');var d=f.contentDocument,g=(q.get('harf')||'normal').split(','),t=(q.get('tema')||'acik').split(',');kur(d,g[x%g.length],t[x%t.length],q.get('look')||'bahce');d.fonts.ready.then(function(){var e=q.get('el')&&d.querySelectorAll(q.get('el'))[+q.get('n')||0];if(e){f.contentWindow.scrollTo(0,e.getBoundingClientRect().top+f.contentWindow.scrollY-(+q.get('ust')||60))}s.textContent='hazır'})};f.src=q.get('p')+'.html';k.appendChild(f)})
+ (q.get('w')||'320,360,390').split(',').forEach(function(w,x){var f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(q.get('h')||760)+'px';f.onload=function(){f.contentDocument.head.insertAdjacentHTML('beforeend','<style>html{scrollbar-width:none}</style>');var d=f.contentDocument,g=(q.get('harf')||'normal').split(','),t=(q.get('tema')||'acik').split(',');kur(d,g[x%g.length],t[x%t.length],q.get('look')||'bahce');d.fonts.ready.then(function(){var e=q.get('el')&&d.querySelectorAll(q.get('el'))[+q.get('n')||0];if(e){f.contentWindow.scrollTo(0,e.getBoundingClientRect().top+f.contentWindow.scrollY-(+q.get('ust')||60))}s.textContent='hazır'})};f.src=q.get('p')+'.html?x='+q.get('v');k.appendChild(f)})
 }
 </script></body></html>
