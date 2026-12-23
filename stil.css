@@ -142,6 +142,8 @@ table{border-collapse:collapse;width:100%;font-size:.93rem}
 th{font:600 .76rem var(--f-ui);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;border-bottom:2px solid var(--line);padding:.5rem .55rem}
 td{border-bottom:1px solid var(--line);padding:.55rem;vertical-align:top}
 td .ar{font-size:calc(1.45rem * var(--arz));line-height:1.8}
+/* in Çok büyük, table cells side by side take a slightly smaller step, so that the table holds its width */
+@media (min-width:561px){ :root[data-harf="cokiri"] td .ar{font-size:calc(1.45rem * 1.25)} }
 td.cw{white-space:nowrap}
 .oz-w{display:block;white-space:normal;max-width:16em;margin-top:.15rem;font-size:.92em;line-height:1.45}
 .oz-alt{display:block;line-height:1.55}
