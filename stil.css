@@ -143,7 +143,9 @@ figcaption{font-size:.95rem}
 table{border-collapse:collapse;width:100%;font-size:.93rem}
 th{font:600 .76rem var(--f-ui);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;border-bottom:2px solid var(--line);padding:.5rem .55rem}
 td{border-bottom:1px solid var(--line);padding:.55rem;vertical-align:top}
-td .ar{font-size:calc(1.45rem * var(--arz));line-height:1.8}
+/* Arabic in tables: the stop signs reach 1.8em above their baseline and marks .9em below, so lines closer than 2.4em touch each other */
+td .ar{font-size:calc(1.45rem * var(--arz));line-height:2.4}
+td .oz-alt .ar,td .ar.root{line-height:1.8}
 td.cw{white-space:nowrap}
 :root[data-harf="cokiri"] td.cw{white-space:normal}
 .oz-w{display:block;white-space:normal;max-width:16em;margin-top:.15rem;font-size:.92em;line-height:1.45}
