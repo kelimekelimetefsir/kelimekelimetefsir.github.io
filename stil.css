@@ -254,7 +254,7 @@ html:not(.js) .ayar{display:none}
   table.cmp td.cw .oz-w{max-width:none}
   table.cmp td.cw .oz-w i{margin-left:0}
   /* room for the tail of a final letter (ر, ك …) at the screen edge, which overflow would clip */
-  table.cmp td.cw > .ar, table.cmp .oz-alt > .ar{padding-left:.3rem}
+  table.cmp td.cw > .ar, table.cmp .oz-alt > .ar{padding-left:max(.3rem, calc(.3rem * var(--arz)))}
   table.cmp td[data-label]::before{content:attr(data-label);display:block;font:600 .68rem/1.4 var(--f-ui);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:.75rem;margin-bottom:.35rem}
   :root[data-look="sade"] .wrap > header{padding:18px 16px 16px}
   .has-listen{grid-template-columns:48px minmax(0,1fr) 30px;column-gap:8px}
