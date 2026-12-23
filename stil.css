@@ -187,8 +187,8 @@ section.blk > h3:not(:first-child){border-top:1px dashed var(--line2);padding-to
 .harf-boy .hb1,.harf-boy .hb5{width:min-content}
 .hb1{font-size:.8em}
 .hb2{font-size:.9em}
-.hb4{font-size:1.14em}
-.hb5{font-size:1.28em}
+.hb4{font-size:1.1em}
+.hb5{font-size:1.22em}
 .tema-b[data-tema="acik"] svg{color:#DE9B12}
 .tema-b[data-tema="koyu"] svg{color:#7484D0}
 .prefs.compact{justify-content:flex-start;margin:0}
@@ -206,7 +206,7 @@ html:not(.js) .prefs{display:none}
 html:not(.js) .ayar{display:none}
 /* on phones Harf Boyutu has its name above and the five choices across the card */
 @media (max-width:510px){ .ayar .harf-boy{flex-direction:column;align-items:stretch;gap:.45rem} .ayar .harf-boy .seg-in{display:grid;grid-auto-columns:auto} .ayar .harf-boy .seg-in button{padding:.2rem .3rem} }
-@media (max-width:389px){ .ayar{padding:.15rem .8rem} .ayar .look-b svg{display:none} .ayar .seg-in button{min-width:3.9rem;padding:.3rem .7rem} .ayar .harf-boy .seg-in button{min-width:0;padding:.2rem .3rem} }
+@media (max-width:389px){ .ayar{padding:.15rem .8rem} .ayar .look-b svg{display:none} .ayar .seg-in button{min-width:3.9rem;padding:.3rem .7rem} .ayar .harf-boy .seg-in button{min-width:0;padding:.2rem .1rem;font-size:.8rem} }
 /* Çiçek Bahçesi: a sprig before section headings, a petal tab in the surah's colour on word cards */
 :root:not([data-look="sade"]) h2:not(.plain)::before{content:"";display:inline-block;width:.95em;height:.95em;margin-right:.45em;vertical-align:-.1em;background:var(--leaf);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 21c3-6 7-10 14-14' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M12 13c-1-4 1-7 5-8 0 4-2 7-5 8zM9 16c-3-1-5-3-5-6 3 0 5 2 5 6zM15 10c2-3 5-3 7-2-2 3-4 3-7 2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 21c3-6 7-10 14-14' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M12 13c-1-4 1-7 5-8 0 4-2 7-5 8zM9 16c-3-1-5-3-5-6 3 0 5 2 5 6zM15 10c2-3 5-3 7-2-2 3-4 3-7 2z'/%3E%3C/svg%3E") center/contain no-repeat}
 :root:not([data-look="sade"]) article.word::before{content:"";position:absolute;top:-1px;left:24px;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--fc)}
@@ -268,6 +268,7 @@ html:not(.js) .ayar{display:none}
   :root[data-harf="cokiri"]{--ar-tam:2.7rem;--ar-line:2.3rem}
   .prefs .harf-boy .seg-in{grid-auto-columns:auto}
   .prefs .harf-boy .seg-in button{padding:.2rem .3rem}
+  @media (max-width:389px){ .prefs .harf-boy .seg-in button{padding:.2rem .1rem;font-size:.8rem} }
   :root[data-look="sade"] table.cmp tbody tr:last-child{border-bottom:0}
 }
 @media (prefers-reduced-motion: reduce){ *{scroll-behavior:auto!important;transition:none!important} }
