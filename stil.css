@@ -67,7 +67,7 @@ nav.vnav a{font:600 .86rem/1.2 var(--f-ui);text-decoration:none;color:var(--ink)
 nav.vnav a:hover{border-color:var(--accent);color:var(--accent)}
 .legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:.8rem 0}
 .legend div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:.45rem .7rem;display:flex;gap:.6rem;align-items:center;min-width:0}
-.legend .ar{font-size:calc(1.9rem * var(--arz));line-height:1.5}
+.legend .ar{font-size:calc(1.9rem * var(--arz));line-height:1.5;padding-bottom:.38em}
 /* reading notes: the letters of a pair stay side by side; if the text has no room beside them, it goes below */
 .blk-notlar .legend{grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr))}
 .blk-notlar .legend div{flex-wrap:wrap;align-content:center}
