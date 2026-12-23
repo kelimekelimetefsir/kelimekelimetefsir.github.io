@@ -43,12 +43,12 @@ cite{font-style:normal;color:var(--muted);font-size:.86em;white-space:nowrap}
 /* Harf Boyutu (html[data-harf]): in Küçük (data-harf="kucuk") every Arabic text is nine tenths of Normal, in Çok küçük (cokkucuk) .73 of Normal;
    in Büyük (data-harf="iri") and Çok büyük (cokiri) every Arabic text is a size larger (--arz) and the full text and the verse lines
    are set large; in Normal those two follow the screen width, so that a small phone still holds whole lines */
-:root{--arz:1;--ar-tam:clamp(1.5rem, 7.4vw, 2.1rem);--ar-line:clamp(1.45rem, 7vw, 2.1rem)}
+:root{--arz:1;--arm:0rem;--ar-tam:clamp(1.5rem, 7.4vw, 2.1rem);--ar-line:clamp(1.45rem, 7vw, 2.1rem)}
 :root[data-harf="iri"]{--arz:1.17;--ar-tam:2.6rem;--ar-line:2.55rem}
 :root[data-harf="cokiri"]{--arz:1.36;--ar-tam:3rem;--ar-line:2.95rem}
 :root[data-harf="kucuk"]{--arz:.9;--ar-tam:clamp(1.35rem, 6.66vw, 1.89rem);--ar-line:clamp(1.305rem, 6.3vw, 1.89rem)}
-:root[data-harf="cokkucuk"]{--arz:.73;--ar-tam:clamp(1.1rem, 5.4vw, 1.53rem);--ar-line:clamp(1.06rem, 5.1vw, 1.53rem)}
-.ar{font-family:var(--f-ar);unicode-bidi:isolate;font-size:calc(1.35em * var(--arz));line-height:1.9;font-weight:400}
+:root[data-harf="cokkucuk"]{--arz:.73;--arm:1rem;--ar-tam:clamp(1.1rem, 5.4vw, 1.53rem);--ar-line:clamp(1.06rem, 5.1vw, 1.53rem)}
+.ar{font-family:var(--f-ar);unicode-bidi:isolate;font-size:max(var(--arm), calc(1.35em * var(--arz)));line-height:1.9;font-weight:400}
 .ar.big{font-size:calc(2.8rem * var(--arz));line-height:1.6}
 .ar.vline{font-size:calc(2.1rem * var(--arz));line-height:2.4;display:block;text-align:right}
 .vwrap{font-size:calc(2.1rem * var(--arz));line-height:2.4;text-align:right}
@@ -82,7 +82,7 @@ nav.vnav a:hover{border-color:var(--accent);color:var(--accent)}
 a.vno{text-decoration:none}
 a.vno:hover{background:var(--card);border-color:var(--accent);color:var(--accent)}
 .vgroup{font:600 .8rem/1.2 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--petal);margin:1.5rem 0 .2rem}
-.ar.inl{font-size:calc(1.25em * var(--arz))}
+.ar.inl{font-size:max(var(--arm), calc(1.25em * var(--arz)))}
 .vwrap .ar.inl{font-size:1.25em}
 .tag{font:600 .72rem/1 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--petal);background:var(--petal-soft);border:1px solid transparent;border-radius:999px;padding:.32rem .65rem;white-space:nowrap}
 .sentence-head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:2.8rem;padding-top:1.15rem;border-top:1px solid var(--line)}
