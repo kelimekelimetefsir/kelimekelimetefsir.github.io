@@ -98,8 +98,9 @@ a.dyl:focus-visible{outline:2px solid var(--dy);outline-offset:2px}
 .vmean .dyl::before{width:15px;height:15px}
 .nw{white-space:nowrap}
 /* a verse quoted from elsewhere is given whole; the words the explanation is about are marked, in the Arabic and in its meal */
-/* the band stays clear of the marks under the line above: they reach .9em below their baseline, lines are 1.8em apart (font box: baseline at 1.815em of 2.449em) */
-.qz{background:linear-gradient(transparent .92em, var(--qz) 1.02em, var(--qz) 2.25em, transparent 2.38em);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.qz{background:var(--qz);border-radius:.35em;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* in Arabic the band stays clear of the marks under the line above: they reach .9em below their baseline, lines are 1.8em apart (font box: baseline at 1.815em of 2.449em) */
+.ar .qz{background:linear-gradient(transparent .92em, var(--qz) 1.02em, var(--qz) 2.25em, transparent 2.38em);border-radius:0}
 .ar[data-qz]{display:block;text-align:right;margin:.35rem 0 .2rem}
 figure.q .ar[data-qz]{margin:0}
 /* full text of the surah: one large listen button beside the besmele (the whole surah on Diyanet's site) */
