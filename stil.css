@@ -50,8 +50,8 @@ cite{font-style:normal;color:var(--muted);font-size:.86em;white-space:nowrap}
 :root[data-harf="cokkucuk"]{--arz:.81;--ar-tam:clamp(1.215rem, 6vw, 1.7rem);--ar-line:clamp(1.175rem, 5.67vw, 1.7rem)}
 .ar{font-family:var(--f-ar);unicode-bidi:isolate;font-size:calc(1.35em * var(--arz));line-height:1.9;font-weight:400}
 .ar.big{font-size:calc(2.8rem * var(--arz));line-height:1.6}
-.ar.vline{font-size:calc(2.1rem * var(--arz));line-height:2.15;display:block;text-align:right}
-.vwrap{font-size:calc(2.1rem * var(--arz));line-height:2.25;text-align:right}
+.ar.vline{font-size:calc(2.1rem * var(--arz));line-height:2.4;display:block;text-align:right}
+.vwrap{font-size:calc(2.1rem * var(--arz));line-height:2.4;text-align:right}
 .vwrap .ar{font-size:1em;line-height:inherit}
 .ayah{font-family:var(--f-ar);color:var(--gold);white-space:nowrap}
 .ar.root{letter-spacing:.15em;white-space:nowrap}
@@ -101,7 +101,7 @@ a.dyl:focus-visible{outline:2px solid var(--dy);outline-offset:2px}
 .qz{background:var(--qz);border-radius:.35em;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* in Arabic the band stays clear of the marks under the line above: they reach .9em below their baseline, lines are 1.8em apart (font box: baseline at 1.815em of 2.449em) */
 .ar .qz{background:linear-gradient(transparent .92em, var(--qz) 1.02em, var(--qz) 2.25em, transparent 2.38em);border-radius:0}
-.ar[data-qz]{display:block;text-align:right;margin:.35rem 0 .2rem}
+.ar[data-qz]{display:block;line-height:2.4;text-align:right;margin:.35rem 0 .2rem}
 figure.q .ar[data-qz]{margin:0}
 /* full text of the surah: one large listen button beside the besmele (the whole surah on Diyanet's site) */
 .has-listen{display:grid;grid-template-columns:58px minmax(0,1fr) 58px;column-gap:10px;align-items:center}
@@ -135,7 +135,7 @@ article.word{position:relative;background:var(--card);border:1px solid var(--lin
 .rootline b{color:var(--ink)}
 figure.q{margin:.8rem 0;padding:.55rem 1rem;border-right:3px solid var(--leaf);background:var(--card2);border-radius:10px 0 0 10px}
 figure.q .qa{text-align:right}
-figure.q .qa .ar{font-size:calc(1.7rem * var(--arz));line-height:2}
+figure.q .qa .ar{font-size:calc(1.7rem * var(--arz));line-height:2.4}
 figcaption{font-size:.95rem}
 .mean{color:var(--ink)}
 .note{font-size:.92rem;color:var(--muted);border-top:1px dotted var(--line2);padding-top:.55rem;margin-top:.85rem}
@@ -322,7 +322,7 @@ a.scard:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .s-name{font:700 1.25rem/1.25 var(--f-body)}
 .s-ref{font:600 .7rem/1.2 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .ar-mini{font-family:var(--f-ar);font-size:calc(1.2em * var(--arz));line-height:1;unicode-bidi:isolate}
-.s-ar{display:block;font-family:var(--f-ar);font-size:calc(1.5rem * var(--arz));line-height:1.95;text-align:right;color:var(--ink);margin:.1rem 0 .05rem}
+.s-ar{display:block;font-family:var(--f-ar);font-size:calc(1.5rem * var(--arz));line-height:2.4;text-align:right;color:var(--ink);margin:.1rem 0 .05rem}
 .s-more{color:var(--muted)}
 .s-bes{display:block;font-family:var(--f-ar);font-size:max(1rem, calc(1.12rem * var(--arz)));line-height:1.9;text-align:center;color:var(--ink);margin:.35rem 0 0}
 .s-ar .ar,.s-bes .ar{font-size:1em;line-height:inherit}
