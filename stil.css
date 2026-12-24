@@ -433,7 +433,7 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .vgrup{border-bottom:1px solid var(--line);padding-bottom:.35rem}.vgrup .verse{border-bottom:0;padding:.55rem 0 .2rem}.vgrup > .vmean{margin:.35rem 0 .7rem;padding:.55rem .9rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0}.vrng{display:block;font:600 .78em/1.5 var(--f-ui);color:var(--muted)}.vmean .vk{font-weight:700}.versehead .vmean:has(.vk){font-weight:400}
 /* renk: Kelime Rengi: tefsirRenk() writes the choice on <html data-kr>; .hrf holds an Arabic letter or phrase inside the text, .ks-ar one in the search list */
 .hrf{font-family:var(--f-ar);font-size:1.12em;line-height:1;unicode-bidi:isolate}
-.hrf-i{position:relative;top:.85em;padding:0 .4em}
+.hrf-i{position:relative;top:.85em;padding:0 .55em 0 .25em}
 :root[data-kr="normal"] .hrf span,:root[data-kr="normal"] .ks-ar span{color:inherit}
 /* renk bitti */
 /* ky: okurun kaldığı yeri işaretlemesi */
