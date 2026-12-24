@@ -431,6 +431,10 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .atefsir .benim .bkay{font-size:.88em;color:var(--muted);margin:0}
 /* birkaç ayete yayılan cümle: tek meal, ayet aralığıyla */
 .vgrup{border-bottom:1px solid var(--line);padding-bottom:.35rem}.vgrup .verse{border-bottom:0;padding:.55rem 0 .2rem}.vgrup > .vmean{margin:.35rem 0 .7rem;padding:.55rem .9rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0}.vrng{display:block;font:600 .78em/1.5 var(--f-ui);color:var(--muted)}.vmean .vk{font-weight:700}.versehead .vmean:has(.vk){font-weight:400}
+/* renk: Kelime Rengi: tefsirRenk() writes the choice on <html data-kr>; .hrf holds an Arabic letter or phrase inside the text, .ks-ar one in the search list */
+.hrf{font-family:var(--f-ar);font-size:1.12em;line-height:1;unicode-bidi:isolate}
+:root[data-kr="normal"] .hrf span,:root[data-kr="normal"] .ks-ar span{color:inherit}
+/* renk bitti */
 /* ky: okurun kaldığı yeri işaretlemesi */
 .ky{display:flex;flex-direction:column;align-items:center;gap:.15rem;max-width:660px;margin:1.3rem auto 0}
 .ky[hidden],.ky-bil[hidden],.ky-bil [hidden]{display:none}
