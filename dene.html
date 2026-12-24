@@ -1,16 +1,19 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>dene</title><body><h1 id="d">basladi</h1><pre id="o"></pre><script>
-var P=["abese.html", "adiyat.html", "ala.html", "alak.html", "amener.html", "asr.html", "beled.html", "beyyine.html", "buruc.html", "cin.html", "duha.html", "esmaul-husna.html", "fatiha.html", "fecr.html", "felak.html", "fetih.html", "fil.html", "gasiye.html", "humeze.html", "huvallahullezi.html", "ihlas.html", "index.html", "infitar.html", "insan.html", "insikak.html", "insirah.html", "kadir.html", "kafirun.html", "karia.html", "kehf.html", "kevser.html", "kiyame.html", "kureys.html", "kursi.html", "leyl.html", "maun.html", "mulk.html", "mutaffifin.html", "nas.html", "nasr.html", "nebe.html", "nisa.html", "rahman.html", "sems.html", "tarik.html", "tebbet.html", "tekasur.html", "tekvir.html", "tin.html", "vakia.html", "yasin.html", "zariyat.html", "zilzal.html"], A=/[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufefc]/, o=document.getElementById('o'), d=document.getElementById('d'), T={};
-function lum(c){c=c.map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
-function rgb(s){var m=s.match(/[\d.]+/g);return m?m.map(Number):[0,0,0,0]}
-function bg(e,w){while(e){var c=rgb(w.getComputedStyle(e).backgroundColor);if(c.length<4||c[3]>.9)return c;e=e.parentElement}return [255,255,255]}
-function say(w){var D=w.document,r=D.documentElement,x=D.createElement('i'),pal={};D.body.appendChild(x);for(var i=0;i<6;i++){x.style.color='var(--l'+i+')';pal[w.getComputedStyle(x).color]=1}x.remove();
- var t=D.createTreeWalker(D.body,4),n,R={ok:0,bad:0,ay:0,ex:{},min:99};while(n=t.nextNode()){if(!A.test(n.data))continue;var e=n.parentElement;if(/^(SCRIPT|STYLE|TITLE)$/.test(e.tagName))continue;if(e.classList.contains('ayah')){R.ay++;continue}
- var c=w.getComputedStyle(e).color;if(pal[c]){R.ok++;if(R.ok%7===0||w.location.pathname.indexOf('esma')>0&&R.ok<400){var a=lum(rgb(c)),b=lum(bg(e,w)),k=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);if(k<R.min)R.min=k}}else{R.bad++;R.ex[e.parentElement.className+'>'+e.className]=1}}return R}
-var MOD=[['acik','bahce','renkli'],['koyu','bahce','renkli'],['acik','sade','renkli'],['koyu','sade','renkli'],['acik','bahce','normal']];
-function sonra(i){if(i>=P.length){d.textContent='bitti '+JSON.stringify(T);return}
- var f=document.createElement('iframe');f.style.cssText='width:1200px;height:600px';f.onload=function(){setTimeout(function(){try{var w=f.contentWindow,r=w.document.documentElement;
- if(P[i]==='index.html'){var q=w.document.querySelector('.ks-in');}
- MOD.forEach(function(m){r.setAttribute('data-tema',m[0]);r.setAttribute('data-look',m[1]);w.document.querySelector('.renk-b[data-renk="'+m[2]+'"]').click();var R=say(w),k=m.join('-');T[k]=T[k]||{ok:0,bad:0,ay:0,min:99};T[k].ok+=R.ok;T[k].bad+=R.bad;T[k].ay+=R.ay;T[k].min=Math.min(T[k].min,Math.round(R.min*100)/100);
-  if(m[2]==='renkli'&&R.bad||m[2]==='normal'&&R.ok&&i<3)o.textContent+=P[i]+' '+k+' ok '+R.ok+' bad '+R.bad+' '+Object.keys(R.ex).slice(0,6).join(' ; ')+'\n'});
- w.document.querySelector('.renk-b[data-renk="renkli"]').click()}catch(e){o.textContent+=P[i]+' HATA '+e+'\n'}f.remove();d.textContent='sayfa '+(i+1);sonra(i+1)},250)};f.src=P[i]+'?r='+Date.now();document.body.appendChild(f)}
-sonra(0);</script>
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>dene</title><style>body{margin:0;display:flex;flex-wrap:wrap;gap:6px}iframe{border:1px solid #888;width:390px;height:480px}</style><body><script>
+function kur(u,f){var i=document.createElement('iframe');i.onload=function(){setTimeout(function(){f(i.contentWindow,i.contentDocument,i.contentDocument.documentElement)},500)};i.src=u;document.body.appendChild(i)}
+function git(d,e,k){var x=e.closest('details');if(x)x.open=true;e.scrollIntoView({block:k||'center'})}
+var n=location.search.slice(1);
+if(n==='1'){
+kur('esmaul-husna.html?z1',function(w,d,r){r.setAttribute('data-tema','koyu');d.querySelectorAll('.es-izgara li')[82].scrollIntoView()});
+kur('esmaul-husna.html?z2',function(w,d,r){r.setAttribute('data-tema','koyu');r.setAttribute('data-look','sade');git(d,d.getElementById('esma-c-85'),'start')});
+kur('fetih.html?z',function(w,d,r){git(d,d.querySelectorAll('.hrf')[3])});
+kur('beled.html?z',function(w,d,r){git(d,d.querySelector('.hrf'))});
+kur('amener.html?z',function(w,d,r){r.setAttribute('data-tema','koyu');git(d,d.querySelector('.hrf'))});
+kur('index.html?z',function(w,d,r){var q=d.querySelector('.ks-in');q.focus();q.value='ra';q.dispatchEvent(new w.Event('input',{bubbles:true}));setTimeout(function(){d.querySelector('.ks-ar').scrollIntoView({block:'center'})},400)});
+}else{
+kur('esmaul-husna.html?z1',function(w,d,r){d.querySelector('.renk-b[data-renk="normal"]').click();d.querySelectorAll('.es-izgara li')[82].scrollIntoView();
+kur('index.html?z4',function(w,d,r){var q=d.querySelector('.ks-in');q.focus();q.value='ra';q.dispatchEvent(new w.Event('input',{bubbles:true}));setTimeout(function(){d.querySelector('.ks-ar').scrollIntoView({block:'center'})},400)});
+kur('fetih.html?z',function(w,d,r){git(d,d.querySelectorAll('.hrf')[3]);setTimeout(function(){localStorage.removeItem('tefsir-harf-renk')},3000)});
+kur('huvallahullezi.html?z',function(w,d,r){d.querySelector('.renk-b[data-renk="renkli"]').click();git(d,d.querySelectorAll('.hrf')[0])});
+kur('index.html?z5',function(w,d,r){d.querySelector('.renk-b[data-renk="renkli"]').click();var e=d.querySelectorAll('.hrf')[2];git(d,e)});
+});}
+</script>
