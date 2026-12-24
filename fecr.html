@@ -244,8 +244,8 @@ return '<g stroke="' + shade(col, .1) + '" stroke-width=".5" stroke-linecap="rou
 if (kind === 'reyhan') {   // a sprig of basil (reyhan, fesleğen) seen from above: four broad and four smaller veined leaves in crossed pairs, a rosette of young leaves, and a whorl of six small white two-lipped flowers around the bud
 var rb = '', rk = '', ry = '', rc = '', rj, ra;
 for (rj = 0; rj < 4; rj++) {
-rb += '<g transform="rotate(' + n(90 * rj + 45) + ' 24 24)"><path d="M24 24C16.4 19.6 14.6 11.4 18.4 6.4C20.2 4 22.4 3.2 24 2.2C25.6 3.2 27.8 4 29.6 6.4C33.4 11.4 31.6 19.6 24 24Z"/><path d="M24 20L24 4.8M24 15.6L19.4 11.4M24 15.6L28.6 11.4M24 11.4L20.4 7.8M24 11.4L27.6 7.8" fill="none" stroke-width=".45" stroke-linecap="round"/></g>';
-rk += '<g transform="rotate(' + n(90 * rj) + ' 24 24)"><path d="M24 24C18.4 20.8 17.2 14.6 20 10.8C21.3 9 22.8 8.4 24 7.6C25.2 8.4 26.7 9 28 10.8C30.8 14.6 29.6 20.8 24 24Z"/><path d="M24 20L24 9.8M24 16.6L20.8 13.6M24 16.6L27.2 13.6" fill="none" stroke-width=".4" stroke-linecap="round"/></g>';
+rb += '<g transform="rotate(' + n(90 * rj + 45) + ' 24 24)"><path d="M24 24C18.4 19.4 17 12.8 19.6 8.4C21 6 22.8 4.4 24 1.6C25.2 4.4 27 6 28.4 8.4C31 12.8 29.6 19.4 24 24Z"/><path d="M24 20L24 4.6M24 14.8L20.2 11.4M24 14.8L27.8 11.4M24 11.2L21.2 8.6M24 11.2L26.8 8.6" fill="none" stroke-width=".45" stroke-linecap="round"/></g>';
+rk += '<g transform="rotate(' + n(90 * rj) + ' 24 24)"><path d="M24 24C18.8 20.6 17.8 14.8 20.4 11C21.6 9.2 23 8 24 6C25 8 26.4 9.2 27.6 11C30.2 14.8 29.2 20.6 24 24Z"/><path d="M24 20L24 9.8M24 16.6L20.8 13.6M24 16.6L27.2 13.6" fill="none" stroke-width=".4" stroke-linecap="round"/></g>';
 ry += '<path transform="rotate(' + n(90 * rj + 45) + ' 24 24)" d="M24 24C20.6 21.8 20 18 21.8 15.8C22.6 14.9 23.4 14.5 24 14C24.6 14.5 25.4 14.9 26.2 15.8C28 18 27.4 21.8 24 24Z"/>';
 }
 for (rj = 0; rj < 6; rj++) {
