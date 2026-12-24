@@ -1,0 +1,12 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Deneme</title>
+<style>body{margin:0;background:#888;font:13px sans-serif}#f{display:flex;gap:8px}iframe{border:0;background:#fff;height:900px;flex:none}</style>
+<pre id="o">bekleniyor</pre><div id="f" aria-hidden="true"></div>
+<script>
+function kur(){var f=document.getElementById('f'),o=document.getElementById('o');f.innerHTML='';var L=decodeURIComponent(location.hash.slice(1)).split(';').filter(Boolean),out=[],n=0;o.textContent='bekleniyor';
+L.forEach(function(x,i){var p=x.split('|'),e=document.createElement('iframe');e.width=p[1];e.style.height=(p[6]||900)+'px';e.src=p[0]+(p[0].indexOf('?')<0?'?':'&')+'v='+Date.now();f.appendChild(e);
+e.onload=function(){var d=e.contentDocument,r=d.documentElement;if(p[3])r.setAttribute('data-tema',p[3]);if(p[4])r.setAttribute('data-harf',p[4]);if(p[5])r.setAttribute('data-look',p[5]);
+d.fonts.ready.then(function(){setTimeout(function(){var y=p[2]||'0',t=/^\d+$/.test(y)?+y:null;if(t===null){var q=d.querySelector(y);t=q?q.getBoundingClientRect().top+e.contentWindow.scrollY-60:0;}
+r.style.scrollBehavior='auto';e.contentWindow.scrollTo(0,t);var w=r.clientWidth,b=[];d.querySelectorAll('.view.on *').forEach(function(z){var c=z.getBoundingClientRect();if(c.width&&(c.right>w+1||c.left<-1)){var u=z,sc=false;while(u&&u!==d.body){var ov=e.contentWindow.getComputedStyle(u).overflowX;if(ov!=='visible'&&u!==z){sc=true;break;}u=u.parentElement;}if(!sc)b.push(z.tagName+'.'+z.className);}});
+out[i]=x+' -> sayfa '+r.scrollWidth+'/'+w+' yükseklik '+r.scrollHeight+' taşan '+b.length+' '+b.slice(0,4).join(',');if(++n===L.length)o.textContent=out.join('\n');},500);});};});}
+addEventListener('hashchange',kur);kur();
+</script>
