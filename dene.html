@@ -17,5 +17,15 @@ var E='esmaul-husna.html',I='index.html',K={
 6:[E+'|1500|#esma-isimler'],7:[E+'|1500|#esma-isimler|koyu'],8:[I+'|1500|#ana-esma|koyu'],9:[E+'|1500|li:nth-child(90)'],
 q:[E+'|1500|.es-gec'],w:[E+'|1500|#esma-hakkinda'],e:[E+'|1500|#esma-sayi'],r:[E+'|1500|#esma-c-62'],t:[E+'|1500|#esma-c-85|koyu'],
 y:['vakia.html|380|#vakia-c-74','ala.html|380|0','kursi.html|380|0','fatiha.html|380|0'],u:[I+'|360|#ana-esma||cokiri',E+'|360|0||cokiri',E+'|320|#esma-isimler||cokiri',I+'|320|#ana-esma']};
-addEventListener('keydown',function(v){var k=K[v.key];if(k){location.hash='';dizi=k;kur();}});kur();
+
+function cer(u,w,cb){var e=document.createElement('iframe');e.width=w;e.src=u;document.getElementById('f').appendChild(e);e.onload=function(){setTimeout(function(){cb(e.contentDocument,e.contentWindow);},900);};}
+function test(){var f=document.getElementById('f'),o=document.getElementById('o');f.innerHTML='';o.textContent='deneniyor';
+cer('esmaul-husna.html?v='+Date.now()+'#esma-c-18',380,function(d,w){var S=d.getElementById('esma-c-18'),sec=S.closest('section'),bs=[].slice.call(sec.querySelectorAll('button'));var L=['18 konum '+Math.round(S.getBoundingClientRect().top)];
+var k=bs.filter(function(b){return /kald/.test(b.textContent)})[0];k.click();L.push('işaret: '+k.textContent.trim()+' '+k.getAttribute('aria-pressed'));
+var a=bs.filter(function(b){return /Aç/.test(b.textContent)})[0];if(a){a.click();setTimeout(function(){a.scrollIntoView();w.scrollBy(0,-120);},300);}
+L.push('kelime düğmesi: '+(a?a.textContent.trim():'yok'));
+cer('index.html?v='+Date.now(),380,function(d,w){[].slice.call(d.querySelectorAll('a')).filter(function(x){return /Kaldığınız|devam/.test(x.textContent)}).forEach(function(x){L.push('ana sayfa: '+x.textContent.replace(/\s+/g,' ').trim()+' -> '+x.getAttribute('href'));});
+cer('index.html?v='+Date.now()+'#esma-c-5',380,function(d,w){L.push('yönlendirme: '+w.location.pathname+w.location.hash);
+cer('vakia.html?v='+Date.now(),380,function(d,w){[].slice.call(d.querySelectorAll('a')).filter(function(x){return /Kaldığınız|devam/.test(x.textContent)}).forEach(function(x){L.push('Vâkıa: '+x.textContent.replace(/\s+/g,' ').trim()+' -> '+x.getAttribute('href'));});o.textContent=L.join('\n');});});});});}
+addEventListener('keydown',function(v){if(v.key==='b'){test();return;}var k=K[v.key];if(k){location.hash='';dizi=k;kur();}});kur();
 </script>
