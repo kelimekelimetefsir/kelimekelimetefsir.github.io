@@ -2,7 +2,7 @@
 function kur(u,f){var i=document.createElement('iframe');i.onload=function(){setTimeout(function(){f(i.contentWindow,i.contentDocument,i.contentDocument.documentElement)},500)};i.src=u;document.body.appendChild(i)}
 function git(d,e,k){var x=e.closest('details');if(x)x.open=true;e.scrollIntoView({block:k||'center'})}
 var n=location.search.slice(1);
-if(n==='1'){
+if(n[0]==='1'){
 kur('esmaul-husna.html?z1',function(w,d,r){r.setAttribute('data-tema','koyu');d.querySelectorAll('.es-izgara li')[82].scrollIntoView()});
 kur('esmaul-husna.html?z2',function(w,d,r){r.setAttribute('data-tema','koyu');r.setAttribute('data-look','sade');git(d,d.getElementById('esma-c-85'),'start')});
 kur('fetih.html?z',function(w,d,r){git(d,d.querySelectorAll('.hrf')[3])});
