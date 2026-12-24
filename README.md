@@ -13,6 +13,8 @@ Sayfanın görünüşü (Çiçek Bahçesi ya da Sade) ve teması (Açık ya da K
 
 Telefonda siteyi ana ekrana ekleyebilirsiniz: ana sayfanın en altındaki “Ana ekrana ekleyin” bölümü yolu gösterir; lale simgesine dokununca site doğrudan açılır.
 
+Surelerden ayrı bir sayfa: [Esmâ-i Hüsnâ](https://kelimekelimetefsir.github.io/esmaul-husna.html), Allah’ın doksan dokuz güzel ismi. Bu sayfa Kur’ân-ı Kerîm’in bir suresi değildir.
+
 ## Bu çalışma hakkında
 
 Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.
