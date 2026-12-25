@@ -1084,10 +1084,10 @@ function kur(C,rnd,son){
   // çayır: saplı çiçekler yan yana, ortadakiler uzun
   function cayir(N){
     var ara1=Math.min(40,340/N), x0=W/2-ara1*(N-1)/2, o='', c='', i, sira=kar(['lale','lale','lavanta','can']).slice(0,1+(N>7?1:0)), yer=kar(Array.apply(null,{length:N}).map(function(_,j){ return j; })).slice(0,sira.length);
-    for(i=0;i<N;i++){ var u=N>1?Math.abs(i-(N-1)/2)/((N-1)/2):0, x=x0+i*ara1+ara(-3,3), b=ara(30,36)+(1-u)*9, y=b/2+3+u*24+(i%2?13:0)+ara(0,5), s=ara(-5,5), kk=yer.indexOf(i);
-      if(kk>=0&&T[sira[kk]]&&!kul[sira[kk]]&&sira[kk]!=='can'){ var q=tur([sira[kk]]); b=b*1.25; y=Math.min(y+4,70); o+=cizgi('M'+n(x)+' '+n(y+b*.42)+'L'+n(x)+' 110',1.7); c+=koy(q,x,y,b); }
-      else { o+=cizgi('M'+n(x)+' '+n(y)+'C'+n(x+s)+' '+n(y+(110-y)*.4)+' '+n(x-s)+' '+n(y+(110-y)*.7)+' '+n(x)+' 110',1.7); c+=koy(tur(RADYAL),x,y,b,ara(-10,10)); }
-      var yy=ara(y+b/2+4,104); o+=yaprak(x,Math.min(yy+4,106),-52,.8)+yaprak(x,Math.min(yy+9,109),-128,.72); }
+    for(i=0;i<N;i++){ var u=N>1?Math.abs(i-(N-1)/2)/((N-1)/2):0, x=x0+i*ara1+ara(-3,3), b=ara(30,36)+(1-u)*9, y=b/2+2+u*20+(i%2?13:0)+ara(0,5), s=ara(-5,5), kk=yer.indexOf(i);
+      if(kk>=0&&T[sira[kk]]&&!kul[sira[kk]]&&sira[kk]!=='can'){ var q=tur([sira[kk]]); b=b*1.25; y=Math.min(y+4,62); o+=cizgi('M'+n(x)+' '+n(y+b*.42)+'L'+n(x)+' 101',1.7); c+=koy(q,x,y,b); }
+      else { o+=cizgi('M'+n(x)+' '+n(y)+'C'+n(x+s)+' '+n(y+(101-y)*.4)+' '+n(x-s)+' '+n(y+(101-y)*.7)+' '+n(x)+' 101',1.7); c+=koy(tur(RADYAL),x,y,b,ara(-10,10)); }
+      var yy=ara(y+b/2+4,95); o+=yaprak(x,Math.min(yy+4,97),-52,.8)+yaprak(x,Math.min(yy+9,100),-128,.72); }
     return o+c; }
   // demet: ortada toplanan çiçekler, çevresinde yaprak ve tomurcuklar
   function demet(N){
