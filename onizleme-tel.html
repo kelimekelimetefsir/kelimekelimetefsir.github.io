@@ -1,3 +1,22 @@
 <!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><body style="margin:0;background:#888"><script>
-var q=new URLSearchParams(location.search),i=document.createElement('iframe');i.id='f';i.style.cssText='border:0;display:block;margin:0 auto;width:'+(q.get('w')||390)+'px;height:'+(q.get('h')||844)+'px';i.src=(q.get('p')||'onizleme.html');document.body.appendChild(i);
+var q=new URLSearchParams(location.search);
+[['l','tefsir-gorunum'],['t','tefsir-tema'],['h','tefsir-harf-boyu'],['r','tefsir-harf-renk'],['k','tefsir-kaldigim']].forEach(function(x){ if(q.has(x[0])) q.get(x[0])?localStorage.setItem(x[1],q.get(x[0])):localStorage.removeItem(x[1]); });
+if(q.has('c')) sessionStorage.setItem('tefsir-cicek',q.get('c'));
+var ek='?v='+Date.now();
+if(!q.has('olc')){ (q.get('p')||'onizleme.html').split(',').forEach(function(p){ var i=document.createElement('iframe'); i.style.cssText='border:0;display:inline-block;vertical-align:top;margin:0 6px;width:'+(q.get('w')||390)+'px;height:'+(q.get('h2')||900)+'px'; i.src=p.replace(/(#|$)/,ek+'$1'); document.body.appendChild(i); }); }
+else (async function(){
+  var o=document.createElement('pre'); o.style.cssText='background:#fff;margin:0;font-size:12px'; document.body.appendChild(o); var n=0;
+  var f=document.createElement('iframe'); f.style.cssText='border:0;height:900px;width:390px'; document.body.appendChild(f);
+  for(var p of (q.get('p')||'onizleme.html').split(',')){
+    await new Promise(function(r){ f.onload=r; f.src=p+ek; }); var d=f.contentDocument, R=d.documentElement; await d.fonts.ready;
+    var ac=d.getElementById('ayarlar'); if(ac) ac.open=true;
+    for(var w of [320,360,390,430,520,600,780,1100]) for(var l of ['bahce','sade']) for(var h of ['cokkucuk','kucuk','normal','iri','cokiri']){
+      f.style.width=w+'px'; R.setAttribute('data-look',l); R.setAttribute('data-harf',h); var W=R.clientWidth, x=[]; n++;
+      if(R.scrollWidth>W) x.push('yana kayma '+R.scrollWidth+'>'+W);
+      d.querySelectorAll('.home *').forEach(function(e){ if(e.closest('svg')||e.closest('.vnav')||e.closest('.gizli,.ks-say,.s-ref')) return; var b=e.getBoundingClientRect(); if(b.width&&(b.right>W+1||b.left<-1)) x.push(e.tagName+'.'+e.className+' '+Math.round(b.left)+'..'+Math.round(b.right)); });
+      d.querySelectorAll('.su-kart,.es-kart,.su-kapak').forEach(function(k){ var B=k.getBoundingClientRect(); k.querySelectorAll('span,p,h1').forEach(function(e){ if(e.matches('.s-ref')) return; var b=e.getBoundingClientRect(); if(b.width&&(b.right>B.right-14||b.left<B.left+14)) x.push('kart kenarı '+e.className+' '+Math.round(b.left-B.left)+' '+Math.round(B.right-b.right)); }); });
+      if(x.length) o.textContent+=[p,w,l,h].join(' ')+': '+x.slice(0,4).join(' | ')+'\n';
+    } }
+  o.textContent+='bitti '+n;
+})();
 </script>
