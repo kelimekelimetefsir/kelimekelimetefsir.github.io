@@ -1069,14 +1069,6 @@ try{
   document.head.appendChild(st);
 }catch(e){}
 })();
-
-/* ana sayfadaki kartlara gelen bağlantı: yazı tipleri yerleşince kartın üst kenarına yeniden gelir; okur bu arada kaydırdıysa dokunmaz */
-(function(){
-  var h=location.hash, el=0; if(h!=='#ana-sureler'&&h!=='#ana-esma') return;
-  ['wheel','touchstart','keydown','mousedown'].forEach(function(t){ window.addEventListener(t,function(){ el=1; },{passive:true}); });
-  function git(){ var x=document.getElementById(h.slice(1)); if(x&&!el) x.scrollIntoView(); }
-  window.addEventListener('load',function(){ setTimeout(git,0); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(git); });
-})();
 </script><!--celenk:son--><link rel="stylesheet" href="stil.css?v=b58458307a">
 <style>.altin p{margin:.5rem 0}.altin .altin-k{font:600 .78rem/1.2 var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 .55rem}.altin .altin-b{font-size:1.1em;font-weight:600;line-height:1.45;margin:.25rem 0 .35rem}.altin hr{border:0;border-top:1px solid var(--gold-line);margin:.95rem 0}</style>
 <!--ana-stil:bas--><style id="ana-stil">
@@ -1101,7 +1093,7 @@ html:not(.js) .ayarlar{display:none}
 .ayarlar .ayar{margin-top:.6rem}
 @media (max-width:420px){.ayarlar > summary{font-size:.84rem;padding:.4rem .7rem;gap:.45rem}}
 /* Sureler kartı: Esmâ-i Hüsnâ kartının kardeşi, bahçenin yeşiliyle */
-.wrap.home h2.gizli{position:absolute;top:0;left:0;margin:0;scroll-margin-top:18px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap.home h2#ana-sureler.gizli{position:absolute;top:0;left:0;margin:0;scroll-margin-top:18px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .su-yer{position:relative;margin-top:1.9rem}
 a.scard.es-kart.su-kart{margin:0;background:radial-gradient(120% 90% at 50% 0,color-mix(in srgb,var(--dy) 11%,var(--card)),var(--card) 72%)}
 .su-cic{display:flex;align-items:flex-end;justify-content:center;gap:.5rem}
