@@ -431,6 +431,16 @@ nav.vnav a.back{background:var(--accent);color:var(--card);border-color:var(--ac
 .atefsir .benim .bkay{font-size:.88em;color:var(--muted);margin:0}
 /* birkaç ayete yayılan cümle: tek meal, ayet aralığıyla */
 .vgrup{border-bottom:1px solid var(--line);padding-bottom:.35rem}.vgrup .verse{border-bottom:0;padding:.55rem 0 .2rem}.vgrup > .vmean{margin:.35rem 0 .7rem;padding:.55rem .9rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0}.vrng{display:block;font:600 .78em/1.5 var(--f-ui);color:var(--muted)}.vmean .vk{font-weight:700}.versehead .vmean:has(.vk){font-weight:400}
+/* sayfalar: birden çok sayfaya bölünen surenin (Bakara) sayfa düğmeleri */
+.sayfalar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:1.3rem 0 1.1rem}
+.sayfalar a{display:flex;flex-direction:column;align-items:center;gap:.22rem;padding:.66rem .4rem;text-align:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);font-family:var(--f-ui)}
+.sayfalar b{font-size:1rem;line-height:1.15;font-weight:700;font-variant-numeric:tabular-nums}
+.sayfalar small{font-size:.76rem;line-height:1.2;color:var(--muted)}
+.sayfalar a:hover{border-color:var(--accent)}
+.sayfalar a[aria-current]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.sayfalar a[aria-current] small{color:inherit}
+:root[data-look="sade"] .sayfalar a{border-radius:var(--r-card)}
+/* sayfalar bitti */
 /* renk: Kelime Rengi: tefsirRenk() writes the choice on <html data-kr>; .hrf holds an Arabic letter or phrase inside the text, .ks-ar one in the search list */
 .hrf{font-family:var(--f-ar);font-size:1.12em;line-height:1;unicode-bidi:isolate}
 .hrf-i{position:relative;top:.85em;padding:0 .55em 0 .25em}

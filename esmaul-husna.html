@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="Kelime Kelime Tefsir">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
-<script>(function(){var r=document.documentElement,l=null,t=null,h=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema');h=localStorage.getItem('tefsir-harf-boyu')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');r.setAttribute('data-harf',/^(cokkucuk|kucuk|iri|cokiri)$/.test(h)?h:'normal');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script><script>/* kk-bas */(function(){var r=document.documentElement,v=null;try{v=localStorage.getItem('tefsir-kelime')}catch(e){}if(v!=='acik'){r.setAttribute('data-kelime','kapali');return}r.setAttribute('data-kelime','acik');var c=document.getElementsByClassName('kk'),i=0;function ac(){for(;i<c.length;i++)c[i].open=true;if(document.readyState==='loading'&&window.requestAnimationFrame)requestAnimationFrame(ac)}ac();document.addEventListener('DOMContentLoaded',ac)})();</script><link rel="stylesheet" href="stil.css?v=b58458307a">
+<script>(function(){var r=document.documentElement,l=null,t=null,h=null;r.classList.add('js');try{l=localStorage.getItem('tefsir-gorunum');t=localStorage.getItem('tefsir-tema');h=localStorage.getItem('tefsir-harf-boyu')}catch(e){}r.setAttribute('data-look',l==='sade'?'sade':'bahce');r.setAttribute('data-harf',/^(cokkucuk|kucuk|iri|cokiri)$/.test(h)?h:'normal');if(t==='acik'||t==='koyu')r.setAttribute('data-tema',t)})();</script><script>/* kk-bas */(function(){var r=document.documentElement,v=null;try{v=localStorage.getItem('tefsir-kelime')}catch(e){}if(v!=='acik'){r.setAttribute('data-kelime','kapali');return}r.setAttribute('data-kelime','acik');var c=document.getElementsByClassName('kk'),i=0;function ac(){for(;i<c.length;i++)c[i].open=true;if(document.readyState==='loading'&&window.requestAnimationFrame)requestAnimationFrame(ac)}ac();document.addEventListener('DOMContentLoaded',ac)})();</script><link rel="stylesheet" href="stil.css?v=cbb48564bc">
 <style id="esma-stil">
 .es-bir{white-space:nowrap}
 /* Esmâ-i Hüsnâ: ana sayfadaki bölüm ile sayfanın kendisinin ortak süsü */
@@ -111,7 +111,7 @@
 var K='tefsir-kaldigim', w=window.tefsirYer={}, box=document.getElementById('ky'), V=document.querySelector('.view'), P=V?V.id:'';
 w.sayfa=P;
 w.oku=function(){ var m=null; try{ m=JSON.parse(localStorage.getItem(K)); }catch(e){}
-  return m && /^[a-z-]+$/.test(m.p) && /^[a-z-]+-(c|ayet)-\d+$/.test(m.i) && typeof m.a==='string' && m.a && m.a.length<60 ? m : null; };
+  return m && /^[a-z0-9-]+$/.test(m.p) && /^[a-z-]+-(c|ayet)-\d+$/.test(m.i) && typeof m.a==='string' && m.a && m.a.length<60 ? m : null; };
 w.yaz=function(m){ try{ if(m) localStorage.setItem(K, JSON.stringify(m)); else localStorage.removeItem(K); return true; }catch(e){ return false; } };
 w.goster=function(){ var m=w.oku(); if(m && P!=='ana' && m.p!==P) m=null;
   if(m){ box.querySelector('b').textContent=m.a; box.querySelector('a').setAttribute('href', (P==='ana'?(m.p==='esma'?'esmaul-husna':m.p)+'.html':'')+'#'+m.i); }
