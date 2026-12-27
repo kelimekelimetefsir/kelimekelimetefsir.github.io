@@ -1,7 +1,7 @@
 # Kelime Kelime Tefsir
 
-Kur’ân-ı Kerîm’den Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr, İnşirâh, Tekâsür, Kadir, Hümeze, Tîn, Zilzâl, Kâria, Duhâ, Âdiyât, Şems, Târık, Leyl, A‘lâ, Alak, İnfitâr, Beled, Gâşiye, Beyyine, Tekvîr, İnşikâk, Bürûc, Abese, Fecr, Kıyâme, Mutaffifîn, Zâriyât, İsrâ, Kehf, Bakara, Âl-i İmrân, Nisâ, Mâide, En‘âm, Enfâl, Tevbe, İnsân, Cin, Rahmân ve namaz surelerinin (Fîl’den Nâs’a) kelime kelime tefsiri.
-Her tefsir ayetlerdeki kelimeleri tek tek ele alır: kelimenin Kur’an’ın indiği devrin Arapçasındaki kök anlamı, Kur’an’ın aynı kelimeyi başka ayetlerde nasıl kullandığı ve ayette neden o kelimenin seçildiği. Ayetlerin yanındaki kulaklık işaretiyle ayeti Diyanet İşleri Başkanlığı’nın resmî Kur’an sitesinde Arapça ve Türkçe okuyabilir, dinleyebilirsiniz.
+Kur’ân-ı Kerîm’den Fâtiha, Âyetü’l-Kürsî, Âmenerresûlü, Hüvallâhüllezî, Yâsîn, Mülk, Nebe’, Vâkıa, Fetih, Asr, İnşirâh, Tekâsür, Kadir, Hümeze, Tîn, Zilzâl, Kâria, Duhâ, Âdiyât, Şems, Târık, Leyl, A‘lâ, Alak, İnfitâr, Beled, Gâşiye, Beyyine, Tekvîr, İnşikâk, Bürûc, Abese, Fecr, Kıyâme, Mutaffifîn, Zâriyât, İsrâ, Kehf, Bakara, Âl-i İmrân, Nisâ, Mâide, En‘âm, Enfâl, Tevbe, İnsân, Cin, Rahmân ve namaz surelerinin (Fîl’den Nâs’a) Arapça ayetleri, Türkçe okunuşları ve Türkçe meali.
+Tefsirler baştan yazılıyor; bir surenin tefsiri tamamlanınca kendi sayfasına eklenir. Ayetlerin yanındaki kulaklık işaretiyle ayeti Diyanet İşleri Başkanlığı’nın resmî Kur’an sitesinde Arapça ve Türkçe okuyabilir, dinleyebilirsiniz.
 
 **Okumak için: https://kelimekelimetefsir.github.io/**
 
@@ -9,7 +9,7 @@ Sureler: [Fâtiha](https://kelimekelimetefsir.github.io/fatiha.html) · [Âyetü
 
 Ana sayfadaki “Sureler” kartı bütün sureleri [kendi sayfasında](https://kelimekelimetefsir.github.io/sureler.html) açar.
 
-Ana sayfadaki arama kutusuna surenin adını ya da numarasını yazarak sureyi bulabilir, “Bütün sureler” düğmesiyle hangi surelerin tefsirinin hazır olduğunu görebilirsiniz.
+Ana sayfadaki arama kutusuna surenin adını ya da numarasını yazarak sureyi bulabilir, “Bütün sureler” düğmesiyle hangi surelerin sitede olduğunu görebilirsiniz.
 
 Sayfanın görünüşü (Çiçek Bahçesi ya da Sade) ve teması (Açık ya da Koyu) ana sayfadaki “Ayarlar” satırından seçilir. İçerik hepsinde aynıdır.
 
@@ -19,7 +19,7 @@ Surelerden ayrı bir sayfa: [Esmâ-i Hüsnâ](https://kelimekelimetefsir.github.
 
 ## Bu çalışma hakkında
 
-Bu tefsir, Claude adlı yapay zekâ yardımıyla hazırlanmıştır. Her surenin dayandığı kaynaklar, o surenin sayfasının sonundaki “Kaynaklar” bölümünde tek tek gösterilmiştir. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.
+Bu site, Claude adlı yapay zekâ yardımıyla hazırlanmaktadır. Ayetlerin Arapça metni Kral Fahd Mushaf Basım Kurumu’nun dijital metninden program yardımıyla harfi harfine alınmıştır; hiçbiri elle yazılmamıştır.
 
 ## Hata bildirimi
 
