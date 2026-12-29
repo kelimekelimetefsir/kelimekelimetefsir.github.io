@@ -1479,6 +1479,7 @@ html:not(.js) .ks{display:none}
  .ks-st{width:4.9rem;font-size:.66rem}
  .ks-o>a{gap:.6rem;padding:.45rem .45rem}
 }
+@media (max-width:430px){.ks-gn{display:none}}
 @media (max-width:380px){.ks-ar{display:none} .ks-in::placeholder{font-size:.96em}}
 @media (prefers-reduced-motion:reduce){.ks-panel{animation:none}.ks-all svg,.ks-field{transition:none}.ks-not.vur{animation:none}}
 :root[data-look="sade"] .ks-lab{font-family:var(--f-ui);font-size:1.08rem}
@@ -1642,7 +1643,7 @@ function ayetSatir(k,ad,ar,v,birim){
   alt=(k==+k?k+':'+v+' · ':'')+(c.isSub&&k==+k?c.name:birim==='ayet'?'Ayet, okunuş ve meal':birim==='isim'?(ISIM[v-1]||['','']).join(': '):'Okunuş ve meal');
   li.id='ks-a-'+k+'-'+v; li.setAttribute('role','option'); li.setAttribute('aria-selected','false');
   li.setAttribute('aria-label',ad+', '+v+'. '+birim+(tf?tefSoz(tv):'')+', aç');
-  a=el('a',null,'<span class="ks-fl" data-fl="'+esc(c.slug)+'" aria-hidden="true">'+c.fl+'</span><span class="ks-no" aria-hidden="true">'+v+'</span><span class="ks-tx"><span class="ks-ad">'+esc(ad)+', <b>'+v+'. '+birim+'</b></span>'+(tf?'<span class="ks-alt is-tf"><span>'+esc(alt)+'</span>'+tefKutu(tv)+'</span>':'<span class="ks-alt">'+esc(alt)+'</span>')+'</span>'+(ar?'<span class="ks-ar" lang="ar" dir="rtl">'+rk(ar)+'</span>':'')+'<span class="ks-st"><span>'+(birim==='ayet'?'Ayete git':'Aç')+'</span>'+GIT+'</span>');
+  a=el('a',null,'<span class="ks-fl" data-fl="'+esc(c.slug)+'" aria-hidden="true">'+c.fl+'</span><span class="ks-no" aria-hidden="true">'+v+'</span><span class="ks-tx"><span class="ks-ad">'+esc(ad)+', <b>'+v+'. '+birim+'</b></span>'+(tf?'<span class="ks-alt is-tf"><span>'+esc(alt).replace(', okunuş','<span class="ks-gn">, okunuş</span>')+'</span>'+tefKutu(tv)+'</span>':'<span class="ks-alt">'+esc(alt)+'</span>')+'</span>'+(ar?'<span class="ks-ar" lang="ar" dir="rtl">'+rk(ar)+'</span>':'')+'<span class="ks-st"><span>'+(birim==='ayet'?'Ayete git':'Aç')+'</span>'+GIT+'</span>');
   a.href=h; a.tabIndex=-1; li.setAttribute('data-fc',c.slug); if(c.fc&&c.fc.charAt(0)==='#') li.style.setProperty('--fc',c.fc);
   li.appendChild(a); return {li:li,gecici:true};
 }
